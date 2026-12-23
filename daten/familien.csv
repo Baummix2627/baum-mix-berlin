@@ -1,0 +1,91 @@
+gattung,familie,gbif_name,gbif_id,gbif_status,abgerufen
+Abies,Pinaceae,Abies Mill.,2684876,ACCEPTED,2026-12-22
+Acer,Sapindaceae,Acer L.,3189834,ACCEPTED,2026-12-22
+Aesculus,Sapindaceae,Aesculus L.,3189801,ACCEPTED,2026-12-22
+Ailanthus,Simaroubaceae,Ailanthus Desf.,3190652,ACCEPTED,2026-12-22
+Alnus,Betulaceae,Alnus Mill.,2876099,ACCEPTED,2026-12-22
+Amelanchier,Rosaceae,Amelanchier Medik.,3023817,ACCEPTED,2026-12-22
+Betula,Betulaceae,Betula L.,2875008,ACCEPTED,2026-12-22
+Buxus,Buxaceae,Buxus L.,2984666,ACCEPTED,2026-12-22
+Caragana,Fabaceae,Caragana Lam.,7884007,ACCEPTED,2026-12-22
+Carpinus,Betulaceae,Carpinus L.,2875770,ACCEPTED,2026-12-22
+Carya,Juglandaceae,Carya Nutt.,3054287,ACCEPTED,2026-12-22
+Castanea,Fagaceae,Castanea Mill.,2882140,ACCEPTED,2026-12-22
+Catalpa,Bignoniaceae,Catalpa Scop.,3172611,ACCEPTED,2026-12-22
+Cedrus,Pinaceae,Cedrus atlantica (Endl.) Manetti ex Carriere,5284702,ACCEPTED,2026-12-22
+Celtis,Cannabaceae,Celtis L.,2984479,ACCEPTED,2026-12-22
+Cephalotaxus,Cephalotaxaceae,Cephalotaxus Siebold & Zucc. ex Endl.,2685260,ACCEPTED,2026-12-22
+Cercidiphyllum,Cercidiphyllaceae,Cercidiphyllum Siebold & Zucc.,3152838,ACCEPTED,2026-12-22
+Cercis,Fabaceae,Cercis L.,2955919,ACCEPTED,2026-12-22
+Chamaecyparis,Cupressaceae,Chamaecyparis Spach,2683848,ACCEPTED,2026-12-22
+Cladrastis,Fabaceae,Cladrastis Raf.,2945508,ACCEPTED,2026-12-22
+Cornus,Cornaceae,Cornus L.,3082226,ACCEPTED,2026-12-22
+Corylus,Betulaceae,Corylus L.,2875967,ACCEPTED,2026-12-22
+Cotinus,Anacardiaceae,Cotinus Mill.,3190519,ACCEPTED,2026-12-22
+Crataegus,Rosaceae,Crataegus L.,3013395,ACCEPTED,2026-12-22
+Cryptomeria,Cupressaceae,Cryptomeria D.Don,2683915,ACCEPTED,2026-12-22
+Cupressocyparis,Cupressaceae,× Cupressocyparis Dallim.,6433504,DOUBTFUL,2026-12-22
+Cupressus,Cupressaceae,Cupressus L.,10225588,ACCEPTED,2026-12-22
+Cydonia,Rosaceae,Cydonia Tourn. ex Mill,2986441,ACCEPTED,2026-12-22
+Davidia,Nyssaceae,Davidia Baill.,3231426,ACCEPTED,2026-12-22
+Elaeagnus,Elaeagnaceae,Elaeagnus L.,3039266,ACCEPTED,2026-12-22
+Eucommia,Eucommiaceae,Eucommia Oliv.,3723583,ACCEPTED,2026-12-22
+Euonymus,Celastraceae,Euonymus L.,3169115,ACCEPTED,2026-12-22
+Fagus,Fagaceae,Fagus L.,2874875,ACCEPTED,2026-12-22
+Fraxinus,Oleaceae,Fraxinus Tourn. ex L.,3172323,ACCEPTED,2026-12-22
+Ginkgo,Ginkgoaceae,Ginkgo L.,2687884,ACCEPTED,2026-12-22
+Gleditsia,Fabaceae,Gleditsia L.,2959442,ACCEPTED,2026-12-22
+Gymnocladus,Fabaceae,Gymnocladus Lam.,2944210,ACCEPTED,2026-12-22
+Hamamelis,Hamamelidaceae,Hamamelis L.,3152826,ACCEPTED,2026-12-22
+Hippophae,Elaeagnaceae,Hippophae L.,3039284,ACCEPTED,2026-12-22
+Ilex,Aquifoliaceae,Ilex L.L.,10792217,ACCEPTED,2026-12-22
+Juglans,Juglandaceae,Juglans L.,3054350,ACCEPTED,2026-12-22
+Juniperus,Cupressaceae,Juniperus L.,2684359,ACCEPTED,2026-12-22
+Koelreuteria,Sapindaceae,Koelreuteria Laxm.,3190053,ACCEPTED,2026-12-22
+Laburnum,Fabaceae,Laburnum Fabr.,3234737,ACCEPTED,2026-12-22
+Lagerstroemia,Lythraceae,Lagerstroemia L.,3188723,ACCEPTED,2026-12-22
+Larix,Pinaceae,Larix Mill.,2686156,ACCEPTED,2026-12-22
+Liquidambar,Altingiaceae,Liquidambar L.,3152823,ACCEPTED,2026-12-22
+Liriodendron,Magnoliaceae,Liriodendron L.,3152860,ACCEPTED,2026-12-22
+Lonicera,Caprifoliaceae,Lonicera L.,2888645,ACCEPTED,2026-12-22
+Magnolia,Magnoliaceae,Magnolia Plum. ex L.,2888195,ACCEPTED,2026-12-22
+Malus,Rosaceae,Malus Mill.,3001068,ACCEPTED,2026-12-22
+Mespilus,Rosaceae,Mespilus L.,3031724,ACCEPTED,2026-12-22
+Metasequoia,Cupressaceae,Metasequoia Hu & W.C.Cheng,8307747,ACCEPTED,2026-12-22
+Morus,Moraceae,Morus L.,2984545,ACCEPTED,2026-12-22
+Nothofagus,Nothofagaceae,Nothofagus Blume,2874877,ACCEPTED,2026-12-22
+Nyssa,Nyssaceae,Nyssa Gronov. ex L.,3082211,ACCEPTED,2026-12-22
+Ostrya,Betulaceae,Ostrya Scop.,8091875,ACCEPTED,2026-12-22
+Parrotia,Hamamelidaceae,Parrotia C.A.Mey.,3230680,ACCEPTED,2026-12-22
+Paulownia,Paulowniaceae,Paulownia Siebold & Zucc.,3170822,ACCEPTED,2026-12-22
+Phellodendron,Rutaceae,Phellodendron Rupr.,3190151,ACCEPTED,2026-12-22
+Picea,Pinaceae,Picea A.Dietr.,7606064,ACCEPTED,2026-12-22
+Pinus,Pinaceae,Pinus L.,2684241,ACCEPTED,2026-12-22
+Platanus,Platanaceae,Platanus L.,3152811,ACCEPTED,2026-12-22
+Populus,Salicaceae,Populus L.,3040183,ACCEPTED,2026-12-22
+Prunus,Rosaceae,Prunus L.,3020559,ACCEPTED,2026-12-22
+Pseudotsuga,Pinaceae,Pseudotsuga Carrière,2685775,ACCEPTED,2026-12-22
+Ptelea,Rutaceae,Ptelea L.,3189970,ACCEPTED,2026-12-22
+Pterocarya,Juglandaceae,Pterocarya Kunth,3054376,ACCEPTED,2026-12-22
+Pyrus,Rosaceae,Pyrus L.,2986532,ACCEPTED,2026-12-22
+Quercus,Fagaceae,Quercus L.,2877951,ACCEPTED,2026-12-22
+Rhamnus,Rhamnaceae,Rhamnus L.,3039471,ACCEPTED,2026-12-22
+Rhus,Anacardiaceae,Rhus L.,3190534,ACCEPTED,2026-12-22
+Robinia,Fabaceae,Robinia L.,2952066,ACCEPTED,2026-12-22
+Salix,Salicaceae,Salix L.,3039576,ACCEPTED,2026-12-22
+Sambucus,Viburnaceae,Sambucus L.,2888721,ACCEPTED,2026-12-22
+Sequoiadendron,Cupressaceae,Sequoiadendron J.Buchholz,2684119,ACCEPTED,2026-12-22
+Sophora,Fabaceae,Sophora L.,2958901,ACCEPTED,2026-12-22
+Sorbus,Rosaceae,Sorbus L.,3012146,ACCEPTED,2026-12-22
+Syringa,Oleaceae,Syringa L.,3172235,ACCEPTED,2026-12-22
+Tamarix,Tamaricaceae,Tamarix L.,2874694,ACCEPTED,2026-12-22
+Taxodium,Cupressaceae,Taxodium Rich.,2684190,ACCEPTED,2026-12-22
+Taxus,Taxaceae,Taxus L.,2684902,ACCEPTED,2026-12-22
+Tetradium,Rutaceae,Tetradium Lour.,3232955,ACCEPTED,2026-12-22
+Thuja,Cupressaceae,Thuja L.,2684168,ACCEPTED,2026-12-22
+Tilia,Malvaceae,Tilia L.,3152041,ACCEPTED,2026-12-22
+Toona,Meliaceae,Toona (Endl.) M.Roem.,3190471,ACCEPTED,2026-12-22
+Tsuga,Pinaceae,Tsuga (Endl.) Carrière,8527396,ACCEPTED,2026-12-22
+Ulmus,Ulmaceae,Ulmus L.,2984510,ACCEPTED,2026-12-22
+Wisteria,Fabaceae,Wisteria Nutt.,2977309,ACCEPTED,2026-12-22
+Zelkova,Ulmaceae,Zelkova Spach,2984531,ACCEPTED,2026-12-22
