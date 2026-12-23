@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stichproben prüfen – Baum-Mix Berlin</title>
+<style>
+  body { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; font: 1.0625rem/1.5 system-ui, sans-serif; color: #1b1b1b; background: #e3e0dc; }
+  h1 { font-size: 2rem; font-weight: 600; line-height: 1.12; letter-spacing: -.02em; margin: 0 0 .7rem; }
+  h2 { font-size: 1.35rem; margin: 2.4rem 0 .6rem; }
+  h3 { margin: 0; }
+  button { font: inherit; font-weight: 600; min-height: 2.75rem; padding: .3rem 1.25rem; color: #fff; background: #003b39; border: 0; border-radius: 99px; cursor: pointer; }
+  button:hover { background: #045e58; }
+  button:disabled { background: #75716b; }
+  a { color: #045e58; }
+  :focus-visible { outline: 3px solid #045e58; outline-offset: 3px; }
+  table { width: 100%; border-collapse: collapse; margin: .5rem 0 .9rem; }
+  th, td { padding: .5rem .6rem .5rem 0; text-align: left; border-bottom: 1px solid rgb(27 27 27 / .13); }
+  td.zahl, th.zahl { text-align: right; font-variant-numeric: tabular-nums; width: 6rem; }
+  .gut { color: #045e58; font-weight: 700; } .falsch { color: #a72334; font-weight: 700; }
+  .probe { margin-top: 8px; padding: 1.25rem 1.5rem 1.1rem; background: #faf8f5; border-radius: 1.75rem; }
+  .zeile { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; }
+  .klein { color: #5c5853; font-size: .95rem; }
+  label { display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem; cursor: pointer; }
+  input[type=checkbox] { width: 1.3rem; height: 1.3rem; accent-color: #045e58; }
+  #stand { position: sticky; top: 0; padding: .7rem 0; background: #e3e0dc; font-weight: 700; z-index: 1; }
+</style>
+</head>
+<body>
+<h1>Stimmen die Zahlen? 24 Stichproben zum Selbstprüfen</h1>
+<p>„App“ ist die Zahl aus Baum-Mix Berlin. Ein Klick auf „Beim Amt nachzählen“ holt die Bäume frisch vom Geoportal Berlin und zählt sie hier im Browser.
+Bei den Straßen mit ★ können Sie zusätzlich auf der amtlichen Karte von Hand zählen: Jeder grüne Punkt ist ein Baum, ein Klick darauf zeigt Art und Pflanzjahr.</p>
+<p class="klein">Ändert das Amt das Kataster nach dem Abruf, können einzelne Zahlen abweichen. Dann die Auswertung neu laufen lassen (siehe README).</p>
+<p id="stand" role="status"></p>
+<p><button type="button" id="alle">Alle 24 beim Amt nachzählen</button></p>
+<main id="liste"></main>
+
+<script src="proben.js"></script>
+<script>
+"use strict";
+const { stand, proben } = window.STICHPROBEN;
+const el = (name, text, klasse) => {
+  const e = document.createElement(name);
+  if (text !== undefined) e.textContent = text;
+  if (klasse) e.className = klasse;
+  return e;
+};
+const merker = "baum-mix-stichproben-" + stand.abgerufen;
+const geprueft = new Set(JSON.parse(localStorage.getItem(merker) || "[]"));
+const ergebnis = new Map();
+
+function standZeigen() {
+  const stimmt = [...ergebnis.values()].filter(Boolean).length;
+  document.querySelector("#stand").textContent =
+    `Selbst geprüft: ${geprueft.size} von ${proben.length}. ` +
+    (ergebnis.size ? `Beim Amt nachgezählt: ${ergebnis.size}, davon stimmen ${stimmt}.` : "");
+}
+
+async function baeumeHolen(probe) {
+  const antwort = await fetch("https://gdi.berlin.de/services/wfs/baumbestand", {
+    method: "POST",
+    body: new URLSearchParams({
+      SERVICE: "WFS", VERSION: "2.0.0", REQUEST: "GetFeature",
+      TYPENAMES: "baumbestand:strassenbaeume", OUTPUTFORMAT: "application/json",
+      PROPERTYNAME: "gattung,art_bot,art_dtsch,pflanzjahr,hausnr,standortnr",
+      CQL_FILTER: probe.ort,
+    }),
+  });
+  if (!antwort.ok) throw new Error("Fehler " + antwort.status);
+  return (await antwort.json()).features.map((f) => f.properties)
+    .filter((b) => b.gattung && b.gattung !== "Unbekannt");
+}
+
+function zaehlen(probe, baeume) {
+  const istArt = (name) => {
+    const klein = name.toLowerCase();
+    return probe.schreibweisen.some((s) => klein === s || klein.startsWith(s + " "));
+  };
+  const abrufjahr = Number(stand.abgerufen.slice(0, 4));
+  return [
+    baeume.length,
+    baeume.filter((b) => b.gattung === probe.gattung_botanisch).length,
+    baeume.filter((b) => istArt(b.art_bot)).length,
+    baeume.filter((b) => /^\d{4}$/.test(b.pflanzjahr || "") && b.pflanzjahr >= 2015 && b.pflanzjahr <= abrufjahr).length,
+  ];
+}
+
+const liste = document.querySelector("#liste");
+const knoepfe = [];
+let sorte = "";
+proben.forEach((probe, nr) => {
+  if (probe.sorte !== sorte) {
+    sorte = probe.sorte;
+    liste.append(el("h2", sorte === "Kiez" ? "Zwölf Kieze, aus jedem Bezirk einer" : "Zwölf Straßen"));
+  }
+  const kasten = el("section", undefined, "probe");
+  kasten.append(el("h3", `${nr + 1}. ${probe.name}${probe.klein ? " ★" : ""}`));
+  kasten.append(el("p", probe.bezirk + (probe.stufe ? `, Ampel in der App: ${probe.stufe}` : ""), "klein"));
+
+  const tabelle = el("table");
+  const kopf = el("tr");
+  for (const [titel, zahl] of [["Was", 0], ["App", 1], ["Amt", 1], ["", 0]]) {
+    const zelle = el("th", titel, zahl ? "zahl" : "");
+    zelle.scope = "col";
+    kopf.append(zelle);
+  }
+  tabelle.append(kopf);
+  const zeilen = probe.zahlen.map((z) => {
+    const tr = el("tr");
+    const amt = el("td", "–", "zahl");
+    const urteil = el("td", "");
+    tr.append(el("td", z.was), el("td", z.app.toLocaleString("de-DE"), "zahl"), amt, urteil);
+    tabelle.append(tr);
+    return { amt, urteil };
+  });
+  kasten.append(tabelle);
+
+  const leiste = el("div", undefined, "zeile");
+  const knopf = el("button", "Beim Amt nachzählen");
+  knopf.type = "button";
+  const details = el("details");
+  details.hidden = true;
+  const holen = async () => {
+    knopf.disabled = true;
+    knopf.textContent = "Wird gezählt …";
+    // Erst das alte Ergebnis weg, sonst bliebe es bei einer Störung stehen.
+    ergebnis.delete(nr);
+    details.hidden = true;
+    for (const { amt, urteil } of zeilen) {
+      amt.textContent = "–";
+      urteil.textContent = "";
+    }
+    try {
+      const baeume = await baeumeHolen(probe);
+      const amt = zaehlen(probe, baeume);
+      let gut = true;
+      zeilen.forEach((z, i) => {
+        const stimmt = amt[i] === probe.zahlen[i].app;
+        gut &&= stimmt;
+        z.amt.textContent = amt[i].toLocaleString("de-DE");
+        z.urteil.textContent = stimmt ? "stimmt" : "weicht ab";
+        z.urteil.className = stimmt ? "gut" : "falsch";
+      });
+      ergebnis.set(nr, gut);
+      if (baeume.length <= 45) {
+        const ul = el("ul");
+        for (const b of baeume) ul.append(el("li", `Baum ${b.standortnr || "?"}, Haus ${b.hausnr || "?"}: ${b.art_dtsch} (${b.art_bot}), ${b.pflanzjahr || "ohne Jahr"}`));
+        details.replaceChildren(el("summary", `Liste der ${baeume.length} Bäume vom Amt`), ul);
+        details.hidden = false;
+      }
+    } catch (fehler) {
+      zeilen[0].urteil.textContent = "Keine Verbindung zum Geoportal. Bitte später noch einmal.";
+      zeilen[0].urteil.className = "falsch";
+    }
+    knopf.disabled = false;
+    knopf.textContent = "Noch einmal nachzählen";
+    standZeigen();
+  };
+  knopf.addEventListener("click", holen);
+  knoepfe.push(holen);
+
+  const karte = el("a", "Auf der amtlichen Karte ansehen");
+  karte.href = probe.karte;
+  karte.target = "_blank";
+  karte.rel = "noopener";
+  const haken = el("label");
+  const feld = document.createElement("input");
+  feld.type = "checkbox";
+  feld.checked = geprueft.has(nr);
+  feld.addEventListener("change", () => {
+    geprueft[feld.checked ? "add" : "delete"](nr);
+    localStorage.setItem(merker, JSON.stringify([...geprueft]));
+    standZeigen();
+  });
+  haken.append(feld, "selbst geprüft");
+  leiste.append(knopf, karte, haken);
+  kasten.append(leiste, details);
+  liste.append(kasten);
+});
+
+document.querySelector("#alle").addEventListener("click", async (e) => {
+  e.target.disabled = true;
+  for (const holen of knoepfe) await holen(); // nacheinander, um den Dienst zu schonen
+  e.target.disabled = false;
+});
+standZeigen();
+</script>
+</body>
+</html>
