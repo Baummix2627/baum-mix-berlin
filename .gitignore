@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+# Rohdaten: lassen sich mit skripte/laden.py jederzeit neu holen
+daten/roh/
+daten/roh_neu/
+# Unterlagen zur Einreichung, gehören nicht zum Projekt
+formular/
+# Startdatei nur für den eigenen Mac
+App-ansehen.command
+
+# Frühere Fassungen und Arbeitsstände
+.alt/
