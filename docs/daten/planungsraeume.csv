@@ -1,0 +1,543 @@
+planungsraum_id,planungsraum,bezirk,bezirksregion,baeume,eintraege_ohne_baumangabe,stufe,faktor_zur_faustregel,haeufigste_art,haeufigste_art_botanisch,anteil_art_prozent,haeufigste_gattung,haeufigste_gattung_botanisch,anteil_gattung_prozent,haeufigste_familie,haeufigste_familie_botanisch,anteil_familie_prozent,baeume_vor_2015,haeufigste_gattung_vor_2015,anteil_vor_2015_prozent,baeume_ab_2015,haeufigste_gattung_ab_2015,anteil_ab_2015_prozent
+01100101,Stülerstraße,Mitte,Tiergarten Süd,538,0,gelb,1.77,Winter-Linde,Tilia cordata,17.7,Linde,Tilia,29.6,Seifenbaumgewächse,Sapindaceae,30.3,471,Linde,33.5,67,Ahorn,40.3
+01100102,Großer Tiergarten,Mitte,Tiergarten Süd,1479,0,orange,2.54,Holländische Linde,Tilia intermedia,22.9,Linde,Tilia,50.8,Malvengewächse,Malvaceae,50.8,1379,Linde,53.7,100,Eiche,68.0
+01100103,Lützowstraße,Mitte,Tiergarten Süd,413,0,rot,3.22,Winter-Linde,Tilia cordata,32.2,Linde,Tilia,47.0,Malvengewächse,Malvaceae,47.0,369,Linde,51.8,44,Ulme,43.2
+01100104,Körnerstraße,Mitte,Tiergarten Süd,277,0,rot,3.21,Spitz-Ahorn,Acer platanoides,32.1,Ahorn,Acer,39.7,Seifenbaumgewächse,Sapindaceae,43.0,239,Ahorn,44.8,38,Hainbuche,55.3
+01100205,Wilhelmstraße,Mitte,Regierungsviertel,584,0,rot,3.01,Winter-Linde,Tilia cordata,30.1,Linde,Tilia,49.7,Malvengewächse,Malvaceae,49.7,523,Linde,55.4,61,Ahorn,31.1
+01100206,Unter den Linden,Mitte,Regierungsviertel,671,0,orange,2.53,Holländische Linde,Tilia intermedia,25.3,Linde,Tilia,50.7,Malvengewächse,Malvaceae,50.7,643,Linde,52.7,28,Ulme,39.3
+01100207,Leipziger Straße,Mitte,Regierungsviertel,734,0,orange,2.72,Spitz-Ahorn,Acer platanoides,27.2,Ahorn,Acer,34.6,Seifenbaumgewächse,Sapindaceae,35.3,611,Ahorn,32.4,123,Ahorn,45.5
+01100308,Charitéviertel,Mitte,Alexanderplatz,713,0,rot,3.69,Holländische Linde,Tilia intermedia,36.9,Linde,Tilia,55.0,Malvengewächse,Malvaceae,55.0,566,Linde,66.1,147,Hasel,21.8
+01100309,Oranienburger Straße,Mitte,Alexanderplatz,376,0,rot,5.21,Winter-Linde,Tilia cordata,52.1,Linde,Tilia,80.6,Malvengewächse,Malvaceae,80.6,355,Linde,83.7,21,Linde,28.6
+01100310,Alexanderplatzviertel,Mitte,Alexanderplatz,974,0,rot,3.24,Winter-Linde,Tilia cordata,32.4,Linde,Tilia,44.3,Malvengewächse,Malvaceae,44.3,762,Linde,55.5,212,Ulme,20.8
+01100311,Karl-Marx-Allee,Mitte,Alexanderplatz,539,0,rot,3.38,Winter-Linde,Tilia cordata,33.8,Linde,Tilia,46.0,Malvengewächse,Malvaceae,46.0,416,Linde,51.0,123,Ulme,57.7
+01100312,Heine-Viertel West,Mitte,Alexanderplatz,221,0,orange,2.71,Spitz-Ahorn,Acer platanoides,27.1,Ahorn,Acer,34.4,Seifenbaumgewächse,Sapindaceae,38.5,194,Ahorn,37.6,27,Gleditschie,29.6
+01100313,Heine-Viertel Ost,Mitte,Alexanderplatz,807,0,rot,4.35,Winter-Linde,Tilia cordata,43.5,Linde,Tilia,71.3,Malvengewächse,Malvaceae,71.3,675,Linde,81.9,132,Hainbuche,24.2
+01100414,Nordbahnhof,Mitte,Brunnenstraße Süd,179,0,rot,3.46,Weidenblättrige Birne,Pyrus salicifolia,34.6,Ahorn,Acer,35.2,Rosengewächse,Rosaceae,45.8,160,Birnbaum,39.4,19,Kirsche oder Pflaume,47.4
+01100415,Invalidenstraße,Mitte,Brunnenstraße Süd,588,0,gelb,1.80,Spitz-Ahorn,Acer platanoides,18.0,Linde,Tilia,31.0,Rosengewächse,Rosaceae,31.1,524,Linde,31.5,64,Linde,26.6
+01100416,Arkonaplatz,Mitte,Brunnenstraße Süd,1035,0,rot,3.38,Winter-Linde,Tilia cordata,33.8,Linde,Tilia,65.1,Malvengewächse,Malvaceae,65.1,952,Linde,66.9,83,Linde,44.6
+01200517,Huttenkiez,Mitte,Moabit West,772,0,gelb,1.59,Ahornblättrige Platane,Platanus acerifolia,15.9,Ahorn,Acer,22.7,Seifenbaumgewächse,Sapindaceae,23.4,556,Ahorn,22.1,216,Ulme,33.8
+01200518,Beusselkiez,Mitte,Moabit West,314,0,rot,3.89,Spitz-Ahorn,Acer platanoides,38.9,Ahorn,Acer,48.7,Seifenbaumgewächse,Sapindaceae,49.4,282,Ahorn,50.4,32,Ahorn,34.4
+01200519,Emdener Straße,Mitte,Moabit West,667,0,gelb,1.44,Spitz-Ahorn,Acer platanoides,14.4,Ahorn,Acer,24.4,Seifenbaumgewächse,Sapindaceae,24.9,555,Ahorn,22.2,112,Ahorn,35.7
+01200520,Bremer Straße,Mitte,Moabit West,634,0,gelb,1.77,Hainbuche,Carpinus betulus,17.7,Ahorn,Acer,21.0,Birkengewächse,Betulaceae,36.3,534,Hasel,20.6,100,Ahorn,35.0
+01200521,Zwinglistraße,Mitte,Moabit West,85,0,orange,2.47,Amerikanische Rot-Eiche,Quercus rubra,24.7,Eiche,Quercus,25.9,Buchengewächse,Fagaceae,25.9,69,Eiche,31.9,16,Ahorn,37.5
+01200522,Elberfelder Straße,Mitte,Moabit West,738,0,orange,2.57,Gemeine Rosskastanie,Aesculus hippocastanum,25.7,Ahorn,Acer,31.3,Seifenbaumgewächse,Sapindaceae,57.9,663,Ahorn,30.8,75,Ahorn,36.0
+01200623,Stephankiez,Mitte,Moabit Ost,829,0,orange,2.94,Spitz-Ahorn,Acer platanoides,29.4,Ahorn,Acer,43.8,Seifenbaumgewächse,Sapindaceae,46.2,723,Ahorn,45.2,106,Ahorn,34.0
+01200624,Heidestraße,Mitte,Moabit Ost,416,0,orange,2.36,Ulmen-Kreuzungen,Ulmus-Hybriden,23.6,Ulme,Ulmus,23.6,Ulmengewächse,Ulmaceae,23.6,70,Ulme,51.4,346,Gleditschie,19.7
+01200625,Lübecker Straße,Mitte,Moabit Ost,247,0,rot,3.85,Spitz-Ahorn,Acer platanoides,38.5,Ahorn,Acer,53.0,Seifenbaumgewächse,Sapindaceae,62.3,228,Ahorn,53.1,19,Ahorn,52.6
+01200626,Thomasiusstraße,Mitte,Moabit Ost,471,0,orange,2.38,Winter-Linde,Tilia cordata,23.8,Linde,Tilia,30.4,Malvengewächse,Malvaceae,30.4,358,Linde,34.4,113,Ahorn,25.7
+01200627,Zillesiedlung,Mitte,Moabit Ost,126,0,orange,2.86,Spitz-Ahorn,Acer platanoides,28.6,Linde,Tilia,34.1,Malvengewächse,Malvaceae,34.1,112,Ahorn,36.6,14,Kirsche oder Pflaume,35.7
+01200628,Lüneburger Straße,Mitte,Moabit Ost,624,0,orange,2.42,Winter-Linde,Tilia cordata,24.2,Linde,Tilia,37.2,Malvengewächse,Malvaceae,37.2,498,Linde,41.8,126,Schnurbaum,32.5
+01200629,Hansaviertel,Mitte,Moabit Ost,364,0,orange,2.25,Spitz-Ahorn,Acer platanoides,22.5,Ahorn,Acer,31.9,Seifenbaumgewächse,Sapindaceae,33.0,341,Ahorn,30.8,23,Ahorn,47.8
+01300730,Drontheimer Straße,Mitte,Osloer Straße,203,0,gelb,1.82,Spitz-Ahorn,Acer platanoides,18.2,Ahorn,Acer,29.1,Seifenbaumgewächse,Sapindaceae,29.1,164,Ahorn,27.4,39,Ahorn,35.9
+01300731,Koloniestraße,Mitte,Osloer Straße,422,0,rot,3.65,Winter-Linde,Tilia cordata,36.5,Linde,Tilia,48.1,Malvengewächse,Malvaceae,48.1,371,Linde,50.4,51,Linde,31.4
+01300732,Soldiner Straße,Mitte,Osloer Straße,399,0,rot,3.76,Winter-Linde,Tilia cordata,37.6,Linde,Tilia,61.9,Malvengewächse,Malvaceae,61.9,342,Linde,63.7,57,Linde,50.9
+01300733,Gesundbrunnen,Mitte,Osloer Straße,590,0,rot,4.47,Spitz-Ahorn,Acer platanoides,44.7,Ahorn,Acer,51.5,Seifenbaumgewächse,Sapindaceae,53.1,527,Ahorn,54.8,62,Ulme,25.8
+01300834,Brunnenstraße,Mitte,Brunnenstraße Nord,904,0,orange,2.53,Winter-Linde,Tilia cordata,25.3,Linde,Tilia,42.6,Malvengewächse,Malvaceae,42.6,836,Linde,45.5,68,Hainbuche,27.9
+01300835,Humboldthain Süd,Mitte,Brunnenstraße Nord,695,0,orange,2.50,Winter-Linde,Tilia cordata,25.0,Linde,Tilia,34.1,Malvengewächse,Malvaceae,34.1,641,Linde,35.1,54,Ahorn,29.6
+01300836,Humboldthain Nordwest,Mitte,Brunnenstraße Nord,794,0,rot,3.05,Spitz-Ahorn,Acer platanoides,30.5,Ahorn,Acer,38.8,Seifenbaumgewächse,Sapindaceae,39.7,638,Ahorn,44.5,156,Ulme,21.2
+01400937,Afrikanische Straße,Mitte,Parkviertel,1013,0,gelb,1.75,Winter-Linde,Tilia cordata,17.5,Linde,Tilia,31.7,Seifenbaumgewächse,Sapindaceae,31.9,859,Linde,36.7,154,Ahorn,42.9
+01400938,Kameruner Straße,Mitte,Parkviertel,804,0,rot,4.38,Winter-Linde,Tilia cordata,43.8,Linde,Tilia,52.1,Malvengewächse,Malvaceae,52.1,754,Linde,53.6,50,Ahorn,42.0
+01400939,Glasgower Straße,Mitte,Parkviertel,270,0,orange,2.56,Winter-Linde,Tilia cordata,25.6,Linde,Tilia,40.7,Malvengewächse,Malvaceae,40.7,241,Linde,44.4,29,Ahorn,27.6
+01400940,Schillerpark,Mitte,Parkviertel,351,0,orange,2.68,Winter-Linde,Tilia cordata,26.8,Linde,Tilia,35.3,Malvengewächse,Malvaceae,35.3,320,Linde,36.6,31,Ahorn,29.0
+01400941,Londoner Straße,Mitte,Parkviertel,184,0,rot,3.86,Spitz-Ahorn,Acer platanoides,38.6,Ahorn,Acer,44.6,Seifenbaumgewächse,Sapindaceae,48.4,171,Ahorn,44.4,13,Ahorn,46.2
+01400942,Westliche Müllerstraße,Mitte,Parkviertel,578,0,rot,3.06,Spitz-Ahorn,Acer platanoides,30.6,Ahorn,Acer,43.9,Seifenbaumgewächse,Sapindaceae,44.3,513,Ahorn,45.4,65,Ahorn,32.3
+01401043,Antonstraße,Mitte,Wedding Zentrum,211,0,orange,2.37,Silber-Linde,Tilia tomentosa,23.7,Linde,Tilia,46.4,Malvengewächse,Malvaceae,46.4,205,Linde,44.9,6,Linde,100.0
+01401044,Uferstraße,Mitte,Wedding Zentrum,454,0,orange,2.51,Winter-Linde,Tilia cordata,25.1,Linde,Tilia,38.1,Malvengewächse,Malvaceae,38.1,412,Linde,38.6,42,Linde,33.3
+01401045,Schwedenstraße,Mitte,Wedding Zentrum,229,0,orange,2.07,Spitz-Ahorn,Acer platanoides,19.7,Ahorn,Acer,41.5,Seifenbaumgewächse,Sapindaceae,45.9,187,Ahorn,48.1,42,Ulme,50.0
+01401046,Nordufer,Mitte,Wedding Zentrum,422,0,rot,3.27,Winter-Linde,Tilia cordata,32.7,Linde,Tilia,45.7,Malvengewächse,Malvaceae,45.7,382,Linde,47.9,40,Linde,25.0
+01401047,Sparrplatz,Mitte,Wedding Zentrum,316,0,gelb,1.71,Winter-Linde,Tilia cordata,17.1,Linde,Tilia,22.5,Birkengewächse,Betulaceae,22.5,274,Linde,25.9,42,Ahorn,23.8
+01401048,Leopoldplatz,Mitte,Wedding Zentrum,481,0,rot,3.01,Spitz-Ahorn,Acer platanoides,30.1,Ahorn,Acer,39.9,Seifenbaumgewächse,Sapindaceae,40.1,425,Ahorn,44.2,56,Ginkgo,25.0
+01401049,Schulstraße,Mitte,Wedding Zentrum,416,0,rot,3.99,Winter-Linde,Tilia cordata,39.9,Linde,Tilia,51.4,Malvengewächse,Malvaceae,51.4,376,Linde,55.9,40,Ginkgo,27.5
+02100101,Askanischer Platz,Friedrichshain-Kreuzberg,Südliche Friedrichstadt,621,0,rot,3.24,Spitz-Ahorn,Acer platanoides,12.4,Linde,Tilia,64.7,Malvengewächse,Malvaceae,64.7,604,Linde,64.9,17,Linde,58.8
+02100102,Mehringplatz,Friedrichshain-Kreuzberg,Südliche Friedrichstadt,412,0,rot,3.45,Winter-Linde,Tilia cordata,34.5,Linde,Tilia,57.5,Malvengewächse,Malvaceae,57.5,390,Linde,59.5,22,Eiche,36.4
+02100103,Am Berlin Museum,Friedrichshain-Kreuzberg,Südliche Friedrichstadt,238,0,orange,2.77,Gleditschie,Gleditsia triacanthos,27.7,Gleditschie,Gleditsia,27.7,Hülsenfrüchtler,Fabaceae,29.4,219,Gleditschie,26.9,19,Gleditschie,36.8
+02100104,Moritzplatz,Friedrichshain-Kreuzberg,Südliche Friedrichstadt,377,0,orange,2.18,Spitz-Ahorn,Acer platanoides,21.8,Ahorn,Acer,28.4,Seifenbaumgewächse,Sapindaceae,28.6,350,Ahorn,30.0,27,Kirsche oder Pflaume,25.9
+02100105,Prinzenstraße,Friedrichshain-Kreuzberg,Südliche Friedrichstadt,315,1,rot,4.44,Ahornblättrige Platane,Platanus acerifolia,44.4,Platane,Platanus,44.4,Platanengewächse,Platanaceae,44.4,310,Platane,45.2,5,Esche,20.0
+02100106,Wassertorplatz,Friedrichshain-Kreuzberg,Südliche Friedrichstadt,243,0,orange,2.84,Ahornblättrige Platane,Platanus acerifolia,28.4,Platane,Platanus,28.4,Platanengewächse,Platanaceae,28.4,217,Platane,31.8,26,Esche,34.6
+02200207,Gleisdreieck,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,177,0,orange,2.66,Robinie,Robinia pseudoacacia,9.0,Linde,Tilia,53.1,Malvengewächse,Malvaceae,53.1,161,Linde,54.0,16,Linde,43.8
+02200208,Rathaus Yorckstraße,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,695,0,orange,2.88,Ginkgo,Ginkgo biloba,7.3,Linde,Tilia,57.7,Malvengewächse,Malvaceae,57.7,672,Linde,57.3,23,Linde,69.6
+02200209,Viktoriapark,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,543,0,rot,3.08,Holländische Linde,Tilia intermedia,9.6,Linde,Tilia,61.7,Malvengewächse,Malvaceae,61.7,511,Linde,64.0,32,Birnbaum,28.1
+02200210,Urbanstraße,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,1200,0,orange,2.21,Ahornblättrige Platane,Platanus acerifolia,22.1,Linde,Tilia,26.8,Malvengewächse,Malvaceae,26.8,1145,Linde,27.3,55,Birnbaum,18.2
+02200211,Chamissokiez,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,554,0,gelb,1.52,Ahornblättrige Platane,Platanus acerifolia,11.2,Linde,Tilia,30.3,Malvengewächse,Malvaceae,30.3,509,Linde,32.6,44,Platane,31.8
+02200212,Graefekiez Süd,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,353,0,gelb,1.61,Gemeine Rosskastanie,Aesculus hippocastanum,16.1,Linde,Tilia,27.8,Seifenbaumgewächse,Sapindaceae,32.0,338,Linde,28.1,15,Maulbeerbaum,20.0
+02200213,Graefekiez Nord,Friedrichshain-Kreuzberg,Tempelhofer Vorstadt,805,0,gelb,1.78,Gleditschie,Gleditsia triacanthos,17.8,Linde,Tilia,33.5,Malvengewächse,Malvaceae,33.5,784,Linde,34.3,21,Esche,19.0
+02300314,Oranienplatz,Friedrichshain-Kreuzberg,Nördliche Luisenstadt,258,0,gelb,1.94,Baum-Hasel,Corylus colurna,19.4,Linde,Tilia,32.2,Malvengewächse,Malvaceae,32.2,245,Linde,33.1,13,Esche,23.1
+02300315,Lausitzer Platz,Friedrichshain-Kreuzberg,Nördliche Luisenstadt,468,0,gelb,1.74,Feld-Ahorn,Acer campestre,11.3,Linde,Tilia,34.8,Malvengewächse,Malvaceae,34.8,413,Linde,38.5,55,Birnbaum,43.6
+02300316,Köpenicker Straße,Friedrichshain-Kreuzberg,Nördliche Luisenstadt,364,0,rot,3.65,Silber-Linde,Tilia tomentosa,27.7,Linde,Tilia,73.1,Malvengewächse,Malvaceae,73.1,324,Linde,79.0,40,Birnbaum,55.0
+02300417,Reichenberger Straße West,Friedrichshain-Kreuzberg,Südliche Luisenstadt,403,0,rot,3.21,Spitz-Ahorn,Acer platanoides,19.9,Linde,Tilia,64.3,Malvengewächse,Malvaceae,64.3,398,Linde,64.3,5,Linde,60.0
+02300418,Reichenberger Straße Ost,Friedrichshain-Kreuzberg,Südliche Luisenstadt,662,0,rot,3.22,Holländische Linde,Tilia intermedia,10.9,Linde,Tilia,64.4,Malvengewächse,Malvaceae,64.4,632,Linde,66.6,30,Eiche,43.3
+02300419,Wrangelkiez,Friedrichshain-Kreuzberg,Südliche Luisenstadt,666,0,orange,2.40,Spitz-Ahorn,Acer platanoides,24.0,Linde,Tilia,30.0,Malvengewächse,Malvaceae,30.0,606,Linde,31.4,60,Hasel,23.3
+02400520,Barnimkiez,Friedrichshain-Kreuzberg,Karl-Marx-Allee Nord,173,0,orange,2.37,Winter-Linde,Tilia cordata,23.7,Linde,Tilia,46.8,Malvengewächse,Malvaceae,46.8,156,Linde,48.7,17,Ahorn,29.4
+02400521,Friedenstraße,Friedrichshain-Kreuzberg,Karl-Marx-Allee Nord,500,0,rot,6.90,Holländische Linde,Tilia intermedia,69.0,Linde,Tilia,83.6,Malvengewächse,Malvaceae,83.6,492,Linde,83.7,8,Linde,75.0
+02400522,Richard-Sorge-Viertel,Friedrichshain-Kreuzberg,Karl-Marx-Allee Nord,642,0,rot,3.47,Baum-Hasel,Corylus colurna,34.7,Linde,Tilia,43.1,Malvengewächse,Malvaceae,43.1,573,Linde,47.5,69,Mehlbeere oder Eberesche,40.6
+02400623,Andreasviertel,Friedrichshain-Kreuzberg,Karl-Marx-Allee Süd,384,0,rot,3.31,Spitz-Ahorn,Acer platanoides,33.1,Ahorn,Acer,61.5,Seifenbaumgewächse,Sapindaceae,62.5,382,Ahorn,61.8,2,Linde,50.0
+02400624,Weberwiese,Friedrichshain-Kreuzberg,Karl-Marx-Allee Süd,369,0,orange,2.38,Holländische Linde,Tilia intermedia,23.8,Linde,Tilia,46.3,Malvengewächse,Malvaceae,46.3,331,Linde,50.2,38,Robinie,28.9
+02400625,Wriezener Bahnhof,Friedrichshain-Kreuzberg,Karl-Marx-Allee Süd,378,0,rot,3.49,Silber-Linde,Tilia tomentosa,34.9,Linde,Tilia,64.8,Malvengewächse,Malvaceae,64.8,346,Linde,67.1,32,Esche,59.4
+02500726,Hausburgviertel,Friedrichshain-Kreuzberg,Frankfurter Allee Nord,452,0,rot,3.26,Winter-Linde,Tilia cordata,24.3,Linde,Tilia,65.3,Malvengewächse,Malvaceae,65.3,404,Linde,68.3,48,Linde,39.6
+02500727,Forckenbeckplatz,Friedrichshain-Kreuzberg,Frankfurter Allee Nord,423,0,rot,4.70,Holländische Linde,Tilia intermedia,47.0,Linde,Tilia,55.3,Malvengewächse,Malvaceae,55.3,398,Linde,57.3,25,Hasel,64.0
+02500728,Samariterviertel,Friedrichshain-Kreuzberg,Frankfurter Allee Nord,455,0,orange,2.66,Holländische Linde,Tilia intermedia,26.6,Linde,Tilia,43.5,Malvengewächse,Malvaceae,43.5,425,Linde,46.6,30,Eisenholzbaum,36.7
+02500729,Pettenkofer Straße,Friedrichshain-Kreuzberg,Frankfurter Allee Nord,237,0,rot,3.50,Holländische Linde,Tilia intermedia,35.0,Linde,Tilia,37.6,Malvengewächse,Malvaceae,37.6,213,Linde,41.3,24,Esche,37.5
+02500830,Niederbarnimstraße,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,203,0,rot,3.79,Holländische Linde,Tilia intermedia,37.9,Linde,Tilia,55.7,Malvengewächse,Malvaceae,55.7,186,Linde,58.6,17,Ginkgo,35.3
+02500831,Wismarplatz,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,557,0,rot,4.27,Holländische Linde,Tilia intermedia,42.7,Linde,Tilia,78.1,Malvengewächse,Malvaceae,78.1,537,Linde,78.4,20,Linde,70.0
+02500832,Traveplatz,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,470,0,rot,5.66,Holländische Linde,Tilia intermedia,56.6,Linde,Tilia,75.5,Malvengewächse,Malvaceae,75.5,422,Linde,78.7,48,Linde,47.9
+02500833,Boxhagener Platz,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,681,0,rot,4.23,Holländische Linde,Tilia intermedia,42.3,Linde,Tilia,72.1,Malvengewächse,Malvaceae,72.1,624,Linde,74.8,57,Linde,42.1
+02500834,Revaler Straße,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,642,0,orange,2.26,Holländische Linde,Tilia intermedia,21.3,Linde,Tilia,45.2,Malvengewächse,Malvaceae,45.2,562,Linde,47.9,80,Birnbaum,31.2
+02500835,Stralauer Kiez,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,337,0,gelb,1.90,Italienische Pyramiden-Pappel,Populus nigra,19.0,Pappel,Populus,19.3,Rosengewächse,Rosaceae,23.1,305,Pappel,21.3,32,Gleditschie,18.8
+02500836,Stralauer Halbinsel,Friedrichshain-Kreuzberg,Frankfurter Allee Süd FK,308,0,gelb,1.88,Feld-Ahorn,Acer campestre,18.5,Ahorn,Acer,37.7,Seifenbaumgewächse,Sapindaceae,37.7,270,Ahorn,42.6,38,Eiche,60.5
+03100101,Bucher Forst,Pankow,Buch,2025,0,rot,3.04,Stiel-Eiche,Quercus robur,30.4,Linde,Tilia,34.2,Malvengewächse,Malvaceae,34.2,1770,Linde,37.0,255,Eiche,29.0
+03100102,Klinikum Buch,Pankow,Buch,496,0,orange,2.94,Winter-Linde,Tilia cordata,29.4,Linde,Tilia,51.2,Malvengewächse,Malvaceae,51.2,456,Linde,54.2,40,Ulme,70.0
+03100103,Karower Chaussee,Pankow,Buch,845,0,orange,2.53,Winter-Linde,Tilia cordata,25.3,Linde,Tilia,39.9,Malvengewächse,Malvaceae,39.9,781,Linde,39.6,64,Linde,43.8
+03200204,Blankenfelde,Pankow,Blankenfelde/Niederschönhausen,1365,0,rot,3.72,Spitz-Ahorn,Acer platanoides,37.2,Ahorn,Acer,44.8,Seifenbaumgewächse,Sapindaceae,48.0,1263,Ahorn,47.8,102,Ulme,84.3
+03200205,Uhlandstraße,Pankow,Blankenfelde/Niederschönhausen,891,0,orange,2.56,Spitz-Ahorn,Acer platanoides,25.6,Ahorn,Acer,34.5,Seifenbaumgewächse,Sapindaceae,39.4,824,Ahorn,34.1,67,Ahorn,38.8
+03200206,Pastor-Niemöller-Platz,Pankow,Blankenfelde/Niederschönhausen,698,0,orange,2.29,Holländische Linde,Tilia intermedia,22.9,Linde,Tilia,41.1,Malvengewächse,Malvaceae,41.1,645,Linde,44.3,53,Ahorn,26.4
+03200207,Herthaplatz,Pankow,Blankenfelde/Niederschönhausen,1061,0,rot,3.18,Spitz-Ahorn,Acer platanoides,10.7,Linde,Tilia,63.6,Malvengewächse,Malvaceae,63.6,973,Linde,69.3,88,Ahorn,84.1
+03200308,Nisbléstraße,Pankow,Buchholz,563,0,rot,3.89,Holländische Linde,Tilia intermedia,38.9,Linde,Tilia,70.0,Malvengewächse,Malvaceae,70.0,504,Linde,77.6,59,Hopfenbuche,25.4
+03200309,Eddastraße,Pankow,Buchholz,794,0,orange,2.00,Spitz-Ahorn,Acer platanoides,9.8,Linde,Tilia,40.1,Malvengewächse,Malvaceae,40.1,678,Linde,44.4,116,Kirsche oder Pflaume,19.8
+03200310,Krugpfuhl,Pankow,Buchholz,854,0,gelb,1.76,Stiel-Eiche,Quercus robur,17.6,Eiche,Quercus,19.4,Buchengewächse,Fagaceae,19.9,640,Eiche,22.2,214,Erle,27.6
+03300411,Karow Nord,Pankow,Karow,1726,0,orange,2.67,Gewöhnliche Esche,Fraxinus excelsior,26.7,Esche,Fraxinus,26.8,Ölbaumgewächse,Oleaceae,26.8,1671,Esche,27.7,55,Hopfenbuche,76.4
+03300412,Karow Bahnhof,Pankow,Karow,1707,0,gelb,1.17,Winter-Linde,Tilia cordata,9.3,Linde,Tilia,23.5,Malvengewächse,Malvaceae,23.5,1545,Linde,26.0,162,Hainbuche,30.2
+03300413,Karow Ost,Pankow,Karow,526,0,gelb,1.98,Holländische Linde,Tilia intermedia,19.8,Linde,Tilia,32.7,Malvengewächse,Malvaceae,32.7,501,Linde,33.9,25,Eiche,68.0
+03300514,Blankenburg,Pankow,Blankenburg/Heinersdorf/Märchenland,2195,0,gelb,1.82,Spitz-Ahorn,Acer platanoides,16.8,Linde,Tilia,36.4,Malvengewächse,Malvaceae,36.4,2100,Linde,36.7,95,Linde,30.5
+03300515,Blankenburger Süden,Pankow,Blankenburg/Heinersdorf/Märchenland,340,0,rot,5.62,Gemeine Rosskastanie,Aesculus hippocastanum,56.2,Rosskastanie,Aesculus,56.2,Seifenbaumgewächse,Sapindaceae,56.2,340,Rosskastanie,56.2,0,,
+03300516,Heinersdorf,Pankow,Blankenburg/Heinersdorf/Märchenland,805,0,orange,2.22,Winter-Linde,Tilia cordata,19.5,Linde,Tilia,44.3,Malvengewächse,Malvaceae,44.3,766,Linde,46.5,39,Amberbaum,53.8
+03300517,Märchenland,Pankow,Blankenburg/Heinersdorf/Märchenland,1261,0,orange,2.09,Spitz-Ahorn,Acer platanoides,20.9,Ahorn,Acer,30.5,Seifenbaumgewächse,Sapindaceae,31.8,1260,Ahorn,30.6,1,Rosskastanie,100.0
+03400618,Rosenthal,Pankow,Schönholz/Wilhelmsruh/Rosenthal,365,0,rot,3.56,Spitz-Ahorn,Acer platanoides,35.6,Ahorn,Acer,43.6,Seifenbaumgewächse,Sapindaceae,49.0,353,Ahorn,43.6,12,Ahorn,41.7
+03400619,Wilhelmsruh,Pankow,Schönholz/Wilhelmsruh/Rosenthal,1279,0,orange,2.03,Holländische Linde,Tilia intermedia,20.3,Linde,Tilia,40.4,Malvengewächse,Malvaceae,40.4,1156,Linde,43.3,123,Ahorn,24.4
+03400620,Schönholz,Pankow,Schönholz/Wilhelmsruh/Rosenthal,627,0,orange,2.32,Gemeine Rosskastanie,Aesculus hippocastanum,15.9,Ahorn,Acer,36.4,Seifenbaumgewächse,Sapindaceae,69.7,502,Ahorn,42.2,125,Rosskastanie,27.2
+03400721,Florakiez,Pankow,Pankow Zentrum,605,0,rot,3.09,Winter-Linde,Tilia cordata,15.9,Linde,Tilia,61.8,Malvengewächse,Malvaceae,61.8,537,Linde,65.7,68,Linde,30.9
+03400722,Parkstraße,Pankow,Pankow Zentrum,319,0,rot,4.33,Winter-Linde,Tilia cordata,43.3,Linde,Tilia,85.0,Malvengewächse,Malvaceae,85.0,315,Linde,85.7,4,Ahorn,75.0
+03400723,Garbátyplatz,Pankow,Pankow Zentrum,584,0,rot,3.79,Winter-Linde,Tilia cordata,35.4,Linde,Tilia,75.9,Malvengewächse,Malvaceae,75.9,542,Linde,80.8,42,Amberbaum,38.1
+03400724,Wolfshagener Straße,Pankow,Pankow Zentrum,559,0,orange,2.23,Scharlach-Kirsche,Prunus sargentii,9.7,Linde,Tilia,44.5,Malvengewächse,Malvaceae,44.5,436,Linde,55.3,123,Kirsche oder Pflaume,49.6
+03400725,Schlosspark,Pankow,Pankow Zentrum,514,0,orange,2.88,Holländische Linde,Tilia intermedia,15.6,Linde,Tilia,57.6,Malvengewächse,Malvaceae,57.6,465,Linde,57.6,49,Linde,57.1
+03400826,Tiroler Viertel,Pankow,Pankow Süd,673,0,rot,4.18,Winter-Linde,Tilia cordata,34.3,Linde,Tilia,83.7,Malvengewächse,Malvaceae,83.7,669,Linde,83.7,4,Linde,75.0
+03400827,Trelleborger Viertel,Pankow,Pankow Süd,453,0,rot,3.53,Holländische Linde,Tilia intermedia,35.3,Linde,Tilia,68.7,Malvengewächse,Malvaceae,68.7,391,Linde,76.7,62,Ahorn,35.5
+03400828,Spiekermann Straße,Pankow,Pankow Süd,263,0,orange,2.79,Spitz-Ahorn,Acer platanoides,21.7,Linde,Tilia,55.9,Malvengewächse,Malvaceae,55.9,229,Linde,62.9,34,Hopfenbuche,32.4
+03400829,Arnold-Zweig-Straße,Pankow,Pankow Süd,469,0,rot,3.82,Winter-Linde,Tilia cordata,38.2,Linde,Tilia,52.5,Malvengewächse,Malvaceae,52.5,323,Linde,58.2,146,Linde,39.7
+03400830,Kissingenviertel,Pankow,Pankow Süd,1010,0,orange,2.09,Ahornblättrige Platane,Platanus acerifolia,20.9,Linde,Tilia,36.0,Malvengewächse,Malvaceae,36.0,751,Linde,44.3,259,Mehlbeere oder Eberesche,47.5
+03400831,Pankower Tor,Pankow,Pankow Süd,285,0,rot,3.96,Ahornblättrige Platane,Platanus acerifolia,39.6,Platane,Platanus,39.6,Platanengewächse,Platanaceae,39.6,279,Platane,40.5,6,Linde,83.3
+03500932,Bühringstraße,Pankow,Weißensee,632,0,orange,2.52,Winter-Linde,Tilia cordata,20.4,Linde,Tilia,50.3,Malvengewächse,Malvaceae,50.3,564,Linde,55.3,68,Hopfenbuche,36.8
+03500933,Weißer See,Pankow,Weißensee,575,0,rot,3.74,Winter-Linde,Tilia cordata,34.8,Linde,Tilia,74.8,Malvengewächse,Malvaceae,74.8,534,Linde,74.5,41,Linde,78.0
+03500934,Weißenseer Spitze,Pankow,Weißensee,966,0,rot,5.32,Winter-Linde,Tilia cordata,53.2,Linde,Tilia,85.7,Malvengewächse,Malvaceae,85.7,929,Linde,88.7,37,Kirsche oder Pflaume,62.2
+03500935,Behaimstraße,Pankow,Weißensee,565,0,rot,5.50,Winter-Linde,Tilia cordata,55.0,Linde,Tilia,83.4,Malvengewächse,Malvaceae,83.4,547,Linde,85.2,18,Linde,27.8
+03500936,Komponistenviertel Weißensee,Pankow,Weißensee,805,0,rot,4.37,Winter-Linde,Tilia cordata,43.7,Linde,Tilia,66.1,Malvengewächse,Malvaceae,66.1,794,Linde,67.0,11,Blasenesche,27.3
+03501037,Rathaus Weißensee,Pankow,Weißensee Ost,854,0,orange,2.24,Ahornblättrige Platane,Platanus acerifolia,22.4,Linde,Tilia,41.2,Malvengewächse,Malvaceae,41.2,850,Linde,41.4,4,Ulme,75.0
+03501038,Hansastraße,Pankow,Weißensee Ost,907,0,orange,2.60,Spitz-Ahorn,Acer platanoides,26.0,Ahorn,Acer,50.2,Seifenbaumgewächse,Sapindaceae,50.6,905,Ahorn,50.2,2,Ahorn,50.0
+03601139,Norweger Viertel,Pankow,Prenzlauer Berg Nordwest,221,0,orange,2.58,Winter-Linde,Tilia cordata,25.8,Linde,Tilia,39.4,Malvengewächse,Malvaceae,39.4,197,Linde,42.1,24,Kirsche oder Pflaume,41.7
+03601140,Malmöer Straße,Pankow,Prenzlauer Berg Nordwest,555,0,orange,2.05,Winter-Linde,Tilia cordata,20.5,Linde,Tilia,30.5,Malvengewächse,Malvaceae,30.5,501,Linde,33.7,54,Magnolie,20.4
+03601141,Arnimplatz,Pankow,Prenzlauer Berg Nordwest,614,0,rot,4.19,Winter-Linde,Tilia cordata,41.9,Linde,Tilia,51.1,Malvengewächse,Malvaceae,51.1,536,Linde,57.5,78,Ahorn,37.2
+03601142,Falkplatz,Pankow,Prenzlauer Berg Nordwest,843,0,orange,2.19,Winter-Linde,Tilia cordata,21.9,Linde,Tilia,29.4,Malvengewächse,Malvaceae,29.4,805,Linde,30.7,38,Ahorn,47.4
+03601243,Rodenbergstraße,Pankow,Prenzlauer Berg Nord,740,0,orange,2.04,Winter-Linde,Tilia cordata,20.4,Linde,Tilia,40.0,Malvengewächse,Malvaceae,40.0,667,Linde,43.8,73,Esche,31.5
+03601244,Humannplatz,Pankow,Prenzlauer Berg Nord,573,0,gelb,1.57,Spitz-Ahorn,Acer platanoides,14.7,Linde,Tilia,31.4,Malvengewächse,Malvaceae,31.4,546,Linde,32.8,27,Ahorn,40.7
+03601245,Ostseestraße,Pankow,Prenzlauer Berg Nord,1173,0,orange,2.56,Winter-Linde,Tilia cordata,25.6,Linde,Tilia,32.3,Malvengewächse,Malvaceae,32.3,1089,Linde,34.5,84,Esche,39.3
+03601346,Gethsemanekirche,Pankow,Helmholtzplatz,271,0,gelb,1.88,Hainbuche,Carpinus betulus,18.8,Hainbuche,Carpinus,18.8,Rosengewächse,Rosaceae,26.6,205,Hainbuche,24.4,66,Esche,39.4
+03601347,Helmholtzplatz,Pankow,Helmholtzplatz,264,0,rot,3.14,Winter-Linde,Tilia cordata,31.4,Linde,Tilia,45.5,Malvengewächse,Malvaceae,45.5,214,Linde,47.7,50,Linde,36.0
+03601348,Senefelderstraße,Pankow,Helmholtzplatz,355,0,rot,3.69,Spitz-Ahorn,Acer platanoides,36.9,Ahorn,Acer,60.6,Seifenbaumgewächse,Sapindaceae,60.6,313,Ahorn,65.8,42,Hainbuche,23.8
+03601449,Michelangelostraße,Pankow,Prenzlauer Berg Ost,963,0,gelb,1.69,Spitz-Ahorn,Acer platanoides,16.0,Ahorn,Acer,33.7,Seifenbaumgewächse,Sapindaceae,39.8,959,Ahorn,33.9,4,Kirsche oder Pflaume,100.0
+03601450,Volkspark Prenzlauer Berg,Pankow,Prenzlauer Berg Ost,673,0,gelb,1.65,Ahornblättrige Platane,Platanus acerifolia,16.5,Ahorn,Acer,25.6,Seifenbaumgewächse,Sapindaceae,25.7,653,Ahorn,26.2,20,Weißdorn,50.0
+03601451,Anton-Saefkow-Park,Pankow,Prenzlauer Berg Ost,456,0,orange,2.11,Spitz-Ahorn,Acer platanoides,16.9,Linde,Tilia,42.1,Malvengewächse,Malvaceae,42.1,447,Linde,43.0,9,Kirsche oder Pflaume,100.0
+03601452,Velodrom,Pankow,Prenzlauer Berg Ost,287,0,orange,2.58,Ahornblättrige Platane,Platanus acerifolia,25.8,Linde,Tilia,36.9,Malvengewächse,Malvaceae,36.9,273,Linde,38.5,14,Magnolie,57.1
+03601453,Alter Schlachthof,Pankow,Prenzlauer Berg Ost,620,0,rot,3.21,Winter-Linde,Tilia cordata,32.1,Linde,Tilia,49.7,Malvengewächse,Malvaceae,49.7,620,Linde,49.7,0,,
+03701554,Teutoburger Platz,Pankow,Prenzlauer Berg Südwest,677,0,orange,2.33,Winter-Linde,Tilia cordata,17.6,Linde,Tilia,46.7,Malvengewächse,Malvaceae,46.7,618,Linde,51.0,59,Weißdorn,25.4
+03701555,Sredzkistraße,Pankow,Prenzlauer Berg Südwest,394,0,orange,2.03,Spitz-Ahorn,Acer platanoides,20.3,Linde,Tilia,38.6,Malvengewächse,Malvaceae,38.6,391,Linde,38.9,3,Rosskastanie,33.3
+03701556,Kollwitzplatz,Pankow,Prenzlauer Berg Südwest,587,0,orange,2.92,Winter-Linde,Tilia cordata,17.7,Linde,Tilia,58.4,Malvengewächse,Malvaceae,58.4,566,Linde,60.4,21,Weißdorn,38.1
+03701657,Thälmannpark,Pankow,Prenzlauer Berg Süd,490,0,gelb,1.86,Winter-Linde,Tilia cordata,18.6,Linde,Tilia,35.3,Malvengewächse,Malvaceae,35.3,467,Linde,37.0,23,Esche,43.5
+03701658,Christburger Straße,Pankow,Prenzlauer Berg Süd,317,0,rot,3.19,Spitz-Ahorn,Acer platanoides,20.2,Ahorn,Acer,63.7,Seifenbaumgewächse,Sapindaceae,64.0,293,Ahorn,64.8,24,Ahorn,50.0
+03701659,Immanuelkirchstraße,Pankow,Prenzlauer Berg Süd,260,0,orange,2.27,Chinesische Wild-Birne,Pyrus calleryana,22.7,Linde,Tilia,26.9,Rosengewächse,Rosaceae,37.7,242,Linde,26.0,18,Weißdorn,38.9
+03701660,Bötzowstraße,Pankow,Prenzlauer Berg Süd,642,0,orange,2.29,Spitz-Ahorn,Acer platanoides,22.9,Ahorn,Acer,35.8,Seifenbaumgewächse,Sapindaceae,37.1,603,Ahorn,36.8,39,Kirsche oder Pflaume,51.3
+04100101,Jungfernheide/Plötzensee,Charlottenburg-Wilmersdorf,Charlottenburg Nord,1755,0,gelb,1.85,Holländische Linde,Tilia intermedia,17.9,Linde,Tilia,37.1,Malvengewächse,Malvaceae,37.1,1675,Linde,38.9,52,Eiche,51.9
+04100102,Paul-Hertz-Siedlung,Charlottenburg-Wilmersdorf,Charlottenburg Nord,266,0,orange,2.11,Spitz-Ahorn,Acer platanoides,21.1,Ahorn,Acer,30.5,Seifenbaumgewächse,Sapindaceae,31.2,266,Ahorn,30.5,0,,
+04200203,Olympiagelände,Charlottenburg-Wilmersdorf,Heerstraße,520,0,rot,3.17,Winter-Linde,Tilia cordata,31.7,Linde,Tilia,44.2,Malvengewächse,Malvaceae,44.2,494,Linde,42.3,26,Linde,80.8
+04200204,Angerburger Allee,Charlottenburg-Wilmersdorf,Heerstraße,341,0,rot,3.05,Stiel-Eiche,Quercus robur,30.5,Eiche,Quercus,43.4,Buchengewächse,Fagaceae,43.4,332,Eiche,44.6,9,Ahorn,88.9
+04200205,Flatowallee,Charlottenburg-Wilmersdorf,Heerstraße,466,0,orange,2.85,Silber-Linde,Tilia tomentosa,23.4,Linde,Tilia,57.1,Malvengewächse,Malvaceae,57.1,445,Linde,58.4,21,Kirsche oder Pflaume,28.6
+04200206,Kranzallee,Charlottenburg-Wilmersdorf,Heerstraße,1296,0,rot,3.19,Ahornblättrige Platane,Platanus acerifolia,31.9,Platane,Platanus,32.0,Platanengewächse,Platanaceae,32.0,1186,Platane,34.8,109,Hainbuche,43.1
+04200207,Eichkamp,Charlottenburg-Wilmersdorf,Heerstraße,1298,0,rot,4.65,Stiel-Eiche,Quercus robur,46.5,Eiche,Quercus,52.5,Buchengewächse,Fagaceae,52.7,1232,Eiche,54.6,66,Birnbaum,22.7
+04200308,Branitzer Platz,Charlottenburg-Wilmersdorf,Westend,1264,0,gelb,1.80,Winter-Linde,Tilia cordata,18.0,Linde,Tilia,26.2,Malvengewächse,Malvaceae,26.2,1103,Linde,23.8,161,Linde,42.2
+04200309,Neu Westend,Charlottenburg-Wilmersdorf,Westend,1114,0,orange,2.37,Winter-Linde,Tilia cordata,23.7,Linde,Tilia,30.3,Malvengewächse,Malvaceae,30.3,1003,Linde,31.4,111,Linde,19.8
+04200310,Fürstenplatz,Charlottenburg-Wilmersdorf,Westend,1738,0,rot,3.53,Winter-Linde,Tilia cordata,35.3,Linde,Tilia,37.3,Malvengewächse,Malvaceae,37.3,1553,Linde,41.0,185,Apfelbaum,23.2
+04200311,Königin-Elisabeth-Straße,Charlottenburg-Wilmersdorf,Westend,1163,0,orange,2.85,Stiel-Eiche,Quercus robur,28.5,Eiche,Quercus,31.4,Buchengewächse,Fagaceae,31.4,1102,Eiche,33.0,60,Hainbuche,30.0
+04300412,Schlossgarten,Charlottenburg-Wilmersdorf,Schloss Charlottenburg,163,0,rot,3.65,Winter-Linde,Tilia cordata,36.2,Linde,Tilia,73.0,Malvengewächse,Malvaceae,73.0,128,Linde,75.0,35,Linde,65.7
+04300413,Klausenerplatz,Charlottenburg-Wilmersdorf,Schloss Charlottenburg,424,0,orange,2.10,Holländische Linde,Tilia intermedia,21.0,Linde,Tilia,42.0,Malvengewächse,Malvaceae,42.0,408,Linde,43.4,16,Hainbuche,56.2
+04300414,Schloßstraße,Charlottenburg-Wilmersdorf,Schloss Charlottenburg,926,0,rot,5.39,Winter-Linde,Tilia cordata,53.9,Linde,Tilia,65.3,Malvengewächse,Malvaceae,65.3,872,Linde,67.1,54,Linde,37.0
+04300415,Lietzensee,Charlottenburg-Wilmersdorf,Schloss Charlottenburg,415,0,rot,3.40,Winter-Linde,Tilia cordata,34.0,Linde,Tilia,43.1,Malvengewächse,Malvaceae,43.1,399,Linde,44.4,15,Eiche,46.7
+04300416,Amtsgerichtsplatz,Charlottenburg-Wilmersdorf,Schloss Charlottenburg,798,0,rot,4.79,Winter-Linde,Tilia cordata,47.9,Linde,Tilia,59.4,Malvengewächse,Malvaceae,59.4,735,Linde,63.4,63,Weißdorn,46.0
+04300517,Tegeler Weg,Charlottenburg-Wilmersdorf,Mierendorffplatz,669,0,orange,2.51,Ahornblättrige Platane,Platanus acerifolia,25.1,Linde,Tilia,30.8,Malvengewächse,Malvaceae,30.8,628,Linde,32.3,41,Ahorn,29.3
+04300518,Kaiserin-Augusta-Allee,Charlottenburg-Wilmersdorf,Mierendorffplatz,863,0,orange,2.07,Ahornblättrige Platane,Platanus acerifolia,20.7,Linde,Tilia,31.6,Malvengewächse,Malvaceae,31.6,754,Linde,35.1,109,Ahorn,21.1
+04300619,Alt-Lietzow,Charlottenburg-Wilmersdorf,Otto-Suhr-Allee/Kantstraße,489,0,rot,3.08,Silber-Linde,Tilia tomentosa,28.4,Linde,Tilia,61.6,Malvengewächse,Malvaceae,61.6,456,Linde,63.4,33,Linde,36.4
+04300620,Spreestadt,Charlottenburg-Wilmersdorf,Otto-Suhr-Allee/Kantstraße,611,0,rot,5.42,Winter-Linde,Tilia cordata,54.2,Linde,Tilia,58.4,Malvengewächse,Malvaceae,58.4,587,Linde,59.1,24,Linde,41.7
+04300621,Richard-Wagner-Straße,Charlottenburg-Wilmersdorf,Otto-Suhr-Allee/Kantstraße,563,0,rot,3.96,Winter-Linde,Tilia cordata,39.6,Linde,Tilia,44.2,Malvengewächse,Malvaceae,44.2,526,Linde,45.6,37,Hainbuche,40.5
+04300622,Ernst-Reuter-Platz,Charlottenburg-Wilmersdorf,Otto-Suhr-Allee/Kantstraße,791,0,rot,3.88,Winter-Linde,Tilia cordata,38.8,Linde,Tilia,59.7,Malvengewächse,Malvaceae,59.7,763,Linde,60.6,28,Ahorn,46.4
+04300623,Karl-August-Platz,Charlottenburg-Wilmersdorf,Otto-Suhr-Allee/Kantstraße,645,0,orange,2.64,Winter-Linde,Tilia cordata,26.4,Linde,Tilia,42.9,Malvengewächse,Malvaceae,42.9,609,Linde,44.7,36,Ahorn,41.7
+04300624,Savignyplatz,Charlottenburg-Wilmersdorf,Otto-Suhr-Allee/Kantstraße,640,0,rot,3.52,Winter-Linde,Tilia cordata,35.2,Linde,Tilia,61.7,Malvengewächse,Malvaceae,61.7,612,Linde,61.4,28,Linde,67.9
+04400725,Güterbahnhof Grunewald,Charlottenburg-Wilmersdorf,Grunewald,0,0,zu wenige Bäume,,,,,,,,,,,0,,,0,,
+04400726,Bismarckallee,Charlottenburg-Wilmersdorf,Grunewald,1461,0,gelb,1.84,Spitz-Ahorn,Acer platanoides,18.4,Linde,Tilia,32.7,Seifenbaumgewächse,Sapindaceae,33.0,1359,Linde,34.5,102,Ahorn,30.4
+04400727,Flinsberger Platz,Charlottenburg-Wilmersdorf,Grunewald,1392,0,rot,3.20,Holländische Linde,Tilia intermedia,22.2,Linde,Tilia,64.1,Malvengewächse,Malvaceae,64.1,1358,Linde,64.5,34,Linde,47.1
+04400728,Hagenplatz,Charlottenburg-Wilmersdorf,Grunewald,1139,0,gelb,1.85,Spitz-Ahorn,Acer platanoides,18.5,Linde,Tilia,36.0,Seifenbaumgewächse,Sapindaceae,38.8,1100,Linde,36.5,39,Linde,20.5
+04400729,Hundekehle,Charlottenburg-Wilmersdorf,Grunewald,1099,0,gelb,1.96,Amerikanische Rot-Eiche,Quercus rubra,19.6,Eiche,Quercus,34.8,Buchengewächse,Fagaceae,35.5,1065,Eiche,34.6,34,Ahorn,44.1
+04400830,Forckenbeckstraße,Charlottenburg-Wilmersdorf,Schmargendorf,1181,0,orange,2.96,Spitz-Ahorn,Acer platanoides,23.7,Linde,Tilia,59.3,Malvengewächse,Malvaceae,59.3,1096,Linde,62.8,85,Ulme,45.9
+04400831,Messelpark,Charlottenburg-Wilmersdorf,Schmargendorf,755,0,orange,2.70,Holländische Linde,Tilia intermedia,27.0,Linde,Tilia,46.6,Malvengewächse,Malvaceae,46.6,739,Linde,47.6,16,Erle,56.2
+04400832,Breite Straße,Charlottenburg-Wilmersdorf,Schmargendorf,996,0,orange,2.28,Ahornblättrige Platane,Platanus acerifolia,22.8,Linde,Tilia,43.4,Malvengewächse,Malvaceae,43.4,943,Linde,44.3,53,Kirsche oder Pflaume,32.1
+04400833,Schlangenbader Straße,Charlottenburg-Wilmersdorf,Schmargendorf,502,0,orange,2.24,Stiel-Eiche,Quercus robur,22.1,Eiche,Quercus,44.8,Buchengewächse,Fagaceae,45.0,498,Eiche,45.2,4,Linde,75.0
+04400834,Binger Straße,Charlottenburg-Wilmersdorf,Schmargendorf,634,0,orange,2.53,Spitz-Ahorn,Acer platanoides,20.5,Linde,Tilia,50.6,Malvengewächse,Malvaceae,50.6,608,Linde,49.7,26,Linde,73.1
+04400835,Rüdesheimer Platz,Charlottenburg-Wilmersdorf,Schmargendorf,1563,0,orange,2.39,Spitz-Ahorn,Acer platanoides,16.6,Linde,Tilia,47.9,Malvengewächse,Malvaceae,47.9,1478,Linde,48.0,85,Linde,44.7
+04500936,Droysenstraße,Charlottenburg-Wilmersdorf,Halensee,446,0,rot,4.06,Winter-Linde,Tilia cordata,40.6,Linde,Tilia,47.8,Malvengewächse,Malvaceae,47.8,436,Linde,48.2,10,Rosskastanie,30.0
+04500937,Halensee,Charlottenburg-Wilmersdorf,Halensee,812,0,orange,2.67,Ahornblättrige Platane,Platanus acerifolia,24.1,Linde,Tilia,53.4,Malvengewächse,Malvaceae,53.4,787,Linde,54.8,25,Ahorn,56.0
+04500938,Hochmeisterplatz,Charlottenburg-Wilmersdorf,Halensee,789,0,orange,2.74,Holländische Linde,Tilia intermedia,17.1,Linde,Tilia,54.9,Malvengewächse,Malvaceae,54.9,744,Linde,56.3,45,Linde,31.1
+04500939,Eisenzahnstraße,Charlottenburg-Wilmersdorf,Halensee,952,0,rot,3.29,Ahornblättrige Platane,Platanus acerifolia,32.9,Platane,Platanus,33.0,Platanengewächse,Platanaceae,33.0,936,Platane,33.3,16,Ahorn,62.5
+04501040,Hindemithplatz,Charlottenburg-Wilmersdorf,Lietzenburger Straße,478,0,rot,3.41,Winter-Linde,Tilia cordata,34.1,Linde,Tilia,46.4,Malvengewächse,Malvaceae,46.4,463,Linde,47.1,15,Ahorn,40.0
+04501041,George-Grosz-Platz,Charlottenburg-Wilmersdorf,Lietzenburger Straße,658,0,rot,3.05,Winter-Linde,Tilia cordata,30.5,Linde,Tilia,52.1,Malvengewächse,Malvaceae,52.1,627,Linde,53.1,31,Ahorn,35.5
+04501042,Breitscheidplatz,Charlottenburg-Wilmersdorf,Lietzenburger Straße,698,0,rot,3.78,Ahornblättrige Platane,Platanus acerifolia,37.8,Platane,Platanus,37.8,Platanengewächse,Platanaceae,37.8,672,Platane,38.5,26,Ahorn,34.6
+04501043,Preußenpark,Charlottenburg-Wilmersdorf,Lietzenburger Straße,1082,0,orange,2.80,Spitz-Ahorn,Acer platanoides,15.7,Linde,Tilia,55.9,Malvengewächse,Malvaceae,55.9,1013,Linde,57.2,69,Linde,37.7
+04501044,Ludwigkirchplatz,Charlottenburg-Wilmersdorf,Lietzenburger Straße,405,0,rot,3.70,Spitz-Ahorn,Acer platanoides,37.0,Ahorn,Acer,38.5,Seifenbaumgewächse,Sapindaceae,38.5,382,Ahorn,39.0,23,Hainbuche,43.5
+04501045,Schaperstraße,Charlottenburg-Wilmersdorf,Lietzenburger Straße,1139,0,orange,2.47,Spitz-Ahorn,Acer platanoides,24.7,Linde,Tilia,39.3,Malvengewächse,Malvaceae,39.3,1126,Linde,39.3,13,Linde,46.2
+04501146,Barstraße,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,537,0,orange,2.32,Spitz-Ahorn,Acer platanoides,17.7,Linde,Tilia,46.4,Malvengewächse,Malvaceae,46.4,523,Linde,46.5,14,Ahorn,50.0
+04501147,Leon-Jessel-Platz,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,429,0,orange,2.82,Spitz-Ahorn,Acer platanoides,28.2,Linde,Tilia,39.2,Malvengewächse,Malvaceae,39.2,405,Linde,39.5,24,Linde,33.3
+04501148,Brabanter Platz,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,648,0,orange,2.65,Amerikanische Linde,Tilia americana,16.2,Linde,Tilia,53.1,Malvengewächse,Malvaceae,53.1,632,Linde,53.2,16,Ahorn,50.0
+04501149,Nikolsburger Platz,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,582,0,rot,3.23,Spitz-Ahorn,Acer platanoides,32.3,Linde,Tilia,38.8,Malvengewächse,Malvaceae,38.8,553,Linde,37.6,29,Linde,62.1
+04501150,Wilhelmsaue,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,315,0,orange,2.86,Spitz-Ahorn,Acer platanoides,28.6,Linde,Tilia,50.8,Malvengewächse,Malvaceae,50.8,307,Linde,50.8,8,Linde,50.0
+04501151,Hildegardstraße,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,513,0,orange,2.36,Spitz-Ahorn,Acer platanoides,18.7,Linde,Tilia,47.2,Malvengewächse,Malvaceae,47.2,497,Linde,47.5,16,Linde,37.5
+04501152,Prager Platz,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,695,0,orange,2.97,Amerikanische Linde,Tilia americana,23.3,Linde,Tilia,59.4,Malvengewächse,Malvaceae,59.4,652,Linde,57.5,42,Linde,90.5
+04501153,Babelsberger Straße,Charlottenburg-Wilmersdorf,Volkspark Wilmersdorf,700,0,orange,2.54,Spitz-Ahorn,Acer platanoides,25.4,Linde,Tilia,40.3,Malvengewächse,Malvaceae,40.3,698,Linde,40.3,2,Ahorn,50.0
+05100101,Hakenfelde Nord,Spandau,Hakenfelde,1365,11,rot,5.01,Stiel-Eiche,Quercus robur,50.1,Eiche,Quercus,51.3,Buchengewächse,Fagaceae,52.1,1357,Eiche,51.6,8,Ahorn,50.0
+05100102,Am Forstacker,Spandau,Hakenfelde,16,0,zu wenige Bäume,7.50,Winter-Linde,Tilia cordata,75.0,Linde,Tilia,75.0,Malvengewächse,Malvaceae,75.0,15,Linde,73.3,1,Linde,100.0
+05100103,Mertensstraße,Spandau,Hakenfelde,282,3,orange,2.98,Stiel-Eiche,Quercus robur,29.8,Eiche,Quercus,29.8,Buchengewächse,Fagaceae,29.8,255,Eiche,32.9,27,Ahorn,96.3
+05100104,Maselake,Spandau,Hakenfelde,355,11,rot,4.76,Winter-Linde,Tilia cordata,47.6,Linde,Tilia,51.8,Malvengewächse,Malvaceae,51.8,312,Linde,59.0,43,Hopfenbuche,51.2
+05100105,Amorbacher Weg,Spandau,Hakenfelde,1372,11,orange,2.54,Winter-Linde,Tilia cordata,25.4,Linde,Tilia,31.2,Malvengewächse,Malvaceae,31.2,1286,Eiche,32.1,86,Weißdorn,25.6
+05100206,Griesingerstraße,Spandau,Falkenhagener Feld,201,6,rot,3.43,Stiel-Eiche,Quercus robur,34.3,Eiche,Quercus,35.3,Buchengewächse,Fagaceae,36.3,195,Eiche,36.4,6,Ahorn,50.0
+05100207,An der Tränke,Spandau,Falkenhagener Feld,22,0,zu wenige Bäume,4.09,Sand-Birke,Betula pendula,40.9,Birke,Betula,40.9,Birkengewächse,Betulaceae,45.5,22,Birke,40.9,0,,
+05100208,Im Spektefeld,Spandau,Falkenhagener Feld,275,3,rot,3.60,Spitz-Ahorn,Acer platanoides,36.0,Ahorn,Acer,36.0,Seifenbaumgewächse,Sapindaceae,36.7,211,Ahorn,46.0,64,Linde,25.0
+05100209,Westerwaldstraße,Spandau,Falkenhagener Feld,117,0,orange,2.74,Spitz-Ahorn,Acer platanoides,27.4,Ahorn,Acer,35.0,Seifenbaumgewächse,Sapindaceae,35.0,74,Ahorn,43.2,43,Linde,23.3
+05100210,Germersheimer Platz,Spandau,Falkenhagener Feld,413,2,orange,2.83,Winter-Linde,Tilia cordata,28.3,Linde,Tilia,28.6,Seifenbaumgewächse,Sapindaceae,29.8,311,Linde,30.2,102,Gleditschie,33.3
+05100211,An der Kappe,Spandau,Falkenhagener Feld,448,1,rot,4.15,Winter-Linde,Tilia cordata,41.5,Linde,Tilia,42.9,Malvengewächse,Malvaceae,42.9,385,Linde,48.1,63,Apfelbaum,33.3
+05100312,Eckschanze,Spandau,Spandau Mitte,396,5,orange,2.90,Winter-Linde,Tilia cordata,29.0,Linde,Tilia,29.0,Seifenbaumgewächse,Sapindaceae,42.9,361,Linde,31.0,35,Ahorn,40.0
+05100313,Eiswerder,Spandau,Spandau Mitte,316,5,orange,2.34,Winter-Linde,Tilia cordata,23.4,Linde,Tilia,25.9,Seifenbaumgewächse,Sapindaceae,42.1,215,Linde,36.7,101,Ahorn,57.4
+05100314,Kurstraße,Spandau,Spandau Mitte,390,0,rot,6.03,Winter-Linde,Tilia cordata,60.3,Linde,Tilia,64.6,Malvengewächse,Malvaceae,64.6,328,Linde,75.6,62,Hasel,51.6
+05100315,Ackerstraße,Spandau,Spandau Mitte,661,1,rot,4.87,Winter-Linde,Tilia cordata,48.7,Linde,Tilia,49.8,Malvengewächse,Malvaceae,49.8,557,Linde,56.0,104,Ginkgo,41.3
+05100316,Carl-Schurz-Straße,Spandau,Spandau Mitte,900,3,orange,2.86,Winter-Linde,Tilia cordata,28.6,Linde,Tilia,30.2,Seifenbaumgewächse,Sapindaceae,32.0,802,Linde,32.9,98,Eiche,24.5
+05100317,Freiheit,Spandau,Spandau Mitte,416,0,rot,5.17,Ahornblättrige Platane,Platanus acerifolia,51.7,Platane,Platanus,51.7,Platanengewächse,Platanaceae,51.7,394,Platane,52.0,22,Hainbuche,45.5
+05200418,Isenburger Weg,Spandau,Brunsbütteler Damm,185,6,orange,2.65,Winter-Linde,Tilia cordata,26.5,Linde,Tilia,27.0,Seifenbaumgewächse,Sapindaceae,35.7,175,Linde,28.6,10,Kirsche oder Pflaume,70.0
+05200419,Am Heideberg,Spandau,Brunsbütteler Damm,688,19,rot,4.75,Winter-Linde,Tilia cordata,47.5,Linde,Tilia,50.0,Malvengewächse,Malvaceae,50.0,664,Linde,51.5,24,Ahorn,75.0
+05200420,Staakener Straße,Spandau,Brunsbütteler Damm,835,4,rot,3.89,Stiel-Eiche,Quercus robur,38.9,Eiche,Quercus,48.0,Buchengewächse,Fagaceae,48.0,801,Eiche,49.9,34,Ulme,50.0
+05200421,Spandauer Straße,Spandau,Brunsbütteler Damm,269,0,rot,8.70,Winter-Linde,Tilia cordata,87.0,Linde,Tilia,87.4,Malvengewächse,Malvaceae,87.4,258,Linde,88.8,11,Linde,54.5
+05200422,Werkstraße,Spandau,Brunsbütteler Damm,263,5,rot,6.05,Winter-Linde,Tilia cordata,60.5,Linde,Tilia,60.5,Malvengewächse,Malvaceae,60.5,178,Linde,89.3,85,Hopfenbuche,43.5
+05200423,Magistratsweg,Spandau,Brunsbütteler Damm,348,2,rot,8.42,Winter-Linde,Tilia cordata,84.2,Linde,Tilia,84.2,Malvengewächse,Malvaceae,84.2,290,Linde,96.6,58,Ahorn,51.7
+05200524,Döberitzer Weg,Spandau,Heerstraße,441,12,rot,5.62,Winter-Linde,Tilia cordata,56.2,Linde,Tilia,56.7,Malvengewächse,Malvaceae,56.7,374,Linde,50.0,67,Linde,94.0
+05200525,Pillnitzer Weg,Spandau,Heerstraße,382,8,rot,3.06,Winter-Linde,Tilia cordata,30.6,Linde,Tilia,30.6,Malvengewächse,Malvaceae,30.6,377,Linde,31.0,5,Stinkesche,60.0
+05200526,Rudolf-Wissell-Großsiedlung,Spandau,Heerstraße,232,1,rot,7.63,Ahornblättrige Platane,Platanus acerifolia,76.3,Platane,Platanus,76.3,Platanengewächse,Platanaceae,76.3,219,Platane,80.8,13,Hasel,100.0
+05200527,Maulbeerallee,Spandau,Heerstraße,379,2,rot,5.83,Spitz-Ahorn,Acer platanoides,58.3,Ahorn,Acer,63.1,Seifenbaumgewächse,Sapindaceae,63.1,360,Ahorn,65.0,19,Hasel,73.7
+05200528,Weinmeisterhornweg,Spandau,Heerstraße,979,12,rot,3.74,Ahornblättrige Platane,Platanus acerifolia,37.4,Platane,Platanus,37.4,Platanengewächse,Platanaceae,37.4,889,Platane,41.2,90,Gleditschie,28.9
+05200629,Borkumer Straße,Spandau,Wilhelmstadt,478,16,rot,4.56,Winter-Linde,Tilia cordata,45.6,Linde,Tilia,45.6,Malvengewächse,Malvaceae,45.6,423,Linde,48.2,55,Linde,25.5
+05200630,Wilhelmstadt West,Spandau,Wilhelmstadt,976,7,rot,3.48,Spitz-Ahorn,Acer platanoides,34.8,Ahorn,Acer,36.9,Seifenbaumgewächse,Sapindaceae,40.1,892,Ahorn,35.5,84,Ahorn,51.2
+05200631,Wilhelmstadt Ost,Spandau,Wilhelmstadt,704,10,rot,5.40,Winter-Linde,Tilia cordata,54.0,Linde,Tilia,54.1,Malvengewächse,Malvaceae,54.1,566,Linde,64.1,138,Ahorn,39.9
+05200632,Tiefwerder,Spandau,Wilhelmstadt,674,5,rot,4.42,Winter-Linde,Tilia cordata,44.2,Linde,Tilia,44.8,Malvengewächse,Malvaceae,44.8,651,Linde,46.4,23,Platane,95.7
+05200633,Graetschelsteig,Spandau,Wilhelmstadt,462,14,rot,4.31,Ahornblättrige Platane,Platanus acerifolia,43.1,Platane,Platanus,43.1,Platanengewächse,Platanaceae,43.1,433,Platane,46.0,29,Ahorn,34.5
+05200634,Börnicker Straße,Spandau,Wilhelmstadt,235,0,rot,6.64,Winter-Linde,Tilia cordata,66.4,Linde,Tilia,66.4,Malvengewächse,Malvaceae,66.4,234,Linde,66.2,1,Linde,100.0
+05300735,Haveleck,Spandau,Haselhorst,274,1,rot,3.25,Gemeine Rosskastanie,Aesculus hippocastanum,32.5,Rosskastanie,Aesculus,32.5,Seifenbaumgewächse,Sapindaceae,56.6,192,Rosskastanie,46.4,82,Ahorn,39.0
+05300736,Zitadellenweg,Spandau,Haselhorst,729,39,rot,4.79,Stiel-Eiche,Quercus robur,47.9,Eiche,Quercus,53.2,Buchengewächse,Fagaceae,53.2,715,Eiche,54.1,14,Esche,78.6
+05300737,Gartenfelder Straße,Spandau,Haselhorst,742,2,rot,3.92,Stiel-Eiche,Quercus robur,39.2,Eiche,Quercus,39.8,Buchengewächse,Fagaceae,39.8,725,Eiche,40.1,17,Linde,35.3
+05300838,Gartenfeld,Spandau,Siemensstadt,1,0,zu wenige Bäume,10.00,Stiel-Eiche,Quercus robur,100.0,Eiche,Quercus,100.0,Buchengewächse,Fagaceae,100.0,1,Eiche,100.0,0,,
+05300839,Rohrdamm,Spandau,Siemensstadt,315,107,rot,6.51,Winter-Linde,Tilia cordata,65.1,Linde,Tilia,66.3,Malvengewächse,Malvaceae,66.3,312,Linde,67.0,3,Stinkesche,100.0
+05300840,Nonnendammallee,Spandau,Siemensstadt,435,1,rot,3.33,Winter-Linde,Tilia cordata,33.3,Linde,Tilia,34.9,Malvengewächse,Malvaceae,34.9,414,Linde,32.1,21,Linde,90.5
+05300841,Siemensdamm,Spandau,Siemensstadt,224,0,rot,5.09,Winter-Linde,Tilia cordata,50.9,Linde,Tilia,57.1,Malvengewächse,Malvaceae,57.1,200,Linde,63.0,24,Hopfenbuche,58.3
+05400942,Alt-Gatow,Spandau,Gatow/Kladow,1045,19,rot,3.22,Spitz-Ahorn,Acer platanoides,32.2,Ahorn,Acer,41.5,Seifenbaumgewächse,Sapindaceae,45.3,1015,Ahorn,41.0,30,Ahorn,60.0
+05400943,Jägerallee,Spandau,Gatow/Kladow,2272,95,orange,2.43,Winter-Linde,Tilia cordata,24.3,Linde,Tilia,24.4,Malvengewächse,Malvaceae,24.4,2129,Linde,25.7,143,Amberbaum,19.6
+05400944,Kladower Damm,Spandau,Gatow/Kladow,451,12,rot,5.90,Winter-Linde,Tilia cordata,59.0,Linde,Tilia,59.9,Malvengewächse,Malvaceae,59.9,446,Linde,59.9,4,Linde,50.0
+05400945,Kafkastraße,Spandau,Gatow/Kladow,338,11,rot,3.14,Spitz-Ahorn,Acer platanoides,31.4,Ahorn,Acer,32.8,Seifenbaumgewächse,Sapindaceae,33.7,332,Ahorn,33.1,6,Mehlbeere oder Eberesche,33.3
+06100101,Fichtenberg,Steglitz-Zehlendorf,Schloßstraße,1205,0,orange,2.37,Winter-Linde,Tilia cordata,23.7,Linde,Tilia,36.7,Malvengewächse,Malvaceae,36.7,1101,Linde,37.3,104,Linde,29.8
+06100102,Schloßstraße,Steglitz-Zehlendorf,Schloßstraße,618,0,rot,3.53,Ahornblättrige Platane,Platanus acerifolia,35.3,Platane,Platanus,35.3,Platanengewächse,Platanaceae,35.3,582,Platane,37.5,36,Amberbaum,30.6
+06100103,Markelstraße,Steglitz-Zehlendorf,Schloßstraße,629,0,orange,2.07,Sommer-Linde,Tilia platyphyllos,16.5,Linde,Tilia,41.5,Malvengewächse,Malvaceae,41.5,568,Linde,44.4,61,Esche,21.3
+06100204,Munsterdamm,Steglitz-Zehlendorf,Albrechtstraße,577,0,orange,2.56,Winter-Linde,Tilia cordata,25.6,Linde,Tilia,47.8,Malvengewächse,Malvaceae,47.8,566,Linde,48.6,11,Schnurbaum,45.5
+06100205,Südende,Steglitz-Zehlendorf,Albrechtstraße,996,0,orange,2.88,Winter-Linde,Tilia cordata,28.8,Linde,Tilia,47.8,Malvengewächse,Malvaceae,47.8,911,Linde,49.5,85,Linde,29.4
+06100206,Stadtpark,Steglitz-Zehlendorf,Albrechtstraße,647,0,gelb,1.80,Winter-Linde,Tilia cordata,14.2,Linde,Tilia,36.0,Malvengewächse,Malvaceae,36.0,578,Linde,37.0,69,Linde,27.5
+06100207,Mittelstraße,Steglitz-Zehlendorf,Albrechtstraße,864,0,orange,2.62,Winter-Linde,Tilia cordata,26.2,Linde,Tilia,35.6,Malvengewächse,Malvaceae,35.6,757,Linde,37.1,107,Linde,25.2
+06100208,Bergstraße,Steglitz-Zehlendorf,Albrechtstraße,830,0,rot,3.29,Winter-Linde,Tilia cordata,32.9,Linde,Tilia,47.7,Malvengewächse,Malvaceae,47.7,783,Linde,50.2,47,Gleditschie,19.1
+06100209,Feuerbachstraße,Steglitz-Zehlendorf,Albrechtstraße,1091,0,gelb,1.54,Spitz-Ahorn,Acer platanoides,15.4,Linde,Tilia,29.1,Seifenbaumgewächse,Sapindaceae,37.6,967,Linde,31.3,124,Ulme,38.7
+06100210,Bismarckstraße,Steglitz-Zehlendorf,Albrechtstraße,509,0,orange,2.10,Spitz-Ahorn,Acer platanoides,21.0,Ahorn,Acer,22.4,Seifenbaumgewächse,Sapindaceae,40.3,469,Ahorn,22.6,40,Ulme,37.5
+06200311,Alt-Lankwitz,Steglitz-Zehlendorf,Lankwitz,745,0,orange,2.87,Winter-Linde,Tilia cordata,28.7,Linde,Tilia,39.2,Malvengewächse,Malvaceae,39.2,692,Linde,40.8,53,Felsenbirne,37.7
+06200312,Komponistenviertel Lankwitz,Steglitz-Zehlendorf,Lankwitz,1265,0,rot,4.51,Spitz-Ahorn,Acer platanoides,45.1,Ahorn,Acer,52.7,Seifenbaumgewächse,Sapindaceae,64.3,1185,Ahorn,54.0,80,Ahorn,33.8
+06200313,Lankwitz Kirche,Steglitz-Zehlendorf,Lankwitz,1015,0,rot,4.90,Winter-Linde,Tilia cordata,49.0,Linde,Tilia,62.6,Malvengewächse,Malvaceae,62.6,963,Linde,64.7,52,Ulme,42.3
+06200314,Kaiser-Wilhelm-Straße,Steglitz-Zehlendorf,Lankwitz,904,0,orange,2.96,Spitz-Ahorn,Acer platanoides,29.6,Linde,Tilia,42.1,Malvengewächse,Malvaceae,42.1,833,Linde,42.3,71,Ulme,45.1
+06200315,Gallwitzallee,Steglitz-Zehlendorf,Lankwitz,740,0,rot,3.74,Winter-Linde,Tilia cordata,37.4,Linde,Tilia,60.7,Malvengewächse,Malvaceae,60.7,707,Linde,60.7,33,Linde,60.6
+06200316,Belßstraße,Steglitz-Zehlendorf,Lankwitz,441,0,rot,3.03,Winter-Linde,Tilia cordata,28.1,Linde,Tilia,60.5,Malvengewächse,Malvaceae,60.5,433,Linde,61.0,8,Mehlbeere oder Eberesche,62.5
+06200317,Lankwitz Süd,Steglitz-Zehlendorf,Lankwitz,1472,0,rot,5.31,Winter-Linde,Tilia cordata,53.1,Linde,Tilia,67.6,Malvengewächse,Malvaceae,67.6,1453,Linde,67.9,19,Linde,47.4
+06200418,Landweg,Steglitz-Zehlendorf,Ostpreußendamm,0,0,zu wenige Bäume,,,,,,,,,,,0,,,0,,
+06200419,Thermometersiedlung,Steglitz-Zehlendorf,Ostpreußendamm,154,0,rot,4.61,Silber-Linde,Tilia tomentosa,46.1,Linde,Tilia,59.1,Malvengewächse,Malvaceae,59.1,147,Linde,57.1,7,Linde,100.0
+06200420,Lichterfelde Süd,Steglitz-Zehlendorf,Ostpreußendamm,933,0,gelb,1.82,Ahornblättrige Platane,Platanus acerifolia,18.2,Linde,Tilia,31.4,Malvengewächse,Malvaceae,31.4,895,Linde,31.4,38,Linde,31.6
+06200421,Königsberger Straße,Steglitz-Zehlendorf,Ostpreußendamm,2022,0,orange,2.55,Winter-Linde,Tilia cordata,25.5,Linde,Tilia,38.6,Seifenbaumgewächse,Sapindaceae,41.5,1958,Linde,39.2,64,Ahorn,21.9
+06200422,Oberhofer Platz,Steglitz-Zehlendorf,Ostpreußendamm,1757,0,orange,2.30,Spitz-Ahorn,Acer platanoides,20.0,Linde,Tilia,45.9,Malvengewächse,Malvaceae,45.9,1585,Linde,47.0,172,Linde,36.0
+06200423,Schütte-Lanz-Straße,Steglitz-Zehlendorf,Ostpreußendamm,1092,0,orange,2.75,Stiel-Eiche,Quercus robur,27.5,Linde,Tilia,37.0,Malvengewächse,Malvaceae,37.0,1021,Linde,39.0,71,Ulme,59.2
+06300524,Berlepschstraße,Steglitz-Zehlendorf,Teltower Damm,1540,0,orange,2.70,Stiel-Eiche,Quercus robur,27.0,Eiche,Quercus,33.9,Buchengewächse,Fagaceae,34.0,1393,Eiche,35.9,146,Eiche,15.1
+06300525,Zehlendorf Süd,Steglitz-Zehlendorf,Teltower Damm,813,0,gelb,1.82,Winter-Linde,Tilia cordata,18.2,Ahorn,Acer,26.3,Seifenbaumgewächse,Sapindaceae,33.5,742,Ahorn,26.8,71,Amberbaum,38.0
+06300526,Zehlendorf Mitte,Steglitz-Zehlendorf,Teltower Damm,1059,0,rot,3.47,Winter-Linde,Tilia cordata,34.7,Linde,Tilia,59.2,Malvengewächse,Malvaceae,59.2,984,Linde,60.8,75,Eiche,38.7
+06300527,Sundgauer Straße,Steglitz-Zehlendorf,Teltower Damm,1201,1,orange,2.49,Stiel-Eiche,Quercus robur,24.9,Linde,Tilia,28.0,Malvengewächse,Malvaceae,28.0,1022,Linde,31.6,179,Eiche,35.2
+06300528,Teltower Damm,Steglitz-Zehlendorf,Teltower Damm,2607,0,gelb,1.30,Stiel-Eiche,Quercus robur,13.0,Linde,Tilia,24.0,Malvengewächse,Malvaceae,24.0,2431,Linde,25.4,176,Kirsche oder Pflaume,23.9
+06300629,Botanischer Garten,Steglitz-Zehlendorf,Drakestraße,1197,0,orange,2.56,Stiel-Eiche,Quercus robur,25.6,Eiche,Quercus,43.9,Buchengewächse,Fagaceae,43.9,1121,Eiche,42.7,76,Eiche,61.8
+06300630,Hindenburgdamm,Steglitz-Zehlendorf,Drakestraße,398,0,rot,4.50,Winter-Linde,Tilia cordata,45.0,Linde,Tilia,49.7,Malvengewächse,Malvaceae,49.7,375,Linde,50.1,23,Linde,43.5
+06300631,Goerzwerke,Steglitz-Zehlendorf,Drakestraße,386,0,orange,2.33,Sommer-Linde,Tilia platyphyllos,23.3,Linde,Tilia,38.6,Malvengewächse,Malvaceae,38.6,381,Linde,39.1,5,Hasel,60.0
+06300632,Schweizer Viertel,Steglitz-Zehlendorf,Drakestraße,2112,0,gelb,1.79,Sommer-Linde,Tilia platyphyllos,13.5,Linde,Tilia,35.8,Malvengewächse,Malvaceae,35.8,1957,Linde,37.8,155,Kirsche oder Pflaume,26.5
+06300633,Augustaplatz,Steglitz-Zehlendorf,Drakestraße,1950,0,rot,3.84,Winter-Linde,Tilia cordata,38.4,Linde,Tilia,59.1,Malvengewächse,Malvaceae,59.1,1765,Linde,60.8,185,Linde,42.7
+06300634,Lichterfelde West,Steglitz-Zehlendorf,Drakestraße,2139,0,orange,2.44,Sommer-Linde,Tilia platyphyllos,24.4,Linde,Tilia,47.7,Malvengewächse,Malvaceae,47.7,2035,Linde,48.1,104,Linde,39.4
+06400735,Wannsee,Steglitz-Zehlendorf,Zehlendorf Südwest,3399,0,gelb,1.69,Stiel-Eiche,Quercus robur,16.9,Linde,Tilia,27.3,Malvengewächse,Malvaceae,27.3,3316,Linde,26.9,83,Linde,41.0
+06400736,Düppel,Steglitz-Zehlendorf,Zehlendorf Südwest,1436,0,orange,2.01,Stiel-Eiche,Quercus robur,20.1,Linde,Tilia,31.4,Malvengewächse,Malvaceae,31.4,1412,Linde,31.8,24,Robinie,54.2
+06400737,Nikolassee,Steglitz-Zehlendorf,Zehlendorf Südwest,6599,2,orange,2.12,Stiel-Eiche,Quercus robur,21.2,Eiche,Quercus,27.9,Buchengewächse,Fagaceae,29.4,6322,Eiche,27.9,277,Eiche,27.4
+06400838,Krumme Lanke,Steglitz-Zehlendorf,Zehlendorf Nord,2445,0,gelb,1.84,Winter-Linde,Tilia cordata,14.4,Linde,Tilia,36.9,Malvengewächse,Malvaceae,36.9,2385,Linde,37.1,60,Eiche,30.0
+06400839,Fischerhüttenstraße,Steglitz-Zehlendorf,Zehlendorf Nord,1603,0,orange,2.43,Winter-Linde,Tilia cordata,22.3,Linde,Tilia,48.6,Malvengewächse,Malvaceae,48.6,1544,Linde,49.8,59,Ulme,18.6
+06400840,Fischtal,Steglitz-Zehlendorf,Zehlendorf Nord,1091,0,orange,2.68,Winter-Linde,Tilia cordata,26.8,Linde,Tilia,32.1,Malvengewächse,Malvaceae,32.1,969,Linde,35.5,122,Mehlbeere oder Eberesche,17.2
+06400841,Zehlendorf Eiche,Steglitz-Zehlendorf,Zehlendorf Nord,1095,0,rot,4.10,Winter-Linde,Tilia cordata,41.0,Linde,Tilia,50.3,Malvengewächse,Malvaceae,50.3,1013,Linde,53.8,82,Ahorn,24.4
+06400842,Hüttenweg,Steglitz-Zehlendorf,Zehlendorf Nord,328,0,orange,2.07,Sand-Birke,Betula pendula,20.7,Eiche,Quercus,21.3,Birkengewächse,Betulaceae,33.5,288,Eiche,24.3,40,Hasel,37.5
+06400843,Thielallee,Steglitz-Zehlendorf,Zehlendorf Nord,2468,0,orange,2.03,Winter-Linde,Tilia cordata,20.3,Linde,Tilia,35.9,Malvengewächse,Malvaceae,35.9,2251,Linde,38.1,217,Robinie,21.7
+06400844,Dahlem,Steglitz-Zehlendorf,Zehlendorf Nord,4755,0,gelb,1.93,Sommer-Linde,Tilia platyphyllos,19.3,Linde,Tilia,35.1,Malvengewächse,Malvaceae,35.1,4502,Linde,36.5,253,Amberbaum,11.9
+07100101,Wittenbergplatz,Tempelhof-Schöneberg,Schöneberg Nordwest,702,0,orange,2.65,Ahornblättrige Platane,Platanus acerifolia,26.5,Linde,Tilia,37.7,Malvengewächse,Malvaceae,37.7,629,Linde,38.6,73,Linde,30.1
+07100102,Kalckreuthstraße,Tempelhof-Schöneberg,Schöneberg Nordwest,823,0,orange,2.66,Ahornblättrige Platane,Platanus acerifolia,26.6,Linde,Tilia,39.9,Malvengewächse,Malvaceae,39.9,729,Linde,40.3,94,Linde,36.2
+07100103,Frobenstraße,Tempelhof-Schöneberg,Schöneberg Nordwest,294,0,gelb,1.80,Ahornblättrige Platane,Platanus acerifolia,18.0,Linde,Tilia,30.3,Malvengewächse,Malvaceae,30.3,254,Linde,29.5,40,Linde,35.0
+07100204,Barbarossaplatz,Tempelhof-Schöneberg,Schöneberg Nordost,450,0,gelb,1.71,Ahornblättrige Platane,Platanus acerifolia,17.1,Linde,Tilia,22.9,Seifenbaumgewächse,Sapindaceae,28.9,384,Ahorn,22.4,66,Linde,30.3
+07100205,Alvenslebenstraße,Tempelhof-Schöneberg,Schöneberg Nordost,522,0,gelb,1.67,Spitz-Ahorn,Acer platanoides,14.4,Linde,Tilia,33.3,Malvengewächse,Malvaceae,33.3,449,Linde,35.2,73,Linde,21.9
+07100206,Großgörschenstraße,Tempelhof-Schöneberg,Schöneberg Nordost,456,0,rot,3.18,Spitz-Ahorn,Acer platanoides,31.8,Ahorn,Acer,36.4,Seifenbaumgewächse,Sapindaceae,36.4,428,Ahorn,37.6,28,Linde,25.0
+07200307,Bayerischer Platz,Tempelhof-Schöneberg,Schöneberg Südwest,931,0,orange,2.08,Ahornblättrige Platane,Platanus acerifolia,20.8,Linde,Tilia,21.4,Malvengewächse,Malvaceae,21.4,840,Platane,23.1,91,Linde,16.5
+07200308,Volkspark (Rudolph-Wilde-Park),Tempelhof-Schöneberg,Schöneberg Südwest,945,0,gelb,1.85,Ahornblättrige Platane,Platanus acerifolia,18.5,Linde,Tilia,19.7,Seifenbaumgewächse,Sapindaceae,27.5,812,Platane,21.6,133,Ulme,16.5
+07200409,Belziger Straße,Tempelhof-Schöneberg,Schöneberg Südost,506,0,orange,2.27,Robinie,Robinia pseudoacacia,22.7,Linde,Tilia,36.0,Malvengewächse,Malvaceae,36.0,428,Linde,35.3,78,Linde,39.7
+07200410,Feurigstraße,Tempelhof-Schöneberg,Schöneberg Südost,355,1,orange,2.73,Baum-Hasel,Corylus colurna,27.3,Linde,Tilia,38.9,Malvengewächse,Malvaceae,38.9,299,Linde,42.5,56,Hasel,23.2
+07200411,Julius-Leber-Brücke,Tempelhof-Schöneberg,Schöneberg Südost,215,0,gelb,2.00,Silber-Linde,Tilia tomentosa,14.0,Linde,Tilia,40.0,Malvengewächse,Malvaceae,40.0,174,Linde,42.0,41,Linde,31.7
+07200412,Schöneberger Linse,Tempelhof-Schöneberg,Schöneberg Südost,71,0,rot,5.92,Ahornblättrige Platane,Platanus acerifolia,59.2,Platane,Platanus,59.2,Platanengewächse,Platanaceae,59.2,54,Platane,77.8,17,Erle,29.4
+07200413,Cheruskerstraße,Tempelhof-Schöneberg,Schöneberg Südost,694,0,orange,2.12,Baum-Hasel,Corylus colurna,21.2,Linde,Tilia,22.8,Seifenbaumgewächse,Sapindaceae,23.3,614,Ahorn,23.6,80,Linde,30.0
+07200414,Hohenfriedbergstraße,Tempelhof-Schöneberg,Schöneberg Südost,182,0,orange,2.42,Sommer-Linde,Tilia platyphyllos,20.3,Linde,Tilia,48.4,Malvengewächse,Malvaceae,48.4,165,Linde,46.7,17,Linde,64.7
+07300515,Taunusstraße,Tempelhof-Schöneberg,Friedenau West,752,0,orange,2.50,Spitz-Ahorn,Acer platanoides,25.0,Ahorn,Acer,33.0,Seifenbaumgewächse,Sapindaceae,43.4,640,Ahorn,36.4,112,Linde,25.0
+07300516,Odenwaldstraße,Tempelhof-Schöneberg,Friedenau West,749,0,orange,2.76,Gemeine Rosskastanie,Aesculus hippocastanum,27.6,Rosskastanie,Aesculus,29.2,Seifenbaumgewächse,Sapindaceae,55.3,685,Rosskastanie,31.5,64,Ahorn,26.6
+07300517,Perelsplatz,Tempelhof-Schöneberg,Friedenau West,1099,0,gelb,1.87,Spitz-Ahorn,Acer platanoides,18.7,Linde,Tilia,32.3,Seifenbaumgewächse,Sapindaceae,37.4,920,Linde,30.1,179,Linde,43.6
+07300618,Ceciliengärten,Tempelhof-Schöneberg,Friedenau Ost,778,0,gelb,2.00,Holländische Linde,Tilia intermedia,17.1,Linde,Tilia,40.0,Malvengewächse,Malvaceae,40.0,689,Linde,41.5,89,Linde,28.1
+07300619,Grazer Platz,Tempelhof-Schöneberg,Friedenau Ost,1633,0,orange,2.12,Winter-Linde,Tilia cordata,16.3,Linde,Tilia,42.4,Malvengewächse,Malvaceae,42.4,1454,Linde,45.8,179,Ulme,16.2
+07400720,Gontermannstraße,Tempelhof-Schöneberg,Tempelhof Nord,1022,0,rot,3.93,Spitz-Ahorn,Acer platanoides,39.3,Ahorn,Acer,49.3,Seifenbaumgewächse,Sapindaceae,50.0,889,Ahorn,54.1,133,Linde,21.1
+07400721,Paradestraße,Tempelhof-Schöneberg,Tempelhof Nord,1243,0,gelb,1.21,Spitz-Ahorn,Acer platanoides,12.1,Ahorn,Acer,18.1,Seifenbaumgewächse,Sapindaceae,22.8,1121,Ahorn,19.5,122,Linde,17.2
+07400822,Lindenhofsiedlung,Tempelhof-Schöneberg,Tempelhof Südwest,847,0,orange,2.22,Winter-Linde,Tilia cordata,22.2,Linde,Tilia,43.9,Malvengewächse,Malvaceae,43.9,775,Linde,44.8,72,Linde,34.7
+07400823,Wittekindstraße,Tempelhof-Schöneberg,Tempelhof Südwest,1091,0,rot,3.78,Holländische Linde,Tilia intermedia,37.8,Linde,Tilia,57.2,Malvengewächse,Malvaceae,57.2,988,Linde,61.7,103,Ulme,28.2
+07400824,Bosepark,Tempelhof-Schöneberg,Tempelhof Südwest,638,0,rot,5.19,Holländische Linde,Tilia intermedia,51.9,Linde,Tilia,73.4,Malvengewächse,Malvaceae,73.4,584,Linde,76.9,54,Linde,35.2
+07400825,Friedrich-Karl-Straße,Tempelhof-Schöneberg,Tempelhof Südwest,430,0,rot,5.23,Holländische Linde,Tilia intermedia,52.3,Linde,Tilia,82.1,Malvengewächse,Malvaceae,82.1,403,Linde,85.6,27,Linde,29.6
+07400826,Marienhöhe,Tempelhof-Schöneberg,Tempelhof Südwest,561,0,orange,2.25,Gemeine Rosskastanie,Aesculus hippocastanum,22.5,Rosskastanie,Aesculus,24.8,Seifenbaumgewächse,Sapindaceae,48.7,468,Rosskastanie,29.5,93,Linde,20.4
+07400927,Rathaus Tempelhof,Tempelhof-Schöneberg,Tempelhof Südost,1721,0,rot,3.89,Holländische Linde,Tilia intermedia,38.9,Linde,Tilia,58.6,Malvengewächse,Malvaceae,58.6,1583,Linde,61.6,138,Linde,23.9
+07400928,Germaniagarten,Tempelhof-Schöneberg,Tempelhof Südost,630,0,rot,5.24,Holländische Linde,Tilia intermedia,52.4,Linde,Tilia,59.5,Malvengewächse,Malvaceae,59.5,593,Linde,60.9,37,Linde,37.8
+07501029,Ringstraße,Tempelhof-Schöneberg,Mariendorf Nord,868,0,rot,3.40,Winter-Linde,Tilia cordata,34.0,Linde,Tilia,55.0,Malvengewächse,Malvaceae,55.0,806,Linde,57.8,62,Ulme,37.1
+07501030,Machonstraße,Tempelhof-Schöneberg,Mariendorf Nord,336,0,rot,3.42,Winter-Linde,Tilia cordata,33.6,Linde,Tilia,68.5,Malvengewächse,Malvaceae,68.5,308,Linde,73.7,28,Platane,25.0
+07501031,Eisenacher Straße,Tempelhof-Schöneberg,Mariendorf Nord,1110,0,orange,2.59,Spitz-Ahorn,Acer platanoides,25.9,Ahorn,Acer,30.0,Seifenbaumgewächse,Sapindaceae,32.0,955,Ahorn,32.9,155,Linde,16.8
+07501032,Imbrosweg,Tempelhof-Schöneberg,Mariendorf Nord,151,0,orange,2.65,Hainbuche,Carpinus betulus,26.5,Hainbuche,Carpinus,26.5,Birkengewächse,Betulaceae,33.1,131,Hainbuche,28.2,20,Linde,25.0
+07501133,Fritz-Werner-Straße,Tempelhof-Schöneberg,Mariendorf Süd,1302,0,orange,2.72,Winter-Linde,Tilia cordata,27.2,Linde,Tilia,35.3,Malvengewächse,Malvaceae,35.3,1110,Linde,38.1,192,Linde,19.3
+07501134,Hundsteinweg,Tempelhof-Schöneberg,Mariendorf Süd,819,0,gelb,1.56,Trauben-Eiche,Quercus petraea,15.6,Linde,Tilia,22.7,Malvengewächse,Malvaceae,22.7,686,Eiche,24.2,133,Linde,23.3
+07501135,Birnhornweg,Tempelhof-Schöneberg,Mariendorf Süd,543,0,rot,3.63,Winter-Linde,Tilia cordata,36.3,Linde,Tilia,64.3,Malvengewächse,Malvaceae,64.3,486,Linde,69.5,57,Linde,19.3
+07601236,Marienfelder Allee Nordwest,Tempelhof-Schöneberg,Marienfelde Nord,571,0,orange,2.24,Winter-Linde,Tilia cordata,22.4,Linde,Tilia,42.2,Malvengewächse,Malvaceae,42.2,492,Linde,44.5,79,Linde,27.8
+07601237,Kirchstraße,Tempelhof-Schöneberg,Marienfelde Nord,879,0,rot,3.11,Winter-Linde,Tilia cordata,24.6,Linde,Tilia,62.2,Malvengewächse,Malvaceae,62.2,755,Linde,67.7,124,Linde,29.0
+07601238,Marienfelde Nordost,Tempelhof-Schöneberg,Marienfelde Nord,396,0,rot,4.77,Ahornblättrige Platane,Platanus acerifolia,47.7,Platane,Platanus,48.7,Platanengewächse,Platanaceae,48.7,379,Platane,50.9,17,Linde,41.2
+07601339,Tirschenreuther Ring West,Tempelhof-Schöneberg,Marienfelde Süd,55,0,rot,3.27,Hainbuche,Carpinus betulus,32.7,Hainbuche,Carpinus,32.7,Birkengewächse,Betulaceae,36.4,48,Hainbuche,33.3,7,Hainbuche,28.6
+07601340,Tirschenreuther Ring Ost,Tempelhof-Schöneberg,Marienfelde Süd,134,0,rot,4.40,Ginkgo,Ginkgo biloba,44.0,Ginkgo,Ginkgo,44.0,Ginkgogewächse,Ginkgoaceae,44.0,130,Ginkgo,45.4,4,Gleditschie,50.0
+07601341,Diedersdorfer Weg,Tempelhof-Schöneberg,Marienfelde Süd,816,0,gelb,1.94,Stiel-Eiche,Quercus robur,19.4,Eiche,Quercus,29.7,Buchengewächse,Fagaceae,30.8,681,Eiche,32.0,135,Eiche,17.8
+07601442,Kettinger Straße,Tempelhof-Schöneberg,Lichtenrade Nord,2852,0,orange,2.27,Winter-Linde,Tilia cordata,22.7,Linde,Tilia,39.6,Malvengewächse,Malvaceae,39.6,2627,Linde,41.0,225,Linde,24.0
+07601443,Töpchiner Weg,Tempelhof-Schöneberg,Lichtenrade Nord,651,0,orange,2.06,Spitz-Ahorn,Acer platanoides,20.6,Ahorn,Acer,30.4,Seifenbaumgewächse,Sapindaceae,38.7,602,Ahorn,32.9,49,Kirsche oder Pflaume,16.3
+07601544,John-Locke-Straße,Tempelhof-Schöneberg,Lichtenrade Süd,811,0,rot,3.32,Winter-Linde,Tilia cordata,33.2,Linde,Tilia,50.6,Malvengewächse,Malvaceae,50.6,713,Linde,54.0,98,Linde,25.5
+07601545,Nahariyastraße,Tempelhof-Schöneberg,Lichtenrade Süd,429,0,gelb,1.84,Trauben-Eiche,Quercus petraea,18.4,Eiche,Quercus,29.8,Buchengewächse,Fagaceae,30.3,390,Eiche,32.6,39,Linde,30.8
+07601546,Franziusweg,Tempelhof-Schöneberg,Lichtenrade Süd,1081,0,orange,2.74,Winter-Linde,Tilia cordata,27.4,Linde,Tilia,37.1,Malvengewächse,Malvaceae,37.1,1033,Linde,38.3,48,Robinie,16.7
+07601547,Horstwalder Straße,Tempelhof-Schöneberg,Lichtenrade Süd,1301,0,rot,5.54,Winter-Linde,Tilia cordata,55.4,Linde,Tilia,66.4,Malvengewächse,Malvaceae,66.4,1205,Linde,67.5,96,Linde,53.1
+07601548,Wittelsbacherstraße,Tempelhof-Schöneberg,Lichtenrade Süd,682,0,rot,3.01,Winter-Linde,Tilia cordata,30.1,Linde,Tilia,36.2,Malvengewächse,Malvaceae,36.2,533,Linde,44.3,149,Ahorn,18.1
+08100101,Hasenheide,Neukölln,Schillerpromenade,78,0,rot,6.41,Winter-Linde,Tilia cordata,64.1,Linde,Tilia,73.1,Malvengewächse,Malvaceae,73.1,74,Linde,74.3,4,Linde,50.0
+08100102,Schillerpromenade Nord,Neukölln,Schillerpromenade,537,0,rot,5.83,Winter-Linde,Tilia cordata,58.3,Linde,Tilia,62.0,Malvengewächse,Malvaceae,62.0,515,Linde,61.6,22,Linde,72.7
+08100103,Schillerpromenade Süd,Neukölln,Schillerpromenade,335,0,rot,5.82,Winter-Linde,Tilia cordata,58.2,Linde,Tilia,75.2,Malvengewächse,Malvaceae,75.2,249,Linde,83.9,86,Linde,50.0
+08100104,Wartheplatz,Neukölln,Schillerpromenade,328,0,rot,6.55,Winter-Linde,Tilia cordata,65.5,Linde,Tilia,71.3,Malvengewächse,Malvaceae,71.3,299,Linde,73.6,29,Linde,48.3
+08100105,Silbersteinstraße,Neukölln,Schillerpromenade,158,0,orange,2.47,Japanischer Schnurbaum,Sophora japonica,24.7,Linde,Tilia,25.3,Hülsenfrüchtler,Fabaceae,25.9,134,Linde,28.4,24,Schnurbaum,66.7
+08100206,Flughafenstraße,Neukölln,Neuköllner Mitte/Zentrum,340,0,rot,8.00,Winter-Linde,Tilia cordata,80.0,Linde,Tilia,89.4,Malvengewächse,Malvaceae,89.4,325,Linde,89.5,15,Linde,86.7
+08100207,Rollberg,Neukölln,Neuköllner Mitte/Zentrum,312,0,rot,4.81,Winter-Linde,Tilia cordata,48.1,Linde,Tilia,55.1,Malvengewächse,Malvaceae,55.1,291,Linde,57.0,21,Linde,28.6
+08100208,Körnerpark,Neukölln,Neuköllner Mitte/Zentrum,614,0,rot,6.21,Winter-Linde,Tilia cordata,62.1,Linde,Tilia,68.9,Malvengewächse,Malvaceae,68.9,560,Linde,71.1,54,Linde,46.3
+08100209,Glasower Straße,Neukölln,Neuköllner Mitte/Zentrum,603,0,rot,6.12,Winter-Linde,Tilia cordata,61.2,Linde,Tilia,87.9,Malvengewächse,Malvaceae,87.9,561,Linde,89.3,42,Linde,69.0
+08100310,Maybachufer,Neukölln,Reuterstraße,470,0,rot,5.96,Winter-Linde,Tilia cordata,59.6,Linde,Tilia,68.1,Malvengewächse,Malvaceae,68.1,436,Linde,68.8,34,Linde,58.8
+08100311,Reuterplatz,Neukölln,Reuterstraße,373,0,rot,8.61,Winter-Linde,Tilia cordata,86.1,Linde,Tilia,94.1,Malvengewächse,Malvaceae,94.1,363,Linde,93.9,10,Linde,100.0
+08100312,Weichselplatz,Neukölln,Reuterstraße,799,0,rot,7.10,Winter-Linde,Tilia cordata,71.0,Linde,Tilia,75.5,Malvengewächse,Malvaceae,75.5,716,Linde,80.4,83,Linde,32.5
+08100313,Bouchéstraße,Neukölln,Reuterstraße,298,0,rot,4.70,Winter-Linde,Tilia cordata,47.0,Linde,Tilia,53.7,Malvengewächse,Malvaceae,53.7,242,Linde,57.9,56,Linde,35.7
+08100314,Donaustraße,Neukölln,Reuterstraße,261,0,rot,6.48,Winter-Linde,Tilia cordata,64.8,Linde,Tilia,70.9,Malvengewächse,Malvaceae,70.9,234,Linde,76.5,27,Eiche,51.9
+08100415,Ganghoferstraße,Neukölln,Rixdorf,416,0,rot,3.34,Winter-Linde,Tilia cordata,33.4,Linde,Tilia,35.8,Malvengewächse,Malvaceae,35.8,308,Linde,44.5,108,Schnurbaum,48.1
+08100416,Alt-Rixdorf,Neukölln,Rixdorf,289,0,rot,7.40,Winter-Linde,Tilia cordata,74.0,Linde,Tilia,86.9,Malvengewächse,Malvaceae,86.9,257,Linde,91.1,32,Linde,53.1
+08100417,Braunschweiger Straße,Neukölln,Rixdorf,507,0,rot,5.25,Winter-Linde,Tilia cordata,52.5,Linde,Tilia,59.2,Malvengewächse,Malvaceae,59.2,440,Linde,59.3,67,Linde,58.2
+08100418,Hertzbergplatz,Neukölln,Rixdorf,601,0,rot,4.36,Winter-Linde,Tilia cordata,43.6,Linde,Tilia,54.7,Malvengewächse,Malvaceae,54.7,529,Linde,57.1,72,Linde,37.5
+08100419,Treptower Straße Nord,Neukölln,Rixdorf,377,0,rot,6.07,Winter-Linde,Tilia cordata,60.7,Linde,Tilia,67.6,Malvengewächse,Malvaceae,67.6,332,Linde,70.5,45,Linde,46.7
+08100520,Weiße Siedlung,Neukölln,Köllnische Heide,358,0,rot,5.45,Winter-Linde,Tilia cordata,54.5,Linde,Tilia,60.6,Malvengewächse,Malvaceae,60.6,322,Linde,64.0,36,Schnurbaum,36.1
+08100521,Schulenburgpark,Neukölln,Köllnische Heide,854,0,orange,2.00,Winter-Linde,Tilia cordata,20.0,Ahorn,Acer,24.2,Seifenbaumgewächse,Sapindaceae,41.9,749,Ahorn,25.8,105,Rosskastanie,17.1
+08200622,Jahnstraße,Neukölln,Britz Nord,207,0,orange,2.37,Winter-Linde,Tilia cordata,23.7,Linde,Tilia,41.5,Malvengewächse,Malvaceae,41.5,182,Linde,44.0,25,Schnurbaum,48.0
+08200623,Park am Buschkrug,Neukölln,Britz Nord,785,0,rot,3.63,Winter-Linde,Tilia cordata,36.3,Linde,Tilia,45.9,Malvengewächse,Malvaceae,45.9,719,Linde,49.0,66,Schnurbaum,33.3
+08200624,Tempelhofer Weg,Neukölln,Britz Nord,903,0,rot,4.87,Winter-Linde,Tilia cordata,48.7,Linde,Tilia,51.2,Malvengewächse,Malvaceae,51.2,835,Linde,53.8,68,Hopfenbuche,72.1
+08200725,Mohriner Allee Nord,Neukölln,Britz,323,0,rot,5.94,Stiel-Eiche,Quercus robur,59.4,Eiche,Quercus,64.4,Buchengewächse,Fagaceae,64.4,306,Eiche,64.1,17,Eiche,70.6
+08200726,Hufeisensiedlung,Neukölln,Britz,825,0,rot,3.77,Winter-Linde,Tilia cordata,37.7,Linde,Tilia,45.1,Malvengewächse,Malvaceae,45.1,801,Linde,45.8,24,Kirsche oder Pflaume,75.0
+08200727,Parchimer Allee Süd,Neukölln,Britz,290,0,orange,2.07,Ahornblättrige Platane,Platanus acerifolia,20.7,Ahorn,Acer,22.4,Seifenbaumgewächse,Sapindaceae,32.4,260,Ahorn,23.1,30,Magnolie,40.0
+08200728,Ortolanweg,Neukölln,Britz,85,0,rot,4.12,Ahornblättrige Platane,Platanus acerifolia,41.2,Platane,Platanus,41.2,Platanengewächse,Platanaceae,41.2,75,Platane,46.7,10,Schnurbaum,100.0
+08200729,Britzer Garten,Neukölln,Britz,219,0,rot,3.38,Gemeine Rosskastanie,Aesculus hippocastanum,33.8,Ahorn,Acer,39.7,Seifenbaumgewächse,Sapindaceae,74.0,207,Ahorn,37.2,12,Ahorn,83.3
+08200730,Handwerker-Siedlung,Neukölln,Britz,473,0,rot,3.64,Winter-Linde,Tilia cordata,36.4,Eiche,Quercus,43.6,Buchengewächse,Fagaceae,43.8,457,Eiche,42.7,16,Eiche,68.8
+08200831,Buckow West,Neukölln,Buckow,305,0,rot,4.23,Stiel-Eiche,Quercus robur,42.3,Eiche,Quercus,47.2,Buchengewächse,Fagaceae,47.5,305,Eiche,47.2,0,,
+08200832,Buckow Mitte,Neukölln,Buckow,548,0,orange,2.46,Spitz-Ahorn,Acer platanoides,24.6,Eiche,Quercus,37.6,Buchengewächse,Fagaceae,37.6,525,Eiche,38.7,23,Ahorn,26.1
+08200833,Buckow Ost,Neukölln,Buckow,286,0,rot,3.08,Spitz-Ahorn,Acer platanoides,30.8,Ahorn,Acer,41.3,Seifenbaumgewächse,Sapindaceae,41.6,277,Ahorn,42.2,7,Amberbaum,42.9
+08300934,Gropiusstadt Nord-West,Neukölln,Gropiusstadt West,230,0,gelb,1.70,Spitz-Ahorn,Acer platanoides,17.0,Ahorn,Acer,28.3,Seifenbaumgewächse,Sapindaceae,29.6,209,Ahorn,30.6,21,Eiche,52.4
+08300935,Gropiusstadt Süd-West,Neukölln,Gropiusstadt West,434,0,orange,2.67,Spitz-Ahorn,Acer platanoides,26.7,Ahorn,Acer,38.7,Seifenbaumgewächse,Sapindaceae,38.7,414,Ahorn,40.6,20,Linde,45.0
+08301036,Gropiusstadt Mitte,Neukölln,Gropiusstadt Ost,297,0,gelb,1.92,Stiel-Eiche,Quercus robur,19.2,Eiche,Quercus,33.3,Buchengewächse,Fagaceae,33.3,294,Eiche,32.7,3,Eiche,100.0
+08301037,Gropiusstadt Süd-Ost,Neukölln,Gropiusstadt Ost,126,0,rot,3.73,Stiel-Eiche,Quercus robur,37.3,Eiche,Quercus,48.4,Buchengewächse,Fagaceae,48.4,120,Eiche,46.7,6,Eiche,83.3
+08401138,Goldhähnchenweg,Neukölln,Buckow Nord,5,0,zu wenige Bäume,8.00,Italienische Pyramiden-Pappel,Populus nigra,80.0,Pappel,Populus,80.0,Weidengewächse,Salicaceae,80.0,5,Pappel,80.0,0,,
+08401139,Vogelviertel Süd,Neukölln,Buckow Nord,484,0,rot,3.08,Stiel-Eiche,Quercus robur,30.8,Linde,Tilia,40.1,Malvengewächse,Malvaceae,40.1,472,Linde,40.5,12,Amberbaum,58.3
+08401140,Vogelviertel Nord,Neukölln,Buckow Nord,33,0,zu wenige Bäume,3.64,Berg-Ahorn,Acer pseudoplatanus,36.4,Ahorn,Acer,51.5,Seifenbaumgewächse,Sapindaceae,51.5,33,Ahorn,51.5,0,,
+08401241,Blumenviertel,Neukölln,Rudow,709,0,gelb,1.71,Winter-Linde,Tilia cordata,17.1,Linde,Tilia,29.2,Malvengewächse,Malvaceae,29.2,684,Linde,29.8,25,Hopfenbuche,20.0
+08401242,Zittauer Straße,Neukölln,Rudow,448,0,orange,2.41,Spitz-Ahorn,Acer platanoides,24.1,Ahorn,Acer,29.2,Seifenbaumgewächse,Sapindaceae,33.0,399,Ahorn,31.1,49,Robinie,46.9
+08401243,Alt-Rudow,Neukölln,Rudow,1235,0,rot,4.87,Winter-Linde,Tilia cordata,48.7,Linde,Tilia,55.7,Malvengewächse,Malvaceae,55.7,1152,Linde,56.8,83,Linde,41.0
+08401244,Waßmannsdorfer Chaussee,Neukölln,Rudow,869,0,orange,2.75,Ahornblättrige Platane,Platanus acerifolia,27.5,Linde,Tilia,37.9,Malvengewächse,Malvaceae,37.9,822,Linde,39.1,47,Platane,55.3
+08401245,Frauenviertel,Neukölln,Rudow,1335,0,rot,5.54,Feld-Ahorn,Acer campestre,55.4,Ahorn,Acer,61.3,Seifenbaumgewächse,Sapindaceae,61.3,1333,Ahorn,61.4,2,Ulme,100.0
+08401246,Waltersdorfer Chaussee Ost,Neukölln,Rudow,511,0,rot,3.95,Spitz-Ahorn,Acer platanoides,39.5,Ahorn,Acer,45.2,Seifenbaumgewächse,Sapindaceae,45.4,443,Ahorn,49.7,68,Amberbaum,42.6
+09100101,Alt-Treptow,Treptow-Köpenick,Alt-Treptow,1944,6,rot,3.51,Ahornblättrige Platane,Platanus acerifolia,35.1,Platane,Platanus,35.1,Platanengewächse,Platanaceae,35.1,1829,Platane,37.1,115,Erle,36.5
+09100202,Plänterwald West,Treptow-Köpenick,Plänterwald,680,0,orange,2.41,Spitz-Ahorn,Acer platanoides,24.1,Ahorn,Acer,26.8,Seifenbaumgewächse,Sapindaceae,27.4,630,Ahorn,27.9,50,Hainbuche,56.0
+09100203,Plänterwald Ost,Treptow-Köpenick,Plänterwald,819,0,orange,2.63,Winter-Linde,Tilia cordata,26.3,Linde,Tilia,43.0,Malvengewächse,Malvaceae,43.0,711,Linde,45.9,108,Ahorn,24.1
+09100304,Baumschulenweg West,Treptow-Köpenick,Baumschulenweg,1070,1,gelb,1.52,Winter-Linde,Tilia cordata,15.2,Linde,Tilia,30.5,Seifenbaumgewächse,Sapindaceae,38.4,966,Linde,30.0,104,Linde,34.6
+09100305,Baumschulenweg Ost,Treptow-Köpenick,Baumschulenweg,608,0,rot,3.34,Winter-Linde,Tilia cordata,33.4,Linde,Tilia,43.4,Malvengewächse,Malvaceae,43.4,536,Linde,43.8,72,Linde,40.3
+09100306,Späthsfelde,Treptow-Köpenick,Baumschulenweg,441,0,rot,3.31,Spitz-Ahorn,Acer platanoides,33.1,Ahorn,Acer,41.7,Seifenbaumgewächse,Sapindaceae,42.4,428,Ahorn,41.4,13,Ahorn,53.8
+09100407,Johannisthal West,Treptow-Köpenick,Johannisthal,667,2,orange,2.14,Gemeine Rosskastanie,Aesculus hippocastanum,21.4,Rosskastanie,Aesculus,22.5,Seifenbaumgewächse,Sapindaceae,37.2,609,Rosskastanie,24.6,58,Linde,34.5
+09100408,Johannisthal Ost,Treptow-Köpenick,Johannisthal,1031,1,rot,3.02,Holländische Linde,Tilia intermedia,24.2,Linde,Tilia,60.4,Malvengewächse,Malvaceae,60.4,968,Linde,62.3,63,Linde,31.7
+09100409,Landschaftspark Adlershof,Treptow-Köpenick,Johannisthal,1260,0,rot,4.59,Winter-Linde,Tilia cordata,45.9,Linde,Tilia,59.3,Malvengewächse,Malvaceae,59.3,892,Linde,78.3,368,Eiche,35.1
+09200510,Helmholtz-Kiez,Treptow-Köpenick,Oberschöneweide,777,2,rot,3.71,Spitz-Ahorn,Acer platanoides,37.1,Ahorn,Acer,43.0,Seifenbaumgewächse,Sapindaceae,43.2,707,Ahorn,44.7,70,Eiche,32.9
+09200511,Griechischer Park,Treptow-Köpenick,Oberschöneweide,1352,2,orange,2.65,Spitz-Ahorn,Acer platanoides,26.5,Linde,Tilia,35.9,Malvengewächse,Malvaceae,35.9,1146,Linde,41.1,206,Ahorn,24.8
+09200512,Wuhlheide,Treptow-Köpenick,Oberschöneweide,403,1,orange,2.68,Spitz-Ahorn,Acer platanoides,26.8,Ahorn,Acer,33.5,Seifenbaumgewächse,Sapindaceae,40.7,316,Ahorn,40.8,87,Ulme,24.1
+09200613,Bahnhof Schöneweide,Treptow-Köpenick,Niederschöneweide,1228,6,rot,3.01,Sommer-Linde,Tilia platyphyllos,30.1,Linde,Tilia,59.2,Malvengewächse,Malvaceae,59.2,1033,Linde,65.9,195,Ulme,36.9
+09200614,Oberspree,Treptow-Köpenick,Niederschöneweide,115,0,gelb,1.83,Spitz-Ahorn,Acer platanoides,17.4,Ahorn,Acer,36.5,Seifenbaumgewächse,Sapindaceae,39.1,115,Ahorn,36.5,0,,
+09200715,Wista,Treptow-Köpenick,Adlershof,2673,3,gelb,1.87,Hainbuche,Carpinus betulus,18.7,Linde,Tilia,22.8,Malvengewächse,Malvaceae,22.8,2431,Linde,23.4,242,Ulme,66.9
+09200716,Dörpfeldstraße West,Treptow-Köpenick,Adlershof,877,11,orange,2.90,Winter-Linde,Tilia cordata,24.3,Linde,Tilia,57.9,Malvengewächse,Malvaceae,57.9,747,Linde,63.1,130,Linde,28.5
+09200717,Dörpfeldstraße Ost,Treptow-Köpenick,Adlershof,1264,3,orange,2.37,Spitz-Ahorn,Acer platanoides,23.7,Linde,Tilia,35.0,Malvengewächse,Malvaceae,35.0,1154,Linde,35.4,110,Linde,30.9
+09200818,Spindlersfeld,Treptow-Köpenick,Köllnische Vorstadt/Spindlersfeld,476,3,orange,2.02,Winter-Linde,Tilia cordata,16.6,Linde,Tilia,40.3,Malvengewächse,Malvaceae,40.3,389,Linde,47.0,87,Ulme,24.1
+09200819,Köllnische Vorstadt,Treptow-Köpenick,Köllnische Vorstadt/Spindlersfeld,685,47,gelb,1.91,Spitz-Ahorn,Acer platanoides,19.1,Ahorn,Acer,34.0,Seifenbaumgewächse,Sapindaceae,38.2,644,Ahorn,34.5,41,Ahorn,26.8
+09300920,Dorf Altglienicke,Treptow-Köpenick,Altglienicke,2043,0,orange,2.94,Spitz-Ahorn,Acer platanoides,29.4,Ahorn,Acer,46.9,Seifenbaumgewächse,Sapindaceae,47.8,1778,Ahorn,46.7,265,Ahorn,47.9
+09300921,Preußen Siedlung,Treptow-Köpenick,Altglienicke,872,0,rot,3.43,Spitz-Ahorn,Acer platanoides,34.3,Linde,Tilia,50.0,Malvengewächse,Malvaceae,50.0,768,Linde,49.5,104,Linde,53.8
+09300922,Kosmos Viertel,Treptow-Köpenick,Altglienicke,146,3,rot,3.29,Spitz-Ahorn,Acer platanoides,32.9,Ahorn,Acer,35.6,Seifenbaumgewächse,Sapindaceae,36.3,145,Ahorn,35.9,1,Ulme,100.0
+09300923,Kölner Viertel,Treptow-Köpenick,Altglienicke,752,27,orange,2.70,Gewöhnliche Esche,Fraxinus excelsior,27.0,Esche,Fraxinus,27.5,Ölbaumgewächse,Oleaceae,27.5,655,Esche,31.0,97,Ahorn,27.8
+09301024,Falkenberg,Treptow-Köpenick,Bohnsdorf,182,0,orange,2.47,Gewöhnliche Esche,Fraxinus excelsior,24.7,Ahorn,Acer,37.9,Seifenbaumgewächse,Sapindaceae,41.8,146,Ahorn,31.5,36,Ahorn,63.9
+09301025,Alt-Bohnsdorf,Treptow-Köpenick,Bohnsdorf,1770,9,orange,2.41,Holländische Linde,Tilia intermedia,24.1,Linde,Tilia,31.5,Malvengewächse,Malvaceae,31.5,1599,Linde,31.8,171,Linde,28.7
+09301126,Grünau,Treptow-Köpenick,Grünau,1444,68,gelb,1.71,Spitz-Ahorn,Acer platanoides,17.0,Linde,Tilia,34.1,Malvengewächse,Malvaceae,34.1,1310,Linde,36.6,134,Hainbuche,34.3
+09301227,Karolinenhof,Treptow-Köpenick,Schmöckwitz,428,1,rot,4.28,Holländische Linde,Tilia intermedia,42.8,Linde,Tilia,70.6,Malvengewächse,Malvaceae,70.6,426,Linde,70.4,2,Linde,100.0
+09301228,Schmöckwitz/Rauchfangswerder,Treptow-Köpenick,Schmöckwitz,1002,9,orange,2.32,Spitz-Ahorn,Acer platanoides,23.2,Ahorn,Acer,27.0,Seifenbaumgewächse,Sapindaceae,27.6,1002,Ahorn,27.0,0,,
+09401329,Kietzer Feld/Nachtheide,Treptow-Köpenick,Köpenick Süd,1062,173,orange,2.33,Winter-Linde,Tilia cordata,23.3,Linde,Tilia,36.1,Malvengewächse,Malvaceae,36.1,980,Linde,38.0,81,Apfelbaum,18.5
+09401330,Wendenschloß,Treptow-Köpenick,Köpenick Süd,621,0,rot,7.46,Spitz-Ahorn,Acer platanoides,74.6,Ahorn,Acer,77.8,Seifenbaumgewächse,Sapindaceae,78.1,463,Ahorn,94.8,158,Ulme,41.1
+09401431,Allende I,Treptow-Köpenick,Allende-Viertel,163,15,orange,2.09,Amberbaum,Liquidambar styraciflua,20.9,Linde,Tilia,36.2,Malvengewächse,Malvaceae,36.2,153,Linde,37.9,10,Stinkesche,40.0
+09401432,Siedlung Kämmereiheide,Treptow-Köpenick,Allende-Viertel,354,12,gelb,1.69,Robinie,Robinia pseudoacacia,16.9,Ahorn,Acer,17.8,Seifenbaumgewächse,Sapindaceae,21.8,352,Ahorn,17.9,2,Ulme,100.0
+09401433,Allende II,Treptow-Köpenick,Allende-Viertel,148,122,rot,3.45,Robinie,Robinia pseudoacacia,34.5,Robinie,Robinia,35.1,Hülsenfrüchtler,Fabaceae,35.1,142,Robinie,36.6,6,Platane,100.0
+09401534,Altstadt Köpenick,Treptow-Köpenick,Altstadt Köpenick,323,20,gelb,1.83,Spitz-Ahorn,Acer platanoides,18.3,Linde,Tilia,22.3,Birkengewächse,Betulaceae,23.5,286,Linde,23.1,37,Hainbuche,24.3
+09401635,Müggelheim,Treptow-Köpenick,Müggelheim,895,95,orange,2.17,Winter-Linde,Tilia cordata,21.7,Linde,Tilia,29.8,Malvengewächse,Malvaceae,29.8,879,Linde,29.7,16,Linde,37.5
+09501736,Hirschgarten,Treptow-Köpenick,Friedrichshagen,612,13,orange,2.45,Spitz-Ahorn,Acer platanoides,24.5,Linde,Tilia,32.0,Seifenbaumgewächse,Sapindaceae,33.2,583,Linde,33.4,29,Eiche,62.1
+09501737,Alt-Friedrichshagen,Treptow-Köpenick,Friedrichshagen,3804,10,orange,2.03,Spitz-Ahorn,Acer platanoides,20.3,Linde,Tilia,29.5,Malvengewächse,Malvaceae,29.5,3442,Linde,29.6,362,Linde,28.5
+09501838,Rahnsdorf,Treptow-Köpenick,Rahnsdorf,4807,7,gelb,1.80,Spitz-Ahorn,Acer platanoides,16.6,Linde,Tilia,35.9,Malvengewächse,Malvaceae,35.9,4496,Linde,37.9,310,Ahorn,41.9
+09501939,Bahnhofstraße,Treptow-Köpenick,Dammvorstadt,470,1,gelb,1.74,Spitz-Ahorn,Acer platanoides,17.4,Linde,Tilia,30.0,Malvengewächse,Malvaceae,30.0,350,Linde,36.9,120,Hainbuche,23.3
+09501940,Güterbahnhof Köpenick,Treptow-Köpenick,Dammvorstadt,250,0,orange,2.28,Holländische Linde,Tilia intermedia,22.8,Linde,Tilia,44.0,Malvengewächse,Malvaceae,44.0,186,Linde,55.4,64,Ahorn,23.4
+09501941,Friedrichshagener Straße,Treptow-Köpenick,Dammvorstadt,199,1,rot,3.42,Holländische Linde,Tilia intermedia,34.2,Linde,Tilia,52.8,Malvengewächse,Malvaceae,52.8,195,Linde,53.8,4,Ulme,50.0
+09502042,Mittelheide,Treptow-Köpenick,Köpenick Nord,427,10,gelb,1.94,Silber-Linde,Tilia tomentosa,19.4,Linde,Tilia,28.3,Malvengewächse,Malvaceae,28.3,415,Linde,28.7,12,Kiefer,50.0
+09502043,Dammheide,Treptow-Köpenick,Köpenick Nord,1150,3,orange,2.13,Stiel-Eiche,Quercus robur,21.3,Eiche,Quercus,22.3,Buchengewächse,Fagaceae,22.3,1004,Eiche,24.2,146,Ahorn,15.1
+10100101,Marzahn West,Marzahn-Hellersdorf,Marzahn Nord,230,0,orange,2.22,Spitz-Ahorn,Acer platanoides,22.2,Ahorn,Acer,27.4,Birkengewächse,Betulaceae,31.3,202,Ahorn,31.2,28,Hainbuche,60.7
+10100102,Rosenbecker Straße,Marzahn-Hellersdorf,Marzahn Nord,300,0,orange,2.77,Ahornblättrige Platane,Platanus acerifolia,27.7,Platane,Platanus,29.0,Platanengewächse,Platanaceae,29.0,256,Platane,29.3,43,Hainbuche,34.9
+10100103,Wittenberger Straße,Marzahn-Hellersdorf,Marzahn Nord,791,0,gelb,1.96,Spitz-Ahorn,Acer platanoides,19.5,Ahorn,Acer,39.2,Seifenbaumgewächse,Sapindaceae,45.8,761,Ahorn,39.3,29,Ahorn,34.5
+10100104,Golliner Straße,Marzahn-Hellersdorf,Marzahn Nord,567,0,gelb,1.60,Berg-Ahorn,Acer pseudoplatanus,10.8,Ahorn,Acer,32.1,Seifenbaumgewächse,Sapindaceae,33.2,483,Ahorn,37.5,83,Hainbuche,31.3
+10100205,Gewerbegebiet Bitterfelder Straße,Marzahn-Hellersdorf,Marzahn Mitte,1670,0,gelb,1.63,Holländische Linde,Tilia intermedia,16.3,Ahorn,Acer,30.3,Seifenbaumgewächse,Sapindaceae,30.4,1385,Ahorn,31.3,284,Linde,28.2
+10100206,Wuhletalstraße,Marzahn-Hellersdorf,Marzahn Mitte,1913,1,gelb,1.71,Berg-Ahorn,Acer pseudoplatanus,13.8,Ahorn,Acer,34.2,Seifenbaumgewächse,Sapindaceae,38.2,1855,Ahorn,35.0,56,Amberbaum,32.1
+10100207,Ahrensfelder Berge,Marzahn-Hellersdorf,Marzahn Mitte,804,0,orange,2.16,Spitz-Ahorn,Acer platanoides,15.3,Ahorn,Acer,43.3,Seifenbaumgewächse,Sapindaceae,45.3,799,Ahorn,43.2,1,Ahorn,100.0
+10100208,Bürgerpark,Marzahn-Hellersdorf,Marzahn Mitte,1155,1,orange,2.01,Eschen-Ahorn,Acer negundo,14.5,Ahorn,Acer,40.2,Seifenbaumgewächse,Sapindaceae,44.1,1113,Ahorn,41.4,41,Linde,36.6
+10100209,Lea-Grundig-Straße,Marzahn-Hellersdorf,Marzahn Mitte,778,0,orange,2.11,Berg-Ahorn,Acer pseudoplatanus,16.1,Ahorn,Acer,42.2,Seifenbaumgewächse,Sapindaceae,48.3,743,Ahorn,44.1,32,Linde,56.2
+10100210,Marzahner Promenade,Marzahn-Hellersdorf,Marzahn Mitte,2568,1,orange,2.27,Spitz-Ahorn,Acer platanoides,22.7,Ahorn,Acer,37.2,Seifenbaumgewächse,Sapindaceae,42.8,2502,Ahorn,38.0,62,Linde,41.9
+10100311,Marzahner Chaussee,Marzahn-Hellersdorf,Marzahn Süd,1671,3,gelb,1.74,Holländische Linde,Tilia intermedia,17.4,Ahorn,Acer,26.9,Seifenbaumgewächse,Sapindaceae,30.0,1632,Ahorn,27.1,36,Linde,61.1
+10100312,Springpfuhl,Marzahn-Hellersdorf,Marzahn Süd,1976,3,gelb,1.89,Spitz-Ahorn,Acer platanoides,18.9,Ahorn,Acer,33.2,Seifenbaumgewächse,Sapindaceae,37.6,1918,Ahorn,34.0,55,Hainbuche,52.7
+10100313,Alt-Marzahn,Marzahn-Hellersdorf,Marzahn Süd,648,2,gelb,1.91,Spitz-Ahorn,Acer platanoides,19.0,Ahorn,Acer,38.3,Seifenbaumgewächse,Sapindaceae,42.3,630,Ahorn,38.3,17,Ahorn,35.3
+10100314,Auersbergstraße,Marzahn-Hellersdorf,Marzahn Süd,529,3,orange,2.61,Spitz-Ahorn,Acer platanoides,26.1,Ahorn,Acer,42.2,Seifenbaumgewächse,Sapindaceae,55.0,522,Ahorn,42.7,6,Hainbuche,100.0
+10100315,Bärenstein,Marzahn-Hellersdorf,Marzahn Süd,1079,2,orange,2.03,Spitz-Ahorn,Acer platanoides,20.1,Ahorn,Acer,40.7,Seifenbaumgewächse,Sapindaceae,44.6,1039,Ahorn,42.3,40,Linde,87.5
+10100316,Landsberger Tor,Marzahn-Hellersdorf,Marzahn Süd,732,0,orange,2.43,Gewöhnliche Esche,Fraxinus excelsior,24.3,Esche,Fraxinus,24.3,Ölbaumgewächse,Oleaceae,24.3,729,Esche,24.4,3,Linde,100.0
+10200417,Zossener Straße,Marzahn-Hellersdorf,Hellersdorf Nord,383,0,gelb,1.88,Ahornblättrige Platane,Platanus acerifolia,18.8,Platane,Platanus,19.1,Seifenbaumgewächse,Sapindaceae,27.4,360,Platane,19.7,23,Esskastanie,21.7
+10200418,Kyritzer Straße,Marzahn-Hellersdorf,Hellersdorf Nord,763,0,orange,2.03,Ahornblättrige Platane,Platanus acerifolia,20.3,Linde,Tilia,22.9,Malvengewächse,Malvaceae,22.9,727,Platane,21.3,36,Linde,55.6
+10200419,Havelländer Ring,Marzahn-Hellersdorf,Hellersdorf Nord,188,0,orange,2.66,Winter-Linde,Tilia cordata,26.6,Linde,Tilia,31.9,Malvengewächse,Malvaceae,31.9,165,Linde,30.9,23,Linde,39.1
+10200420,Gut Hellersdorf,Marzahn-Hellersdorf,Hellersdorf Nord,858,0,gelb,1.60,Spitz-Ahorn,Acer platanoides,16.0,Ahorn,Acer,28.2,Seifenbaumgewächse,Sapindaceae,45.0,810,Ahorn,26.4,47,Ahorn,59.6
+10200421,Helle Mitte,Marzahn-Hellersdorf,Hellersdorf Nord,255,0,rot,4.75,Winter-Linde,Tilia cordata,47.5,Linde,Tilia,57.6,Malvengewächse,Malvaceae,57.6,255,Linde,57.6,0,,
+10200422,Hellersdorfer Promenade,Marzahn-Hellersdorf,Hellersdorf Nord,418,0,rot,4.19,Winter-Linde,Tilia cordata,41.9,Linde,Tilia,58.6,Malvengewächse,Malvaceae,58.6,416,Linde,58.9,2,Fichte,100.0
+10200423,Böhlener Straße,Marzahn-Hellersdorf,Hellersdorf Nord,483,0,rot,3.23,Winter-Linde,Tilia cordata,32.3,Linde,Tilia,37.3,Malvengewächse,Malvaceae,37.3,483,Linde,37.3,0,,
+10200524,Adele-Sandrock-Straße,Marzahn-Hellersdorf,Hellersdorf Ost,1069,0,gelb,1.45,Spitz-Ahorn,Acer platanoides,13.5,Ahorn,Acer,29.0,Seifenbaumgewächse,Sapindaceae,29.5,1063,Ahorn,28.8,5,Ahorn,80.0
+10200525,Schleipfuhl,Marzahn-Hellersdorf,Hellersdorf Ost,443,0,gelb,1.44,Baum-Hasel,Corylus colurna,14.4,Ahorn,Acer,21.7,Rosengewächse,Rosaceae,25.7,439,Ahorn,21.2,4,Ahorn,75.0
+10200526,Boulevard Kastanienallee,Marzahn-Hellersdorf,Hellersdorf Ost,745,0,orange,2.19,Spitz-Ahorn,Acer platanoides,21.9,Ahorn,Acer,29.8,Seifenbaumgewächse,Sapindaceae,32.2,738,Ahorn,30.1,3,Rosskastanie,66.7
+10200627,Am Kienberg,Marzahn-Hellersdorf,Hellersdorf Süd,573,0,orange,2.86,Spitz-Ahorn,Acer platanoides,28.6,Ahorn,Acer,47.8,Seifenbaumgewächse,Sapindaceae,51.7,568,Ahorn,47.5,5,Ahorn,80.0
+10200628,Neue Grottkauer Straße,Marzahn-Hellersdorf,Hellersdorf Süd,790,0,orange,2.66,Spitz-Ahorn,Acer platanoides,26.6,Ahorn,Acer,40.8,Seifenbaumgewächse,Sapindaceae,41.4,762,Ahorn,42.0,27,Linde,63.0
+10200629,Teterower Ring,Marzahn-Hellersdorf,Hellersdorf Süd,1133,0,orange,2.20,Gewöhnliche Esche,Fraxinus excelsior,22.0,Ahorn,Acer,35.9,Seifenbaumgewächse,Sapindaceae,39.2,1106,Ahorn,36.3,21,Hainbuche,47.6
+10200630,Cecilienplatz,Marzahn-Hellersdorf,Hellersdorf Süd,417,0,orange,2.33,Spitz-Ahorn,Acer platanoides,23.3,Ahorn,Acer,40.5,Seifenbaumgewächse,Sapindaceae,41.5,410,Ahorn,40.2,3,Linde,66.7
+10300731,Oberfeldstraße,Marzahn-Hellersdorf,Biesdorf,3177,2,orange,2.17,Spitz-Ahorn,Acer platanoides,21.7,Ahorn,Acer,30.7,Seifenbaumgewächse,Sapindaceae,33.1,3078,Ahorn,31.1,96,Linde,29.2
+10300732,Buckower Ring,Marzahn-Hellersdorf,Biesdorf,949,1,gelb,1.64,Spitz-Ahorn,Acer platanoides,16.4,Ahorn,Acer,29.3,Seifenbaumgewächse,Sapindaceae,41.0,888,Ahorn,30.7,61,Linde,27.9
+10300733,Alt-Biesdorf,Marzahn-Hellersdorf,Biesdorf,1574,0,orange,2.17,Spitz-Ahorn,Acer platanoides,21.7,Ahorn,Acer,41.2,Seifenbaumgewächse,Sapindaceae,47.6,1473,Ahorn,42.2,94,Linde,28.7
+10300734,Biesdorf Süd,Marzahn-Hellersdorf,Biesdorf,2705,0,gelb,1.29,Spitz-Ahorn,Acer platanoides,12.9,Ahorn,Acer,21.6,Seifenbaumgewächse,Sapindaceae,24.4,2643,Ahorn,21.8,44,Apfelbaum,25.0
+10400835,Kaulsdorf Nord,Marzahn-Hellersdorf,Kaulsdorf,1954,0,orange,2.20,Spitz-Ahorn,Acer platanoides,22.0,Ahorn,Acer,30.0,Seifenbaumgewächse,Sapindaceae,31.5,1739,Ahorn,30.2,215,Ahorn,28.4
+10400836,Alt-Kaulsdorf,Marzahn-Hellersdorf,Kaulsdorf,734,1,rot,4.55,Winter-Linde,Tilia cordata,45.5,Linde,Tilia,57.8,Malvengewächse,Malvaceae,57.8,723,Linde,58.6,9,Ahorn,66.7
+10400837,Kaulsdorf Süd,Marzahn-Hellersdorf,Kaulsdorf,1925,0,gelb,1.61,Winter-Linde,Tilia cordata,16.1,Linde,Tilia,23.7,Seifenbaumgewächse,Sapindaceae,23.9,1831,Linde,24.4,90,Ahorn,17.8
+10400938,Mahlsdorf Nord,Marzahn-Hellersdorf,Mahlsdorf,2325,1,orange,2.17,Spitz-Ahorn,Acer platanoides,21.7,Ahorn,Acer,28.7,Seifenbaumgewächse,Sapindaceae,33.6,2030,Ahorn,27.5,295,Ahorn,36.9
+10400939,Alt-Mahlsdorf,Marzahn-Hellersdorf,Mahlsdorf,1006,0,gelb,1.73,Winter-Linde,Tilia cordata,17.3,Linde,Tilia,26.8,Malvengewächse,Malvaceae,26.8,954,Linde,26.9,52,Maulbeerbaum,36.5
+10400940,Elsensee,Marzahn-Hellersdorf,Mahlsdorf,2025,0,orange,2.82,Spitz-Ahorn,Acer platanoides,28.2,Ahorn,Acer,40.9,Seifenbaumgewächse,Sapindaceae,49.2,1987,Ahorn,41.4,37,Rosskastanie,29.7
+10400941,Pilgramer Straße,Marzahn-Hellersdorf,Mahlsdorf,2761,1,orange,2.73,Spitz-Ahorn,Acer platanoides,27.3,Ahorn,Acer,34.8,Seifenbaumgewächse,Sapindaceae,39.2,2620,Ahorn,35.0,140,Ahorn,32.9
+11100101,Dörfer Malchow-Wartenberg,Lichtenberg,"Malchow, Wartenberg und Falkenberg",1179,0,gelb,1.26,Spitz-Ahorn,Acer platanoides,12.6,Ahorn,Acer,24.9,Seifenbaumgewächse,Sapindaceae,28.4,1081,Ahorn,25.6,98,Birke,27.6
+11100102,Dorf Falkenberg,Lichtenberg,"Malchow, Wartenberg und Falkenberg",739,0,orange,2.72,Holländische Linde,Tilia intermedia,27.2,Linde,Tilia,49.4,Malvengewächse,Malvaceae,49.4,583,Linde,55.1,156,Ahorn,48.1
+11100203,Falkenberg Ost,Lichtenberg,Neu-Hohenschönhausen Nord,1005,0,orange,2.08,Spitz-Ahorn,Acer platanoides,20.8,Ahorn,Acer,26.0,Seifenbaumgewächse,Sapindaceae,26.2,951,Ahorn,27.3,54,Linde,85.2
+11100204,Falkenberg West,Lichtenberg,Neu-Hohenschönhausen Nord,978,0,orange,2.54,Gewöhnliche Esche,Fraxinus excelsior,25.4,Esche,Fraxinus,25.8,Ölbaumgewächse,Oleaceae,25.8,907,Esche,25.5,71,Blasenesche,40.8
+11100205,Wartenberg Süd,Lichtenberg,Neu-Hohenschönhausen Nord,652,0,gelb,1.50,Sand-Birke,Betula pendula,15.0,Linde,Tilia,24.1,Malvengewächse,Malvaceae,24.1,592,Linde,25.7,59,Hartriegel,30.5
+11100206,Wartenberg Nord,Lichtenberg,Neu-Hohenschönhausen Nord,834,0,gelb,1.89,Spitz-Ahorn,Acer platanoides,18.9,Ahorn,Acer,31.4,Seifenbaumgewächse,Sapindaceae,32.1,732,Ahorn,31.8,102,Linde,34.3
+11100307,Zingster Straße Ost,Lichtenberg,Neu-Hohenschönhausen Süd,985,0,orange,2.83,Holländische Linde,Tilia intermedia,28.3,Linde,Tilia,34.6,Malvengewächse,Malvaceae,34.6,897,Linde,37.3,88,Platane,19.3
+11100308,Zingster Straße West,Lichtenberg,Neu-Hohenschönhausen Süd,1009,0,gelb,1.67,Spitz-Ahorn,Acer platanoides,16.7,Ahorn,Acer,26.9,Seifenbaumgewächse,Sapindaceae,28.2,971,Ahorn,27.0,38,Esche,31.6
+11100309,Mühlengrund,Lichtenberg,Neu-Hohenschönhausen Süd,773,0,orange,2.21,Holländische Linde,Tilia intermedia,22.1,Linde,Tilia,36.4,Malvengewächse,Malvaceae,36.4,743,Linde,36.9,30,Linde,23.3
+11200410,Malchower Weg,Lichtenberg,Alt-Hohenschönhausen Nord,1035,0,gelb,1.73,Holländische Linde,Tilia intermedia,17.3,Linde,Tilia,34.0,Malvengewächse,Malvaceae,34.0,1011,Linde,33.9,24,Hasel,45.8
+11200411,Hauptstraße,Lichtenberg,Alt-Hohenschönhausen Nord,1566,0,gelb,1.80,Holländische Linde,Tilia intermedia,18.0,Linde,Tilia,31.4,Malvengewächse,Malvaceae,31.4,1455,Linde,30.7,111,Linde,39.6
+11200512,Orankesee,Lichtenberg,Alt-Hohenschönhausen Süd,1161,0,gelb,1.62,Baum-Hasel,Corylus colurna,16.2,Hasel,Corylus,16.2,Birkengewächse,Betulaceae,31.6,976,Ahorn,17.8,185,Hasel,24.3
+11200513,Große-Leege-Straße,Lichtenberg,Alt-Hohenschönhausen Süd,902,0,rot,3.29,Holländische Linde,Tilia intermedia,32.9,Linde,Tilia,42.7,Malvengewächse,Malvaceae,42.7,777,Linde,45.7,125,Ahorn,24.0
+11200514,Landsberger Allee,Lichtenberg,Alt-Hohenschönhausen Süd,721,0,orange,2.01,Spitz-Ahorn,Acer platanoides,20.1,Ahorn,Acer,31.5,Seifenbaumgewächse,Sapindaceae,37.7,661,Ahorn,32.4,60,Ahorn,21.7
+11200515,Weiße Taube,Lichtenberg,Alt-Hohenschönhausen Süd,648,0,orange,2.95,Spitz-Ahorn,Acer platanoides,29.5,Ahorn,Acer,37.0,Seifenbaumgewächse,Sapindaceae,37.3,614,Ahorn,36.6,34,Ahorn,44.1
+11300616,Hohenschönhauser Straße,Lichtenberg,Fennpfuhl,175,0,gelb,2.00,Spitz-Ahorn,Acer platanoides,20.0,Pappel,Populus,30.9,Seifenbaumgewächse,Sapindaceae,38.9,174,Pappel,31.0,1,Kirsche oder Pflaume,100.0
+11300617,Fennpfuhlpark,Lichtenberg,Fennpfuhl,779,0,orange,2.03,Winter-Linde,Tilia cordata,19.3,Linde,Tilia,40.7,Malvengewächse,Malvaceae,40.7,746,Linde,39.8,33,Linde,60.6
+11300618,Storkower Bogen,Lichtenberg,Fennpfuhl,408,0,gelb,1.88,Spitz-Ahorn,Acer platanoides,18.6,Ahorn,Acer,37.5,Seifenbaumgewächse,Sapindaceae,40.0,364,Ahorn,42.0,44,Amberbaum,29.5
+11300619,Rudolf-Seiffert-Park,Lichtenberg,Fennpfuhl,94,0,orange,2.66,Flatter-Ulme,Ulmus laevis,26.6,Ulme,Ulmus,26.6,Ulmengewächse,Ulmaceae,26.6,90,Ulme,27.8,4,Amberbaum,100.0
+11300620,Fennpfuhl Ost,Lichtenberg,Fennpfuhl,584,0,orange,2.31,Ahornblättrige Platane,Platanus acerifolia,23.1,Linde,Tilia,31.2,Malvengewächse,Malvaceae,31.2,549,Linde,29.0,35,Linde,65.7
+11300721,Herzbergstraße,Lichtenberg,Alt-Lichtenberg,1027,0,gelb,1.87,Ahornblättrige Platane,Platanus acerifolia,18.7,Linde,Tilia,25.2,Malvengewächse,Malvaceae,25.2,965,Linde,24.7,62,Eisenholzbaum,33.9
+11300722,Rathaus Lichtenberg,Lichtenberg,Alt-Lichtenberg,911,0,orange,2.35,Sommer-Linde,Tilia platyphyllos,18.3,Linde,Tilia,47.1,Malvengewächse,Malvaceae,47.1,765,Linde,52.5,146,Magnolie,26.7
+11300723,Bornitzstraße,Lichtenberg,Alt-Lichtenberg,165,0,rot,8.55,Feld-Ahorn,Acer campestre,85.5,Ahorn,Acer,86.7,Seifenbaumgewächse,Sapindaceae,87.9,154,Ahorn,90.3,11,Linde,63.6
+11300724,Roedeliusplatz,Lichtenberg,Alt-Lichtenberg,484,0,gelb,1.75,Echter Rotdorn,Crataegus laevigata,15.5,Linde,Tilia,34.9,Malvengewächse,Malvaceae,34.9,395,Linde,37.7,89,Weißdorn,24.7
+11300725,Nibelungenviertel,Lichtenberg,Alt-Lichtenberg,767,0,gelb,1.68,Ahornblättrige Platane,Platanus acerifolia,16.8,Ahorn,Acer,28.7,Seifenbaumgewächse,Sapindaceae,29.1,644,Ahorn,27.6,123,Ahorn,34.1
+11300826,Frankfurter Allee Süd,Lichtenberg,Frankfurter Allee Süd,185,0,orange,2.16,Spitz-Ahorn,Acer platanoides,21.6,Ahorn,Acer,31.9,Seifenbaumgewächse,Sapindaceae,35.1,184,Ahorn,32.1,1,Linde,100.0
+11400927,Victoriastadt,Lichtenberg,Neu-Lichtenberg,473,0,rot,5.26,Spitz-Ahorn,Acer platanoides,52.6,Ahorn,Acer,53.7,Seifenbaumgewächse,Sapindaceae,53.7,445,Ahorn,55.5,28,Linde,28.6
+11400928,Nöldnerplatz,Lichtenberg,Neu-Lichtenberg,291,0,orange,2.27,Winter-Linde,Tilia cordata,22.7,Linde,Tilia,37.1,Malvengewächse,Malvaceae,37.1,277,Linde,36.8,14,Linde,42.9
+11400929,Weitlingkiez,Lichtenberg,Neu-Lichtenberg,1374,0,orange,2.47,Winter-Linde,Tilia cordata,24.7,Linde,Tilia,45.3,Malvengewächse,Malvaceae,45.3,1284,Linde,46.6,90,Linde,26.7
+11400930,Zachertstraße,Lichtenberg,Neu-Lichtenberg,505,0,rot,4.32,Ahornblättrige Platane,Platanus acerifolia,43.2,Platane,Platanus,43.2,Platanengewächse,Platanaceae,43.2,464,Platane,46.3,41,Kirsche oder Pflaume,46.3
+11400931,Massower Straße,Lichtenberg,Neu-Lichtenberg,496,0,orange,2.24,Winter-Linde,Tilia cordata,22.4,Linde,Tilia,35.9,Malvengewächse,Malvaceae,35.9,472,Linde,37.3,24,Eiche,25.0
+11401032,Rosenfelder Ring,Lichtenberg,Friedrichsfelde Nord,502,0,gelb,1.81,Gewöhnliche Esche,Fraxinus excelsior,18.1,Linde,Tilia,28.3,Malvengewächse,Malvaceae,28.3,488,Linde,28.5,14,Hainbuche,50.0
+11401033,Gensinger Straße,Lichtenberg,Friedrichsfelde Nord,659,0,gelb,1.53,Spitz-Ahorn,Acer platanoides,14.3,Ahorn,Acer,30.7,Seifenbaumgewächse,Sapindaceae,34.1,639,Ahorn,31.6,20,Linde,30.0
+11401034,Tierpark,Lichtenberg,Friedrichsfelde Nord,743,0,gelb,1.67,Spitz-Ahorn,Acer platanoides,16.7,Linde,Tilia,31.6,Seifenbaumgewächse,Sapindaceae,33.0,714,Linde,32.1,29,Ginkgo,20.7
+11401135,Dolgenseestraße,Lichtenberg,Friedrichsfelde Süd,343,0,orange,2.30,Spitz-Ahorn,Acer platanoides,23.0,Ahorn,Acer,38.8,Seifenbaumgewächse,Sapindaceae,39.1,325,Ahorn,40.9,18,Kirsche oder Pflaume,16.7
+11401136,Volkradstraße,Lichtenberg,Friedrichsfelde Süd,147,0,gelb,1.97,Spitz-Ahorn,Acer platanoides,19.7,Ahorn,Acer,39.5,Seifenbaumgewächse,Sapindaceae,40.1,141,Ahorn,41.1,6,Robinie,33.3
+11401137,Erieseering,Lichtenberg,Friedrichsfelde Süd,627,0,orange,2.30,Ahornblättrige Platane,Platanus acerifolia,23.0,Ahorn,Acer,37.2,Seifenbaumgewächse,Sapindaceae,41.5,601,Ahorn,38.4,26,Platane,26.9
+11501238,Rummelsburg,Lichtenberg,Rummelsburger Bucht,775,0,rot,3.16,Spitz-Ahorn,Acer platanoides,31.6,Ahorn,Acer,33.5,Seifenbaumgewächse,Sapindaceae,36.4,667,Ahorn,37.6,108,Esche,33.3
+11501339,Karlshorst West,Lichtenberg,Karlshorst,1096,0,rot,3.66,Spitz-Ahorn,Acer platanoides,36.6,Ahorn,Acer,54.8,Seifenbaumgewächse,Sapindaceae,55.8,964,Ahorn,55.5,132,Ahorn,50.0
+11501340,Karlshorst Nord,Lichtenberg,Karlshorst,2267,1,gelb,1.20,Sommer-Linde,Tilia platyphyllos,10.2,Linde,Tilia,24.1,Malvengewächse,Malvaceae,24.1,1977,Linde,23.5,290,Linde,28.3
+11501341,Karlshorst Süd,Lichtenberg,Karlshorst,1657,0,gelb,1.44,Sommer-Linde,Tilia platyphyllos,14.4,Linde,Tilia,28.1,Malvengewächse,Malvaceae,28.1,1430,Linde,30.8,227,Eiche,26.9
+12100101,Letteplatz,Reinickendorf,Ost 1 - Reginhardstraße,1083,14,orange,2.47,Spitz-Ahorn,Acer platanoides,24.7,Linde,Tilia,39.8,Malvengewächse,Malvaceae,39.8,1025,Linde,41.0,58,Hainbuche,27.6
+12100102,Hausotterplatz,Reinickendorf,Ost 1 - Reginhardstraße,792,14,orange,2.55,Krim-Linde,Tilia euchlora,18.4,Linde,Tilia,51.0,Malvengewächse,Malvaceae,51.0,765,Linde,50.7,27,Linde,59.3
+12100103,Breitkopfbecken,Reinickendorf,Ost 1 - Reginhardstraße,972,17,orange,2.47,Spitz-Ahorn,Acer platanoides,22.8,Linde,Tilia,49.4,Malvengewächse,Malvaceae,49.4,935,Linde,50.2,35,Linde,28.6
+12100204,Schäfersee,Reinickendorf,Ost 2 - Alt-Reinickendorf,1080,11,rot,3.06,Winter-Linde,Tilia cordata,27.0,Linde,Tilia,61.3,Malvengewächse,Malvaceae,61.3,1050,Linde,61.3,30,Linde,60.0
+12100205,Teichstraße,Reinickendorf,Ost 2 - Alt-Reinickendorf,2123,29,orange,2.77,Winter-Linde,Tilia cordata,26.5,Linde,Tilia,55.4,Malvengewächse,Malvaceae,55.4,2058,Linde,55.5,64,Linde,53.1
+12100206,Humboldtstraße,Reinickendorf,Ost 2 - Alt-Reinickendorf,581,21,rot,3.51,Baum-Hasel,Corylus colurna,35.1,Hasel,Corylus,35.1,Birkengewächse,Betulaceae,35.3,565,Hasel,34.7,15,Hasel,53.3
+12200307,Reinickes Hof,Reinickendorf,West 4 - Auguste-Viktoria-Allee,227,4,rot,3.79,Spitz-Ahorn,Acer platanoides,37.9,Ahorn,Acer,44.5,Seifenbaumgewächse,Sapindaceae,44.5,188,Ahorn,48.4,39,Linde,51.3
+12200308,Meller Bogen,Reinickendorf,West 4 - Auguste-Viktoria-Allee,307,18,orange,2.90,Winter-Linde,Tilia cordata,29.0,Linde,Tilia,43.0,Malvengewächse,Malvaceae,43.0,277,Linde,46.9,24,Hasel,50.0
+12200309,Scharnweberstraße,Reinickendorf,West 4 - Auguste-Viktoria-Allee,665,17,gelb,1.43,Winter-Linde,Tilia cordata,14.3,Linde,Tilia,28.0,Malvengewächse,Malvaceae,28.0,650,Linde,28.5,15,Hasel,40.0
+12200310,Klixstraße,Reinickendorf,West 4 - Auguste-Viktoria-Allee,423,8,orange,2.93,Spitz-Ahorn,Acer platanoides,29.3,Ahorn,Acer,31.7,Seifenbaumgewächse,Sapindaceae,34.5,411,Ahorn,31.4,12,Ahorn,41.7
+12200411,Schumacher-Quartier,Reinickendorf,West 1 - Tegel-Süd/Flughafensee,267,6,rot,3.41,Spitz-Ahorn,Acer platanoides,34.1,Ahorn,Acer,41.2,Seifenbaumgewächse,Sapindaceae,51.7,255,Ahorn,40.8,12,Ahorn,50.0
+12200412,Waldidyll/Flughafensee,Reinickendorf,West 1 - Tegel-Süd/Flughafensee,1458,16,orange,2.19,Spitz-Ahorn,Acer platanoides,21.9,Linde,Tilia,42.4,Malvengewächse,Malvaceae,42.4,1437,Linde,41.7,20,Linde,95.0
+12200413,Tegel Süd,Reinickendorf,West 1 - Tegel-Süd/Flughafensee,524,2,rot,3.65,Winter-Linde,Tilia cordata,29.0,Linde,Tilia,73.1,Malvengewächse,Malvaceae,73.1,515,Linde,73.0,9,Linde,77.8
+12200414,TXL,Reinickendorf,West 1 - Tegel-Süd/Flughafensee,164,2,orange,2.87,Winter-Linde,Tilia cordata,28.7,Eiche,Quercus,45.1,Buchengewächse,Fagaceae,45.7,160,Eiche,46.2,2,Linde,50.0
+12200515,Alt-Tegel,Reinickendorf,West 5 - Tegel,1488,12,rot,4.60,Winter-Linde,Tilia cordata,46.0,Linde,Tilia,59.4,Malvengewächse,Malvaceae,59.4,1436,Linde,60.0,52,Linde,44.2
+12400616,Konradshöhe/Tegelort,Reinickendorf,West 2 - Heiligensee/Konradshöhe,1910,33,rot,4.03,Spitz-Ahorn,Acer platanoides,40.3,Ahorn,Acer,48.1,Seifenbaumgewächse,Sapindaceae,51.0,1849,Ahorn,49.1,51,Gleditschie,41.2
+12400617,Alt-Heiligensee,Reinickendorf,West 2 - Heiligensee/Konradshöhe,1230,6,gelb,1.71,Winter-Linde,Tilia cordata,16.2,Linde,Tilia,34.1,Malvengewächse,Malvaceae,34.1,1106,Linde,30.0,124,Linde,71.0
+12400618,Heiligensee Nord,Reinickendorf,West 2 - Heiligensee/Konradshöhe,871,4,orange,2.09,Stiel-Eiche,Quercus robur,20.9,Ahorn,Acer,41.6,Seifenbaumgewächse,Sapindaceae,47.4,836,Ahorn,43.1,34,Hainbuche,79.4
+12400619,Heiligensee,Reinickendorf,West 2 - Heiligensee/Konradshöhe,3116,22,orange,2.49,Spitz-Ahorn,Acer platanoides,24.9,Ahorn,Acer,32.0,Seifenbaumgewächse,Sapindaceae,34.3,3016,Ahorn,32.5,97,Linde,25.8
+12400720,Frohnau West,Reinickendorf,Nord 1 - Frohnau/Hermsdorf,3541,16,gelb,1.10,Spitz-Ahorn,Acer platanoides,11.0,Ahorn,Acer,21.4,Seifenbaumgewächse,Sapindaceae,32.3,3308,Ahorn,20.0,233,Ahorn,41.6
+12400721,Frohnau Ost,Reinickendorf,Nord 1 - Frohnau/Hermsdorf,4106,25,gelb,1.38,Krim-Linde,Tilia euchlora,13.8,Linde,Tilia,24.5,Seifenbaumgewächse,Sapindaceae,25.5,3912,Linde,23.7,194,Linde,40.7
+12400722,Hermsdorf West,Reinickendorf,Nord 1 - Frohnau/Hermsdorf,2889,12,orange,2.44,Spitz-Ahorn,Acer platanoides,24.4,Ahorn,Acer,33.0,Seifenbaumgewächse,Sapindaceae,33.6,2798,Ahorn,33.2,89,Linde,37.1
+12400723,Hermsdorf Ost/Waldsee,Reinickendorf,Nord 1 - Frohnau/Hermsdorf,2328,10,rot,3.09,Krim-Linde,Tilia euchlora,23.5,Linde,Tilia,61.8,Malvengewächse,Malvaceae,61.8,2222,Linde,62.6,106,Linde,45.3
+12500824,Ziekowstraße/Freie Scholle,Reinickendorf,West 3 - Borsigwalde/Freie Scholle,1378,4,rot,3.62,Winter-Linde,Tilia cordata,36.2,Linde,Tilia,61.8,Malvengewächse,Malvaceae,61.8,1336,Linde,61.8,42,Linde,61.9
+12500825,Borsigwalde,Reinickendorf,West 3 - Borsigwalde/Freie Scholle,1391,3,orange,2.42,Spitz-Ahorn,Acer platanoides,24.2,Linde,Tilia,30.6,Seifenbaumgewächse,Sapindaceae,36.5,1362,Ahorn,30.5,28,Linde,71.4
+12500926,Wittenau Mitte,Reinickendorf,Nord 2 - Waidmannslust/Wittenau/Lübars,666,2,orange,2.31,Ahornblättrige Platane,Platanus acerifolia,23.1,Linde,Tilia,31.8,Malvengewächse,Malvaceae,31.8,620,Linde,29.7,40,Linde,70.0
+12500927,Wittenau Nord,Reinickendorf,Nord 2 - Waidmannslust/Wittenau/Lübars,1362,2,rot,3.30,Winter-Linde,Tilia cordata,33.0,Linde,Tilia,40.3,Malvengewächse,Malvaceae,40.3,1345,Linde,40.3,17,Linde,41.2
+12500928,Waidmannslust,Reinickendorf,Nord 2 - Waidmannslust/Wittenau/Lübars,1429,7,rot,3.14,Winter-Linde,Tilia cordata,31.4,Linde,Tilia,43.3,Malvengewächse,Malvaceae,43.3,1384,Linde,43.4,45,Linde,42.2
+12500929,Lübars,Reinickendorf,Nord 2 - Waidmannslust/Wittenau/Lübars,1227,92,rot,3.54,Spitz-Ahorn,Acer platanoides,35.4,Ahorn,Acer,40.6,Seifenbaumgewächse,Sapindaceae,45.2,1191,Ahorn,40.4,33,Ahorn,42.4
+12500930,Wittenau Süd,Reinickendorf,Nord 2 - Waidmannslust/Wittenau/Lübars,878,5,orange,2.78,Winter-Linde,Tilia cordata,27.8,Linde,Tilia,35.5,Malvengewächse,Malvaceae,35.5,833,Linde,33.1,45,Linde,80.0
+12601031,Lübarser Straße,Reinickendorf,Rollbergesiedlung,528,0,orange,2.61,Hainbuche,Carpinus betulus,26.1,Hainbuche,Carpinus,26.1,Birkengewächse,Betulaceae,26.3,479,Hainbuche,27.1,47,Ahorn,34.0
+12601032,Rollbergesiedlung,Reinickendorf,Rollbergesiedlung,233,2,rot,3.09,Ahornblättrige Platane,Platanus acerifolia,30.9,Platane,Platanus,30.9,Platanengewächse,Platanaceae,30.9,223,Platane,31.8,10,Gleditschie,40.0
+12601133,Treuenbrietzener Straße,Reinickendorf,MV Nord,291,0,rot,7.94,Ahornblättrige Platane,Platanus acerifolia,79.4,Platane,Platanus,79.4,Platanengewächse,Platanaceae,79.4,287,Platane,79.1,4,Platane,100.0
+12601134,Märkisches Zentrum,Reinickendorf,MV Nord,283,0,rot,5.48,Ahornblättrige Platane,Platanus acerifolia,54.8,Platane,Platanus,55.5,Platanengewächse,Platanaceae,55.5,277,Platane,56.0,6,Platane,33.3
+12601235,Dannenwalder Weg,Reinickendorf,MV Süd,505,1,rot,8.22,Ahornblättrige Platane,Platanus acerifolia,82.2,Platane,Platanus,82.2,Platanengewächse,Platanaceae,82.2,505,Platane,82.2,0,,
+12601236,Schorfheidestraße,Reinickendorf,MV Süd,275,0,rot,3.89,Ahornblättrige Platane,Platanus acerifolia,38.9,Platane,Platanus,38.9,Platanengewächse,Platanaceae,38.9,268,Platane,39.2,7,Eiche,42.9
