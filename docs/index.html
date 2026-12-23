@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Baum-Mix Berlin: Wie gut gemischt sind Berlins Straßenbäume?</title>
+<meta name="description" content="Karte aller 542 Berliner Planungsräume: Wie vielfältig sind die Straßenbäume in Ihrem Kiez, und was fehlt, wenn eine Gattung ausfällt? Offene Daten, offener Code.">
+<meta property="og:title" content="Baum-Mix Berlin">
+<meta property="og:description" content="Berlin setzt zu viel auf eine Karte: Jeder dritte Straßenbaum ist eine Linde. Wie gut gemischt ist Ihr Kiez?">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#064f4a">
+<link rel="icon" href="bild/icon.svg" type="image/svg+xml">
+<link rel="preload" href="schrift/baummix-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<link rel="modulepreload" href="js/dom.js">
+<link rel="modulepreload" href="js/rechnen.js">
+<link rel="modulepreload" href="js/blattformen.js">
+<link rel="modulepreload" href="js/stapel.js">
+<link rel="modulepreload" href="js/karte.js">
+<link rel="modulepreload" href="js/konto.js">
+<link rel="modulepreload" href="js/suche.js">
+<link rel="modulepreload" href="js/finden.js">
+<link rel="modulepreload" href="js/wandel.js">
+<link rel="modulepreload" href="js/bezirke.js">
+<link rel="modulepreload" href="js/tabelle.js">
+<link rel="modulepreload" href="js/leiste.js">
+<!-- Beginnt sofort mit dem Laden der Baumdaten, app.js holt sie dort ab. -->
+<script type="module" src="js/daten.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-start" viewBox="0 0 24 24"><path d="M4 10.6 12 4l8 6.6V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-karte" viewBox="0 0 24 24"><path d="M9 4.5 3.5 6.5v13L9 17.5l6 2 5.5-2v-13L15 6.5zM9 4.5v13M15 6.5v13"/></symbol>
+  <symbol id="i-wandel" viewBox="0 0 24 24"><path d="M4 19.5h16M5 15.2l4.3-4.7 4 3 6-7M15.3 6.5h4v4"/></symbol>
+  <symbol id="i-liste" viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16M9.5 6.5v11"/></symbol>
+  <symbol id="i-methode" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 11.2v5M12 7.8v.1"/></symbol>
+  <symbol id="i-suche" viewBox="0 0 24 24"><path d="M11 4.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.8 15.8 20 20"/></symbol>
+  <symbol id="i-rechts" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-auf" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-teilen" viewBox="0 0 24 24"><path d="M12 15V4M8 7.8 12 3.8l4 4M7 11H5v9h14v-9h-2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-ganz" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+  <symbol id="i-bezirk" viewBox="0 0 24 24"><path d="M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z"/></symbol>
+  <symbol id="i-berlin" viewBox="0 0 24 24"><path d="M12 2.5V7M12 12v9.5M12 7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM8.5 21.5h7M10.8 16.5h2.4"/></symbol>
+  <symbol id="i-zufall" viewBox="0 0 24 24"><path d="M4 7.5h3.2c4.6 0 5 9 9.8 9H20M4 16.5h3.2c1.7 0 2.9-1.2 3.8-2.7M13.2 9.9c.9-1.4 2-2.4 3.8-2.4h3M17.5 5l2.5 2.5-2.5 2.5M17.5 14l2.5 2.5-2.5 2.5"/></symbol>
+  <symbol id="i-haken" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-zurueck" viewBox="0 0 24 24"><path d="M9 5.5 4.5 10 9 14.5M4.5 10H15a4.5 4.5 0 0 1 0 9h-3"/></symbol>
+</svg>
+
+<a class="sprung" href="#kiez">Zu Karte und Suche springen</a>
+
+<header class="kopf">
+  <p class="marke">Baum-Mix Berlin</p>
+</header>
+
+<nav class="leiste" aria-label="Abschnitte der Seite">
+  <a href="#start"><svg class="icon" aria-hidden="true"><use href="#i-start"/></svg><span>Start</span></a>
+  <a href="#kiez"><svg class="icon" aria-hidden="true"><use href="#i-karte"/></svg><span>Karte</span></a>
+  <a href="#wandel"><svg class="icon" aria-hidden="true"><use href="#i-wandel"/></svg><span>Alt und neu</span></a>
+  <a href="#bezirke"><svg class="icon" aria-hidden="true"><use href="#i-bezirk"/></svg><span>Bezirke</span></a>
+  <a href="#methode"><svg class="icon" aria-hidden="true"><use href="#i-methode"/></svg><span>Methode</span></a>
+</nav>
+
+<main>
+<section class="start" id="start" aria-labelledby="titel">
+  <p class="riesenwort" id="riesenwort" aria-hidden="true">Linde</p>
+  <div class="start-text">
+    <h1 id="titel">Berlin setzt zu viel auf eine Karte</h1>
+    <p class="vorspann">Jeder dritte Straßenbaum ist eine Linde. Fällt sie aus, fehlt jeder dritte.</p>
+    <div class="suche" id="suche-start">
+      <label for="suche-start-feld">Straße, Kiez oder Bezirk suchen</label>
+      <div class="suche-feld">
+        <svg class="icon" aria-hidden="true"><use href="#i-suche"/></svg>
+        <input id="suche-start-feld" type="text" role="combobox" aria-expanded="false" aria-controls="suche-start-liste" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="zum Beispiel Reuterstraße">
+        <button type="button" class="suche-los" aria-label="Suchen"><svg class="icon" aria-hidden="true"><use href="#i-rechts"/></svg></button>
+      </div>
+      <ul id="suche-start-liste" class="vorschlaege" role="listbox" aria-label="Vorschläge" hidden></ul>
+      <p class="nur-vorlesen" role="status"></p>
+    </div>
+  </div>
+  <div class="start-stapel" id="stapel-berlin"></div>
+</section>
+
+<section class="regel" aria-labelledby="regel-titel">
+  <div class="regel-text">
+    <h2 id="regel-titel">Die Faustregel heißt 10, 20, 30</h2>
+    <p>Viele Krankheiten und Schädlinge befallen verwandte Bäume gemeinsam. Deshalb soll in einer Stadt von keiner Art, Gattung oder Familie zu viel stehen. Für einen einzelnen Kiez ist die Regel streng.</p>
+  </div>
+  <ul class="regel-werte">
+    <li class="r10"><span>höchstens</span> <b>10&nbsp;%</b> <span>von einer Art,</span> <small>zum Beispiel Winter-Linden</small></li>
+    <li class="r20"><span>höchstens</span> <b>20&nbsp;%</b> <span>von einer Gattung,</span> <small>zum Beispiel alle Linden</small></li>
+    <li class="r30"><span>höchstens</span> <b>30&nbsp;%</b> <span>von einer Familie,</span> <small>zum Beispiel alle Malvengewächse</small></li>
+  </ul>
+  <p class="regel-fazit">In <span data-zahl="bewertet">535</span> Berliner Kiezen stehen genug Bäume für ein Urteil. Kein einziger hält die Regel ganz ein, Berlin insgesamt auch nicht.</p>
+</section>
+
+<section class="kiez" id="kiez" aria-labelledby="kiez-titel">
+  <div class="kiez-kopf">
+    <h2 id="kiez-titel">Wie gut gemischt ist Ihr Kiez?</h2>
+    <div class="suche" id="suche-karte">
+      <label for="suche-karte-feld">Straße, Kiez oder Bezirk suchen</label>
+      <div class="suche-feld">
+        <svg class="icon" aria-hidden="true"><use href="#i-suche"/></svg>
+        <input id="suche-karte-feld" type="text" role="combobox" aria-expanded="false" aria-controls="suche-karte-liste" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="zum Beispiel Reuterstraße">
+        <button type="button" class="suche-los" aria-label="Suchen"><svg class="icon" aria-hidden="true"><use href="#i-rechts"/></svg></button>
+      </div>
+      <ul id="suche-karte-liste" class="vorschlaege" role="listbox" aria-label="Vorschläge" hidden></ul>
+      <p class="nur-vorlesen" role="status"></p>
+    </div>
+  </div>
+
+  <div class="kiez-raster">
+    <div class="kartenblatt">
+      <div class="karten-rahmen">
+        <div id="karte" role="application" tabindex="0" aria-label="Karte der Berliner Kieze" aria-describedby="karte-hilfe"></div>
+        <div id="karte-zettel" class="zettel" aria-hidden="true" hidden></div>
+        <div class="karten-knoepfe">
+          <button type="button" id="karte-groesser" aria-label="Karte vergrößern"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          <button type="button" id="karte-kleiner" aria-label="Karte verkleinern" disabled><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <button type="button" id="karte-ganz" aria-label="Ganze Karte zeigen" disabled><svg class="icon" aria-hidden="true"><use href="#i-ganz"/></svg></button>
+        </div>
+      </div>
+      <p id="karte-kurz" class="karte-kurz" hidden><span id="karte-auswahl"></span> <button type="button" id="karte-details" class="pille">Details</button></p>
+      <p id="karte-ansage" class="nur-vorlesen" role="status"></p>
+      <div class="karten-fuss">
+        <p class="karten-wahl"><label for="karte-ansicht">Karte zeigt</label>
+          <select id="karte-ansicht"><option value="ampel">Ampel zur Faustregel</option></select></p>
+        <h3 id="legende-titel" class="legende-titel">So weit liegt der Kiez über der Faustregel</h3>
+        <ul id="legende" class="legende" aria-labelledby="legende-titel"></ul>
+        <p id="karte-hilfe" class="klein">Kiez antippen oder anklicken. Mit der Tastatur: Pfeiltasten wandern von Kiez zu Kiez, die Eingabetaste öffnet die Details, Plus und Minus zoomen. Alle Werte stehen auch in der <a href="#alle">Tabelle</a>.</p>
+      </div>
+    </div>
+    <div id="konto" class="konto"><div class="fach"><p>Die Baumdaten werden geladen&nbsp;…</p></div></div>
+  </div>
+  <noscript><p class="hinweis">Karte, Suche und Tabelle brauchen JavaScript. Alle Ergebnisse gibt es auch als Datei: <a href="daten/planungsraeume.csv">Ergebnisse je Kiez (CSV)</a>.</p></noscript>
+</section>
+
+<section class="wandel" id="wandel" aria-labelledby="wandel-titel">
+  <div class="wandel-kurve">
+    <h2 id="wandel-titel"><span class="satzteil">Der alte Bestand ist einseitig,</span> <span class="satzteil">neu gepflanzt wird bunter</span></h2>
+    <p>Unter den Straßenbäumen aus den 1940er-Jahren ist mehr als jeder zweite eine Linde, unter denen aus den 2020ern etwa jeder sechste. Damit liegt die häufigste Gattung zum ersten Mal seit 1900 unter der Grenze von 20&nbsp;Prozent.</p>
+    <figure class="kurve">
+      <figcaption>Anteil der Linden nach Jahrzehnt der Pflanzung</figcaption>
+      <p class="kurve-stand" aria-hidden="true"><b id="kurve-wert"></b> <span id="kurve-jahr"></span></p>
+      <div class="kurve-bild" id="kurve-bild">
+        <span class="kurve-grenze" aria-hidden="true"><span>Grenze 20&nbsp;%</span></span>
+        <input type="range" id="kurve-regler" min="0" max="12" step="1" value="12" aria-label="Jahrzehnt der Pflanzung">
+      </div>
+      <ol id="jahrzehnte" class="jahrzehnte"></ol>
+      <p class="klein">Gezählt sind Bäume, die heute noch stehen. Ältere Pflanzjahre sind oft gerundet.</p>
+    </figure>
+  </div>
+  <div class="wandel-vergleich">
+    <h3>Vor und seit 2015 gepflanzt</h3>
+    <div class="zwei-stapel">
+      <div><p>vor 2015</p><div id="stapel-alt"></div></div>
+      <div><p>seit 2015</p><div id="stapel-neu"></div></div>
+    </div>
+    <div class="rollbar" role="region" tabindex="0" aria-label="Vergleich alter und neuer Bäume">
+      <table class="stadtvergleich">
+        <caption class="nur-vorlesen">Anteile der häufigsten Art, Gattung und Familie in Berlin, vor und seit 2015 gepflanzt</caption>
+        <thead><tr><th scope="col">Häufigste</th><th scope="col">vor 2015</th><th scope="col">seit 2015</th><th scope="col">Grenze</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Art</th><td data-zahl="alt_art">17,2&nbsp;%</td><td data-zahl="neu_art">11,8&nbsp;%</td><td>10&nbsp;%</td></tr>
+          <tr><th scope="row">Gattung</th><td data-zahl="alt_gattung">35,9&nbsp;%</td><td data-zahl="neu_gattung">20,2&nbsp;%</td><td>20&nbsp;%</td></tr>
+          <tr><th scope="row">Familie</th><td data-zahl="alt_familie">35,9&nbsp;%</td><td data-zahl="neu_familie">20,2&nbsp;%</td><td>30&nbsp;%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Im einzelnen Kiez ist das Bild gemischter. In <span data-zahl="vergleichbar">239</span> Kiezen stehen genug alte und neue Bäume für einen Vergleich. In <span data-zahl="naeher">137</span> kommen die neuen der Faustregel näher als die alten, in <span data-zahl="weiter">102</span> nicht.</p>
+  </div>
+  <div class="wandel-gesetz">
+    <p class="riesenwort" aria-hidden="true">2040</p>
+    <h2>Bis 2040 soll Berlin kräftig nachpflanzen</h2>
+    <div class="wandel-gesetz-text">
+      <p>Seit November 2025 gilt das <a href="https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2025/ausgabe-nr-33-vom-20112025-s-541-568.pdf">Berliner Klimaanpassungsgesetz</a>. Auf jeder Straßenseite soll im Schnitt mindestens alle 15&nbsp;Meter ein Baum stehen, Schritt für Schritt bis 2040. Gerechnet wird nach Planungsräumen, also nach genau den Flächen auf dieser Karte. Gepflanzt werden soll eine „möglichst biodiversitätsfördernde und biodiverse Auswahl“ (§&nbsp;2 Nr.&nbsp;11 und §&nbsp;6).</p>
+      <p>Hier sehen Sie vorher, welche Gattung in einem Kiez schon überwiegt. In Minneapolis ist so ein Blick längst Praxis: Stellt eine Gattung in einem Viertel schon 10&nbsp;Prozent der Straßenbäume oder mehr, soll sie dort nicht weiter gepflanzt werden (<a href="https://doi.org/10.48044/jauf.2025.033">Potyondy 2026</a>).</p>
+    </div>
+  </div>
+</section>
+
+<section class="bezirke" id="bezirke" aria-labelledby="bezirke-titel">
+  <h2 id="bezirke-titel">Die Bezirke im Vergleich</h2>
+  <p>In Spandau und Neukölln sind rund drei von vier Kiezen rot, in Marzahn-Hellersdorf nur etwa jeder zehnte. Um die Straßenbäume kümmern sich die Straßen- und Grünflächenämter der Bezirke. Ein Klick auf den Namen zeigt alle Kieze des Bezirks in der Tabelle.</p>
+  <ul id="bezirke-liste"></ul>
+</section>
+
+<section class="alle" id="alle" aria-labelledby="alle-titel">
+  <h2 id="alle-titel">Alle Kieze als Tabelle</h2>
+  <div class="tabellen-leiste">
+    <p><label for="tabelle-bezirk">Bezirk</label> <select id="tabelle-bezirk"><option value="">Ganz Berlin</option></select></p>
+    <p id="tabelle-anzahl" class="klein" role="status"></p>
+  </div>
+  <p class="klein nur-schmal">Die Tabelle lässt sich seitlich verschieben.</p>
+  <div class="rollbar" role="region" tabindex="0" aria-label="Alle Kieze, seitlich verschiebbar">
+    <table id="tabelle"><thead></thead><tbody></tbody></table>
+  </div>
+  <p><button type="button" id="tabelle-mehr" class="pille" hidden>Alle zeigen</button></p>
+  <p>Zum Weiterverwenden: <a href="daten/planungsraeume.csv" download>Ergebnisse je Kiez (CSV)</a> und <a href="daten/baum-mix.csv" download>Bäume je Kiez und Gattung (CSV)</a>.</p>
+</section>
+
+<section class="methode" id="methode" aria-labelledby="methode-titel">
+  <h2 id="methode-titel">So wurde gerechnet</h2>
+  <div class="methode-raster">
+    <div>
+      <h3>Was zählt</h3>
+      <p>Grundlage ist das Berliner Baumkataster, Ebene Straßenbäume, amtlicher Stand 9.&nbsp;April 2026, abgerufen am 22.&nbsp;Dezember 2026. Von <span data-zahl="eintraege">434.765</span> Einträgen haben <span data-zahl="ohne_baumangabe">1.626</span> keine Angabe zur Baumart und bleiben außen vor. Es zählen <span data-zahl="baeume">433.139</span> Bäume. Parks, Höfe und Wälder sind nicht dabei.</p>
+    </div>
+    <div>
+      <h3>Was ein Kiez ist</h3>
+      <p>Gemeint sind die <span data-zahl="kieze">542</span> Planungsräume, die kleinsten Flächen der Berliner Stadtplanung. Jeder Baum zählt dort, wo er steht. <span data-zahl="ausserhalb">73</span> Einträge liegen außerhalb aller Planungsräume, meist knapp hinter der Stadtgrenze. Sie zählen nur für ganz Berlin.</p>
+    </div>
+    <div>
+      <h3>Art, Gattung, Familie</h3>
+      <p>Die Winter-Linde ist eine Art, die Linde eine Gattung, und beide gehören zur Familie der Malvengewächse. Sorten zählen zu ihrer Art. Steht eine Art im Kataster unter zwei Namen, zählt sie als eine. Kreuzungen ohne Artnamen, etwa viele junge Ulmen, zählen je Gattung zusammen als eine Art.</p>
+    </div>
+    <div>
+      <h3>Die Ampel</h3>
+      <p>Für jeden Kiez wird geprüft, wie weit die häufigste Art, Gattung und Familie über ihrer Grenze liegen. Der höchste der drei Werte entscheidet: Gelb bis zum Doppelten, Orange bis zum Dreifachen, darüber Rot. Grün gibt es nur, wenn alle drei Grenzen eingehalten sind. In <span data-zahl="alle_drei">461</span> Kiezen sind alle drei überschritten. Unter 50 Bäumen bleibt der Kiez grau. Liegen zwei Arten oder Gattungen gleichauf, nennt die Seite nur eine davon.</p>
+    </div>
+    <div>
+      <h3>Alt und neu</h3>
+      <p>Neu heißt: seit 2015 gepflanzt. Anteile vergleicht die Seite nur, wo mindestens 50 alte und 50 neue Bäume stehen. Wo das nicht reicht, zeigt sie die größere Bezirksregion, sofern dort genug Bäume stehen. Wer der Faustregel näher kommt, entscheidet wie bei der Ampel der höchste der drei Werte. Zählt man nur die häufigste Gattung, schneiden die neuen Bäume in <span data-zahl="naeher_gattung">174</span> statt <span data-zahl="naeher">137</span> Kiezen besser ab.</p>
+    </div>
+    <div>
+      <h3>Was die Ampel nicht sagt</h3>
+      <ul>
+        <li>Rot heißt nicht krank und nicht schlecht gepflegt, sondern nur: wenig gemischt.</li>
+        <li>Die Faustregel ist für ganze Städte gedacht. Für einen einzelnen Kiez ist sie streng, und auch die Fachwelt <a href="https://doi.org/10.1016/j.ufug.2014.04.004">diskutiert über sie</a>.</li>
+        <li>Gegen Schädlinge, die viele Gattungen befallen, hilft Mischung allein nicht.</li>
+        <li>Bei <span data-zahl="nur_gattung">15.277</span> Bäumen nennt das Kataster nur die Gattung. In <span data-zahl="unsicher">24</span> Kiezen könnte die Stufe deshalb höher liegen, das steht dort dabei.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Quellen und Lizenzen</h3>
+  <ul class="quellen">
+    <li><a href="https://daten.berlin.de/datensaetze/baumbestand-berlin-wfs-48ad3a23">Baumbestand Berlin</a>, Ebene Straßenbäume, Geoportal Berlin, <a href="https://www.govdata.de/dl-de/zero-2-0">Datenlizenz Deutschland Zero 2.0</a>.</li>
+    <li>Amt für Statistik Berlin-Brandenburg / Lebensweltlich orientierte Räume (LOR) (01.01.2021), <a href="https://daten.berlin.de/datensaetze/lebensweltlich-orientierte-raume-lor-01-01-2021-wfs-34c86848">Datensatz</a>, <a href="https://creativecommons.org/licenses/by/3.0/de/">CC BY 3.0 DE</a>. Die Grenzen sind für die Karte vereinfacht.</li>
+    <li>Zuordnung der Gattungen zu Familien: GBIF Secretariat (2023), <a href="https://doi.org/10.15468/39omei">GBIF Backbone Taxonomy</a>, abgerufen am 22.&nbsp;Dezember 2026, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>.</li>
+    <li>Faustregel: Frank S. Santamour Jr. (1990), <a href="https://agroforestry.org/the-overstory/144-overstory-126-trees-for-urban-planting-diversity-uniformity-and-common-sense">Trees for Urban Planting: Diversity, Uniformity, and Common Sense</a>, METRIA 7, Seiten 57 bis 65.</li>
+    <li>Schrift: verkleinerte Fassung von <a href="https://github.com/github/mona-sans">Mona Sans</a> von GitHub, <a href="schrift/OFL.txt">SIL Open Font License 1.1</a>.</li>
+  </ul>
+  <p>Texte, Karte, Blattzeichnungen und Auswertung: Justin Kahle, Baum-Mix Berlin, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>. Programmcode: MIT-Lizenz. <span id="quellcode"></span></p>
+  <p>Einsatz von KI: Claude Code von Anthropic hat den gesamten Programmcode geschrieben, dazu die Gestaltung, die Blattzeichnungen (per Skript) und Entwürfe der Texte erstellt. Verantwortlich für den Inhalt ist Justin Kahle.</p>
+</section>
+</main>
+
+<footer class="fuss">
+  <section aria-labelledby="impressum">
+    <h2 id="impressum">Impressum</h2>
+    <p>Justin Kahle, Kahlecoding<br>Weststraße 9, 58638 Iserlohn<br><a href="mailto:justin@kahlecoding.de">justin@kahlecoding.de</a>, Telefon 0151&nbsp;64000494<br><a href="https://kahlecoding.de">kahlecoding.de</a></p>
+    <p class="klein">Ein privates Projekt mit offenen Daten, kein Angebot des Landes Berlin.</p>
+  </section>
+  <section aria-labelledby="datenschutz">
+    <h2 id="datenschutz">Datenschutz</h2>
+    <p>Diese Seite setzt keine Cookies, zählt keine Besuche und lädt nichts von fremden Servern. Ihre Suche bleibt in Ihrem Browser. Beim Aufruf verarbeitet nur der Anbieter des Webspeichers technisch nötige Daten wie Ihre IP-Adresse.</p>
+  </section>
+</footer>
+</body>
+</html>

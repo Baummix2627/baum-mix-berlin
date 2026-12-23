@@ -1,0 +1,636 @@
+/* Baum-Mix Berlin
+   Leitbild: eine Banking-App für Bäume. Große, weich gerundete Flächen liegen auf
+   Schwarz aneinander, dazwischen bleibt nur ein schmaler Spalt. Jede Gattung ist
+   eine Karte, jeder Kiez ein Konto. */
+
+@font-face {
+  font-family: "Baummix Sans";
+  src: url("schrift/baummix-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-stretch: 100% 115%;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Flächen */
+  --nacht: #080a0a;
+  --flaeche: #e3e0dc;
+  --creme: #faf8f5;
+  --sand: #ede7e0;
+  --petrol: #045e58;
+  --petrol-tief: #003b39;
+  --keppel: #36a18b;
+  --mint: #cfe8e0;
+  --verlauf: radial-gradient(110% 85% at 50% 38%, #0c7469 0%, #076159 42%, #053f3b 100%);
+
+  /* Schrift und Linien */
+  --tinte: #1b1b1b;
+  --tinte-zart: #5c5853;
+  --linie: rgb(27 27 27 / 0.13);
+  --fokus: var(--petrol);
+
+  /* Ampel: auch in Graustufen und bei Farbfehlsichtigkeit unterscheidbar */
+  --s0: #75716b;
+  --s1: #2f9e86;
+  --s2: #f3cf6b;
+  --s3: #ec8d44;
+  --s4: #bd3040;
+
+  /* Anteil einer Gattung: ein Farbton, auf Schwarz wird viel hell */
+  --a0: #17302e;
+  --a1: #1f4f4a;
+  --a2: #2a7568;
+  --a3: #36a18b;
+  --a4: #83cdbb;
+  --a5: #dcf5ee;
+
+  --rund: clamp(1.75rem, 3vw, 2.5rem);
+  --spalt: 6px;
+  --rand: clamp(1.25rem, 4.5vw, 4.5rem);
+}
+
+/* Kartenfarben: dazu hat jede Gattung ihr eigenes Blatt */
+.k-Tilia { --k: #36a18b; --k-tinte: #06201e; }
+.k-Acer { --k: #f0b0a4; --k-tinte: #06201e; }
+.k-Quercus { --k: #dba24e; --k-tinte: #06201e; }
+.k-Platanus { --k: #a9cbd8; --k-tinte: #06201e; }
+.k-Aesculus { --k: #8c4a3a; --k-tinte: #ffffff; }
+.k-Fraxinus { --k: #86a3a5; --k-tinte: #06201e; }
+.k-Betula { --k: #f1ede4; --k-tinte: #06201e; }
+.k-Robinia { --k: #bfaedd; --k-tinte: #06201e; }
+.k-Corylus { --k: #b98650; --k-tinte: #06201e; }
+.k-Carpinus { --k: #b9c67d; --k-tinte: #06201e; }
+.k-Ulmus { --k: #2f5f80; --k-tinte: #ffffff; }
+.k-Prunus { --k: #ecb6c4; --k-tinte: #06201e; }
+.k-andere { --k: #d9d1c7; --k-tinte: #06201e; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-bottom: 6rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--nacht);
+  color: var(--tinte);
+  font: 400 1.0625rem/1.5 "Baummix Sans", system-ui, sans-serif;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+.satzteil { display: inline-block; }
+h1, h2 { font-weight: 500; font-stretch: 112%; letter-spacing: -0.024em; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, calc(1.6rem + 4.7vw), 5.75rem); line-height: 1.03; }
+h2 { font-size: clamp(2rem, 3.7vw, 3.35rem); line-height: 1.08; }
+h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+h4 { font-size: 1.125rem; font-weight: 600; line-height: 1.3; }
+a { color: var(--petrol); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul, ol { padding: 0; list-style: none; }
+[hidden] { display: none !important; }
+.zusammen { white-space: nowrap; }
+.klein { font-size: 0.9375rem; color: var(--tinte-zart); }
+.nur-vorlesen {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.icon { display: block; width: 1.5rem; height: 1.5rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 3px; }
+.sprung {
+  position: absolute; left: 1rem; top: 0.75rem; z-index: 50; padding: 0.7rem 1.25rem;
+  background: var(--creme); color: var(--tinte); border-radius: 99px; transform: translateY(-300%);
+}
+.sprung:focus { transform: none; }
+
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--spalt); overflow-x: clip; }
+main > section { scroll-margin-top: 0; }
+
+/* --- Kopf und schwebende Leiste ----------------------------------------------------- */
+
+.kopf { position: absolute; z-index: 2; inset: 0 0 auto; padding: 1.25rem var(--rand); color: #fff; pointer-events: none; }
+.marke { font-size: 1.125rem; font-weight: 600; font-stretch: 108%; letter-spacing: -0.01em; }
+
+.leiste {
+  position: fixed; z-index: 30; left: 50%; bottom: max(0.75rem, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; padding: 0.375rem; border-radius: 2.5rem;
+  background: rgb(250 248 245 / 0.94); -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.32), inset 0 0 0 1px rgb(255 255 255 / 0.6);
+  transition: transform 0.25s;
+}
+.leiste a {
+  display: grid; justify-items: center; align-content: center; gap: 0.1rem; min-width: clamp(3.4rem, 17.5vw, 4.75rem); min-height: 3.25rem;
+  padding: 0.3rem 0.25rem; border-radius: 2rem; color: var(--tinte); font-size: 0.75rem; font-weight: 500; line-height: 1.2;
+  text-decoration: none; white-space: nowrap; transition: background-color 0.2s;
+}
+/* Beim Suchen macht die Leiste Platz für Vorschläge und Tastatur. */
+body:has(.suche input:focus) .leiste { transform: translate(-50%, 9rem); }
+.leiste a:hover { background: rgb(27 27 27 / 0.06); }
+.leiste a[aria-current] { background: rgb(27 27 27 / 0.11); color: var(--petrol); }
+
+/* --- Start: der Kartenstapel ---------------------------------------------------------- */
+
+.start {
+  position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; align-content: start;
+  padding: 5.5rem var(--rand) 3rem; background: var(--verlauf); color: #fff;
+  border-radius: 0 0 var(--rund) var(--rund); --fokus: #fff;
+}
+/* Das große Wort liegt halb verdeckt hinter dem Stapel. */
+.riesenwort {
+  position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit;
+  display: flex; align-items: flex-end; padding-left: 0.08em;
+  font-size: min(33rem, 165vw / max(5, var(--zeichen, 5))); font-weight: 600; font-stretch: 112%; letter-spacing: -0.055em; line-height: 0.74;
+  color: rgb(54 161 139 / 0.2); white-space: nowrap; pointer-events: none;
+}
+.vorspann { max-width: 27em; font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.45; text-wrap: balance; }
+.start-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+.start-stapel { max-width: 35rem; width: 100%; margin-inline: auto; }
+
+.meldung {
+  position: sticky; top: 0.75rem; z-index: 5; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.9rem;
+  min-height: 5.75rem; padding: 0.8rem 1rem 0.8rem 0.9rem; margin-bottom: 0.6rem; border-radius: 1.75rem;
+  background: rgb(233 245 241 / 0.93); color: var(--tinte); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  box-shadow: 0 10px 30px rgb(0 33 31 / 0.18); font-size: 1rem; line-height: 1.35;
+}
+.meldung strong { display: block; font-weight: 600; }
+.meldung-bild { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 1rem; background: var(--petrol); color: #fff; --k: var(--petrol); }
+.meldung-bild .laub { width: 2.2rem; height: 2.2rem; }
+.meldung-zurueck { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: rgb(0 59 57 / 0.1); color: var(--petrol-tief); --fokus: var(--petrol); }
+.meldung-zurueck:hover { background: rgb(0 59 57 / 0.18); }
+.meldung-zurueck:disabled { visibility: hidden; }
+
+.start { --hoehe: 37rem; }
+.stapel { --tief: 1.75rem; display: flex; flex-direction: column; height: var(--hoehe); --luecke: rgb(0 38 36 / 0.6); --luecke-rand: rgb(255 255 255 / 0.4); }
+.stapel.klein { --hoehe: 22rem; --tief: 1.35rem; }
+.stapel.klein .karte-bild { border-radius: 1.35rem 1.35rem 0 0; }
+.stapel.klein .karte:last-child .karte-bild { border-radius: 1.35rem; }
+.stapel.klein .karte-text { inset-inline: 1rem; column-gap: 0.5rem; font-size: 1rem; font-weight: 600; font-stretch: 100%; letter-spacing: 0; line-height: 1.44rem; }
+.stapel.klein .karte-menge { display: none; }
+.zwei-stapel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.zwei-stapel p { margin: 0 0 0.4rem 1rem; font-size: 0.9375rem; color: var(--tinte-zart); }
+.fach .stapel { --hoehe: 25rem; --luecke: rgb(0 59 57 / 0.1); --luecke-rand: rgb(0 59 57 / 0.45); }
+.fach .karte-luecke { color: var(--petrol-tief); }
+/* Die sichtbare Höhe jeder Karte ist ihr Anteil; nur ganz kleine sind etwas höher, damit man sie trifft. */
+.karte { --ueber: var(--tief); position: relative; flex: var(--anteil) 1 0; min-height: 1.65rem; padding: 0; border: 0; background: none; text-align: left; }
+/* Unter eine schmale letzte Karte darf die vorletzte nur bis zu deren Mitte reichen. */
+.karte:nth-last-child(2) { --ueber: clamp(0.82rem, calc(var(--hoehe) * var(--letzte) / 200), var(--tief)); }
+.karte:last-child { --ueber: 0rem; }
+.karte-bild, .karte-luecke { position: absolute; inset: 0 0 calc(-1 * var(--ueber)); display: block; border-radius: 1.75rem 1.75rem 0 0; }
+.karte:last-child :is(.karte-bild, .karte-luecke) { border-radius: 1.75rem; }
+.karte-bild {
+  container-type: size; overflow: hidden; background: var(--k); color: var(--k-tinte);
+  box-shadow: 0 -6px 18px rgb(0 33 31 / 0.16), inset 0 1px 0 rgb(255 255 255 / 0.35);
+  transition: transform 0.5s cubic-bezier(0.25, 0.9, 0.3, 1), opacity 0.35s;
+}
+button.karte:hover .karte-bild { filter: brightness(1.04); }
+.karte:focus-visible { outline: none; z-index: 1; }
+.karte:focus-visible :is(.karte-bild, .karte-luecke) { outline: 3px solid var(--fokus); outline-offset: -6px; }
+.karte:focus-visible .karte-bild { outline-color: var(--k-tinte); }
+.karte-bild .laub { position: absolute; right: -2.25rem; top: -1.25rem; height: max(12rem, 135cqh); aspect-ratio: 1; transform: rotate(16deg); }
+.karte-bild .laub-umriss { fill: currentColor; opacity: 0.1; }
+.karte-bild .laub-adern { stroke: var(--k); stroke-width: 1.4; }
+.karte-text {
+  position: absolute; inset: min(1.2rem, calc((100cqh - var(--ueber)) / 2 - 0.72rem)) 1.35rem auto;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; font-size: 1rem; font-weight: 600; line-height: 1.44rem;
+}
+.karte-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.karte-menge { grid-column: 1 / -1; font-size: 1rem; font-weight: 400; font-stretch: 100%; letter-spacing: 0; line-height: 1.75rem; opacity: 0; }
+@container (min-height: 6.4rem) {
+  .karte-text { font-size: 1.4375rem; font-weight: 500; font-stretch: 108%; letter-spacing: -0.015em; line-height: 1.65rem; }
+  .karte-name { overflow: visible; white-space: normal; }
+  .karte-menge { opacity: 1; }
+}
+.karte-luecke { background: var(--luecke); border: 1.5px dashed var(--luecke-rand); color: rgb(255 255 255 / 0.82); font-size: 1rem; font-weight: 500; line-height: 1.44rem; }
+.karte-luecke span { position: absolute; inset-inline: 1.25rem; top: min(1.15rem, calc((100% - var(--ueber)) / 2 - 0.76rem)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.karte[aria-pressed="true"] .karte-bild { transform: translateX(108%) rotate(9deg); opacity: 0; transition: transform 0.5s cubic-bezier(0.6, 0, 0.8, 0.4), opacity 0.2s 0.3s; }
+/* Beim Laden schieben sich die Karten einmal zusammen. */
+@keyframes auflegen { from { transform: translateY(5rem); opacity: 0; } }
+.start .karte-bild { animation: auflegen 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+.start .karte:nth-child(2) .karte-bild { animation-delay: 0.05s; }
+.start .karte:nth-child(3) .karte-bild { animation-delay: 0.1s; }
+.start .karte:nth-child(4) .karte-bild { animation-delay: 0.14s; }
+.start .karte:nth-child(5) .karte-bild { animation-delay: 0.17s; }
+.start .karte:nth-child(6) .karte-bild { animation-delay: 0.2s; }
+.start-stapel:empty { height: calc(var(--hoehe) + 6.35rem); } /* Platz freihalten, damit beim Laden nichts springt */
+
+.laub { display: block; overflow: visible; }
+.laub-umriss { fill: currentColor; }
+.laub-adern { fill: none; stroke: var(--k); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* --- Suche -------------------------------------------------------------------------------- */
+
+.suche { position: relative; width: 100%; max-width: 32rem; }
+.suche label { display: block; margin: 0 0 0.5rem 1.35rem; font-size: 0.9375rem; font-weight: 500; }
+.suche-feld {
+  display: flex; align-items: center; gap: 0.75rem; height: 4rem; padding: 0 0.5rem 0 1.35rem;
+  background: var(--creme); color: var(--tinte); border-radius: 2rem;
+}
+.suche-feld:focus-within { box-shadow: 0 0 0 3px var(--keppel); }
+.suche input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: none; font-size: 1.125rem; }
+.suche input:focus { outline: none; }
+.suche input::placeholder { color: #6b6761; opacity: 1; }
+.suche-los { display: grid; place-items: center; width: 3rem; height: 3rem; flex: none; padding: 0; border: 0; border-radius: 50%; background: var(--petrol-tief); color: #fff; --fokus: var(--petrol); }
+.suche-los:hover { background: var(--petrol); }
+.vorschlaege {
+  position: absolute; z-index: 25; inset-inline: 0; top: calc(100% + 0.5rem); max-height: min(45vh, 26rem); overflow: auto; margin: 0; padding: 0.5rem;
+  background: var(--creme); color: var(--tinte); border-radius: 1.75rem; box-shadow: 0 24px 60px rgb(0 0 0 / 0.35);
+}
+.vorschlaege li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; padding: 0.65rem 0.9rem; border-radius: 1.25rem; cursor: pointer; }
+.vorschlaege li:hover { background: var(--sand); }
+.vorschlaege li[aria-selected="true"] { background: var(--petrol-tief); color: #fff; }
+.vorschlaege li[aria-selected="true"] :is(.ort, .sorte) { color: #fff; }
+.vorschlaege .sorte { grid-area: 1 / 2; font-size: 0.9375rem; color: var(--tinte-zart); }
+.vorschlaege .name { grid-area: 1 / 1; font-weight: 600; }
+.vorschlaege .ort { grid-column: 1 / -1; font-size: 0.9375rem; color: var(--tinte-zart); }
+.vorschlaege .leer { display: block; cursor: default; }
+.vorschlaege .leer:hover { background: none; }
+
+/* --- Die Faustregel -------------------------------------------------------------------------- */
+
+.regel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 5rem); padding: clamp(2.5rem, 5.5vw, 5rem) var(--rand); background: var(--creme); border-radius: var(--rund); }
+.regel-text { display: grid; gap: 1rem; align-content: start; max-width: 34rem; }
+.regel-werte { display: grid; gap: var(--spalt); }
+.regel-werte li { display: flex; flex-direction: column; padding: 1.35rem 1.5rem 1.5rem; background: var(--sand); border-radius: 1.75rem; }
+.regel-werte b { display: block; font-size: 3.25rem; font-weight: 500; font-stretch: 112%; letter-spacing: -0.03em; line-height: 1.1; }
+.regel-werte small { padding-bottom: 1.1rem; font-size: 0.9375rem; line-height: 1.35; color: var(--tinte-zart); }
+.regel-werte li::after { content: ""; height: 0.5rem; margin-top: auto; border-radius: 1rem; background: linear-gradient(90deg, var(--petrol) var(--bis), rgb(27 27 27 / 0.1) 0); }
+.r10 { --bis: 10%; } .r20 { --bis: 20%; } .r30 { --bis: 30%; }
+.regel-fazit { font-size: clamp(1.375rem, 2.3vw, 2.05rem); font-weight: 500; font-stretch: 108%; line-height: 1.25; letter-spacing: -0.018em; text-wrap: balance; }
+
+/* --- Kiez: Karte auf Schwarz, daneben das Konto ------------------------------------------------ */
+
+.kiez { color: var(--creme); --fokus: #fff; }
+.kiez-kopf { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: clamp(2.5rem, 5vw, 4.5rem) var(--rand) 1.5rem; }
+.kiez .klein { color: #b9b4ac; }
+.kiez a { color: var(--creme); }
+.kartenblatt { min-width: 0; }
+.karten-rahmen { position: relative; }
+#karte { padding: 0 0.5rem; touch-action: pan-y; cursor: pointer; border-radius: 1.5rem; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+#karte:focus-visible { outline-offset: -3px; }
+#karte.vergroessert { touch-action: none; }
+#karte > svg { display: block; width: 100%; height: auto; aspect-ratio: 4578 / 3774; overflow: hidden; border-radius: 1.25rem; }
+#karte:empty { aspect-ratio: 4578 / 3774; }
+#karte path { vector-effect: non-scaling-stroke; }
+.flaechen path { stroke: var(--nacht); stroke-width: 1px; stroke-linejoin: round; }
+.s0 { fill: var(--s0); } .s1 { fill: var(--s1); } .s2 { fill: var(--s2); } .s3 { fill: var(--s3); } .s4 { fill: var(--s4); }
+.a0 { fill: var(--a0); } .a1 { fill: var(--a1); } .a2 { fill: var(--a2); } .a3 { fill: var(--a3); } .a4 { fill: var(--a4); } .a5 { fill: var(--a5); }
+.bezirksgrenzen path { fill: none; stroke: var(--nacht); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.umriss-zeiger, .umriss-gewaehlt, .umriss-rand { fill: none; stroke-linejoin: round; pointer-events: none; }
+.umriss-zeiger { stroke: #fff; stroke-width: 2.5px; }
+.umriss-rand { stroke: var(--nacht); stroke-width: 9px; }
+.umriss-gewaehlt { stroke: #fff; stroke-width: 4px; }
+#karte text {
+  text-anchor: middle; pointer-events: none; fill: #fff;
+  stroke: rgb(8 10 10 / 0.86); stroke-linejoin: round; paint-order: stroke; stroke-width: calc(3.5px * var(--punkt, 1));
+  font-family: "Baummix Sans", sans-serif; font-weight: 600;
+}
+.bezirksnamen text { font-size: calc(13px * var(--punkt, 1)); }
+.kieznamen text { font-size: calc(12px * var(--punkt, 1)); }
+.bezirksnamen.weg { display: none; }
+
+.karten-knoepfe { position: absolute; right: 1rem; top: 0.5rem; display: grid; gap: 0.4rem; }
+.karten-knoepfe button { display: grid; place-items: center; width: 3rem; height: 3rem; padding: 0; background: var(--creme); color: var(--tinte); border: 0; border-radius: 50%; }
+.karten-knoepfe button:hover { background: #fff; }
+.karten-knoepfe button:disabled { background: #2b2d2c; color: #8d8982; cursor: default; }
+.zettel {
+  position: absolute; left: 0; top: 0; z-index: 5; max-width: 18rem; padding: 0.5rem 0.9rem;
+  background: var(--creme); color: var(--tinte); font-size: 0.9375rem; font-weight: 500; border-radius: 1.1rem; pointer-events: none; box-shadow: 0 8px 24px rgb(0 0 0 / 0.4);
+}
+.karte-kurz { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0.75rem 0.75rem 0; padding: 0.6rem 0.6rem 0.6rem 1.25rem; background: var(--creme); color: var(--tinte); border-radius: 1.9rem; font-weight: 500; line-height: 1.3; --fokus: var(--petrol); }
+.karte-kurz span { min-width: 0; overflow-wrap: anywhere; }
+.karten-fuss { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; padding: 1.5rem var(--rand) 2.5rem; }
+.karten-wahl { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.9rem; }
+select {
+  min-height: 3rem; max-width: 100%; padding: 0.4rem 2.75rem 0.4rem 1.25rem;
+  -webkit-appearance: none; appearance: none; /* sonst auf dem iPhone zu flach zum Antippen */
+  background: var(--creme) url("bild/pfeil.svg") right 1.15rem center / 0.8rem no-repeat;
+  color: var(--tinte); border: 0; border-radius: 1.5rem; font-weight: 500;
+}
+.legende-titel { margin-top: 0.75rem; font-size: 1.0625rem; }
+.legende { display: grid; gap: 0.35rem; max-width: 32rem; }
+.legende li { display: grid; grid-template-columns: 1.75rem 1fr auto; align-items: center; gap: 0.8rem; }
+.feld { height: 1.1rem; border-radius: 0.4rem; }
+:is(.feld, .punkt, .urteil).s0 { background: var(--s0); } :is(.feld, .punkt, .urteil).s1 { background: var(--s1); }
+:is(.feld, .punkt, .urteil).s2 { background: var(--s2); } :is(.feld, .punkt, .urteil).s3 { background: var(--s3); }
+:is(.feld, .punkt, .urteil).s4 { background: var(--s4); }
+.feld.a0 { background: var(--a0); } .feld.a1 { background: var(--a1); } .feld.a2 { background: var(--a2); }
+.feld.a3 { background: var(--a3); } .feld.a4 { background: var(--a4); } .feld.a5 { background: var(--a5); }
+.feld.a0 { box-shadow: inset 0 0 0 1px #55706c; }
+.anzahl { color: #b9b4ac; }
+#karte-hilfe { max-width: 38em; margin-top: 0.5rem; }
+
+/* --- Das Konto ------------------------------------------------------------------------------------ */
+
+.konto { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--spalt); align-content: start; min-width: 0; color: var(--tinte); --fokus: var(--petrol); }
+.konto .klein { color: var(--tinte-zart); }
+.fach { min-width: 0; padding: 1.75rem clamp(1.25rem, 5vw, 1.75rem); background: var(--flaeche); color: var(--tinte); border-radius: var(--rund); --fokus: var(--petrol); }
+.fach > * + * { margin-top: 0.9rem; }
+/* Eine neue Auswahl blendet sanft ein. */
+@keyframes erscheinen { from { opacity: 0; transform: translateY(0.75rem); } }
+.konto .fach { animation: erscheinen 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+.stand { padding-top: 2rem; text-align: center; }
+.stand > * + * { margin-top: 0; }
+.stand-ort { font-size: 0.9375rem; color: var(--tinte-zart); text-wrap: balance; }
+.stand h3 { margin-top: 0.2rem; font-size: 1.5rem; font-stretch: 108%; letter-spacing: -0.015em; line-height: 1.2; overflow-wrap: anywhere; }
+.stand h3:focus { outline: none; }
+.stand h3:focus-visible { outline: 3px solid var(--fokus); border-radius: 0.5rem; }
+.stand-zahl { margin-top: 0.9rem; font-size: clamp(1.75rem, 8vw, 2.25rem); font-stretch: 108%; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
+.stand-zahl b { font-size: 1.45em; font-weight: 500; font-stretch: 112%; letter-spacing: -0.035em; white-space: nowrap; }
+.stand-dazu { margin-top: 0.35rem; color: var(--tinte-zart); }
+.urteil { display: inline-block; margin-top: 1.1rem; padding: 0.4rem 1.1rem; border-radius: 99px; font-weight: 600; }
+:is(.urteil).s0, .urteil.s4 { color: #fff; }
+.urteil-grund { max-width: 26em; margin: 0.7rem auto 0; text-wrap: balance; }
+.knoepfe { display: flex; justify-content: center; gap: 0.35rem; margin-top: 1.6rem; }
+.knoepfe > * { flex: 0 1 5.25rem; min-width: 0; }
+.rund { display: grid; justify-items: center; align-content: start; gap: 0.45rem; width: 100%; padding: 0; border: 0; background: none; font-size: 0.875rem; font-weight: 500; line-height: 1.2; }
+.rund-bild { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--petrol-tief); color: #fff; transition: background-color 0.2s; }
+.rund:hover .rund-bild { background: var(--petrol); }
+.rund:focus-visible { outline: none; }
+.rund:focus-visible .rund-bild { outline: 3px solid var(--fokus); outline-offset: 3px; }
+
+.grenzen { display: grid; gap: 1.35rem; }
+.grenzen li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; }
+.grenzen :is(.wer, .wert) { font-weight: 600; font-size: 1.125rem; line-height: 1.3; }
+.grenzen :is(.was, .grenze) { font-size: 0.9375rem; color: var(--tinte-zart); }
+.grenzen :is(.wert, .grenze) { text-align: right; }
+/* Petrol bis zur Grenze, schraffiert darüber. */
+.balken { grid-column: 1 / -1; position: relative; height: 0.75rem; margin-top: 0.5rem; background: rgb(27 27 27 / 0.1); border-radius: 1rem; overflow: hidden; }
+.balken::before { content: ""; position: absolute; inset-block: 0; left: 0; width: var(--anteil); background: repeating-linear-gradient(135deg, var(--s4) 0 5px, #dc7580 5px 8px); border-radius: 0 1rem 1rem 0; }
+.balken::after { content: ""; position: absolute; inset-block: 0; left: 0; width: min(var(--anteil), var(--grenze)); background: var(--petrol); box-shadow: 2px 0 0 var(--flaeche); }
+
+.scheibe { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; flex: none; border-radius: 50%; background: var(--k); color: var(--k-tinte); }
+.scheibe .laub { width: 1.9rem; height: 1.9rem; }
+.zeile { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.9rem; padding: 0.6rem 0; }
+.zeile + .zeile { border-top: 1px solid var(--linie); }
+.zeile b { font-weight: 600; }
+.zeile-text { line-height: 1.3; }
+.zeile-text :is(b, i) { display: block; }
+.zeile-text i { font-style: normal; font-size: 0.9375rem; color: var(--tinte-zart); }
+.zeile-wert { text-align: right; line-height: 1.3; white-space: nowrap; }
+.zeile-wert :is(b, small) { display: block; }
+.zeile-wert small { font-size: 0.9375rem; color: var(--tinte-zart); }
+
+details { border-top: 1px solid var(--linie); }
+.fach > details + details { margin-top: 0; }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.25rem; padding: 0.4rem 0; font-weight: 500; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary .icon { transform: rotate(90deg); transition: transform 0.2s; }
+details[open] > summary .icon { transform: rotate(-90deg); }
+
+.punkt { display: inline-block; flex: none; width: 0.9rem; height: 0.9rem; border-radius: 50%; }
+.kiezliste { display: grid; gap: 0.4rem; }
+.kiez-knopf {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 0.9rem; width: 100%; min-height: 4.25rem; padding: 0.7rem 0.9rem 0.7rem 1.2rem;
+  text-align: left; line-height: 1.3; background: var(--creme); border: 0; border-radius: 1.5rem; transition: background-color 0.2s;
+}
+.kiez-knopf:hover { background: #fff; }
+.kiez-knopf .punkt { grid-row: 1 / span 2; width: 1.15rem; height: 1.15rem; }
+.kiez-knopf .name { grid-column: 2; font-weight: 600; }
+.kiez-knopf .zusatz { grid-column: 2; font-size: 0.9375rem; color: var(--tinte-zart); }
+.kiez-knopf .icon { grid-area: 1 / 3 / span 2; color: var(--tinte-zart); }
+
+.pille { min-height: 2.75rem; padding: 0.4rem 1.25rem; border: 0; border-radius: 99px; background: var(--petrol-tief); color: #fff; font-weight: 600; white-space: nowrap; }
+.pille:hover { background: var(--petrol); }
+.verweis { min-height: 2.75rem; padding: 0.3rem 0; background: none; border: 0; color: var(--petrol); font-weight: 600; text-align: left; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.verweis:hover { text-decoration-thickness: 2px; }
+
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font-weight: 600; }
+td, th { padding: 0.6rem 0.75rem 0.6rem 0; vertical-align: top; }
+td { }
+thead th { color: var(--tinte-zart); font-weight: 500; font-size: 0.9375rem; border-bottom: 1px solid var(--linie); }
+tbody tr + tr { border-top: 1px solid var(--linie); }
+.vergleich { table-layout: fixed; }
+.vergleich th, .grenzen .wer, .zeile-text b, .stand h3, .vorschlaege .name, .karte-name { -webkit-hyphens: auto; hyphens: auto; }
+.vergleich :is(td, thead th):not(:first-child) { width: 31%; }
+.vergleich small { display: block; font-weight: 400; font-size: 0.9375rem; }
+.mit-balken { padding-bottom: 1.15rem; background: linear-gradient(var(--balken), var(--balken)) 0 2.35rem / calc(var(--anteil) * 0.94) 6px no-repeat; }
+.vergleich .alt { --balken: #8d8982; }
+.vergleich .neu { --balken: var(--keppel); }
+
+/* --- Alt und neu ------------------------------------------------------------------------------------ */
+
+.wandel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--spalt); }
+.wandel > div { min-width: 0; padding: clamp(2rem, 4.5vw, 4rem) var(--rand); border-radius: var(--rund); }
+.wandel-kurve { display: grid; gap: 1.1rem; align-content: start; background: var(--flaeche); }
+.wandel-kurve > p { max-width: 40em; }
+.kurve { margin-top: 1rem; }
+.kurve figcaption { font-weight: 600; }
+.kurve-stand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; margin: 0.4rem 0 1rem; color: var(--tinte-zart); }
+.kurve-stand b { min-width: 2.35em; font-size: clamp(2.75rem, 4.5vw, 3.75rem); font-weight: 500; font-stretch: 112%; letter-spacing: -0.035em; line-height: 1.1; color: var(--tinte); }
+.kurve-bild { container-type: size; position: relative; height: clamp(12rem, 24vw, 18rem); border-radius: 1rem; }
+.kurve-bild svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.kurve-linie { fill: none; stroke: var(--petrol); stroke-width: 3.5px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.verlauf-oben { stop-color: var(--keppel); stop-opacity: 0.55; }
+.verlauf-unten { stop-color: var(--keppel); stop-opacity: 0; }
+.kurve-grenze { position: absolute; inset-inline: 0; top: var(--grenze); border-top: 2px dashed #9b7430; pointer-events: none; }
+.kurve-grenze span { position: absolute; left: 0; top: 0.35rem; font-size: 0.9375rem; font-weight: 600; color: #5a3f0e; }
+.kurve-marke { position: absolute; left: var(--x); top: var(--y); width: 1.15rem; height: 1.15rem; margin: -0.575rem; border-radius: 50%; background: var(--petrol); border: 3px solid var(--creme); box-shadow: 0 2px 8px rgb(0 0 0 / 0.3); transition: left 0.18s, top 0.18s; pointer-events: none; z-index: 1; }
+.kurve-marke::before { content: ""; position: absolute; left: 50%; bottom: 0; }
+#kurve-regler { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; -webkit-appearance: none; appearance: none; touch-action: pan-y; }
+#kurve-regler::-webkit-slider-thumb { -webkit-appearance: none; width: calc(100cqw / 13); height: 100cqh; }
+#kurve-regler::-moz-range-thumb { width: calc(100cqw / 13); height: 100cqh; border: 0; }
+.kurve-bild:has(input:focus-visible) { outline: 3px solid var(--fokus); outline-offset: 4px; }
+.jahrzehnte { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); margin-top: 0.6rem; font-size: 0.875rem; line-height: 1.3; text-align: center; }
+.jahrzehnte li { padding: 0.35rem 0; border-radius: 0.8rem; white-space: nowrap; }
+.jahrzehnte span { display: block; }
+.jahrzehnte .prozent { display: inline; }
+.jahrzehnte .zeit { color: var(--tinte-zart); }
+.jahrzehnte .wert { font-weight: 600; }
+.jahrzehnte .gewaehlt { background: var(--petrol-tief); color: #fff; }
+.jahrzehnte .gewaehlt .zeit { color: #fff; }
+.kurve > .klein { margin-top: 0.75rem; }
+
+.wandel-vergleich { display: grid; gap: 1.1rem; align-content: start; background: var(--creme); }
+.stadtvergleich :is(td, thead th):not(:first-child) { text-align: right; padding-right: 0; padding-left: 0.5rem; }
+.stadtvergleich tbody :is(td, th) { padding-block: 0.9rem; font-size: 1.125rem; }
+.stadtvergleich td:nth-child(3) { font-weight: 600; color: var(--petrol); }
+.stadtvergleich td:last-child { color: var(--tinte-zart); }
+.rollbar { overflow-x: auto; }
+
+.wandel-gesetz { position: relative; isolation: isolate; display: grid; gap: 1.5rem; background: var(--verlauf); color: #fff; --fokus: #fff; }
+.wandel-gesetz a { color: #fff; }
+.wandel-gesetz .riesenwort { justify-content: flex-end; padding: 0 0.04em 0 0; }
+.wandel-gesetz h2 { max-width: 13em; }
+.wandel-gesetz-text { display: grid; gap: 1.1rem clamp(2rem, 5vw, 5rem); }
+
+/* --- Bezirke und Tabelle -------------------------------------------------------------------------------- */
+
+.bezirke, .alle, .methode { min-width: 0; padding: clamp(2.5rem, 5.5vw, 5rem) var(--rand); border-radius: var(--rund); }
+.bezirke { background: var(--flaeche); }
+.bezirke > p { max-width: 46em; margin-top: 1rem; }
+#bezirke-liste { display: grid; gap: 0.7rem; margin-top: 1.75rem; }
+#bezirke-liste li { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1rem; }
+.stand .verteilung { margin-top: 1.1rem; }
+#bezirke-liste .text { color: var(--tinte-zart); }
+.verteilung { grid-column: 1 / -1; display: flex; gap: 3px; border-radius: 1rem; overflow: hidden; }
+.verteilung > span { flex: var(--n) 1 0; min-width: 0; height: 2rem; border-radius: 0.35rem; text-align: center; font-size: 0.9375rem; font-weight: 600; line-height: 2rem; }
+.verteilung .s0 { background: var(--s0); color: #fff; } .verteilung .s1 { background: var(--s1); }
+.verteilung .s2 { background: var(--s2); } .verteilung .s3 { background: var(--s3); }
+.verteilung .s4 { background: var(--s4); color: #fff; }
+
+.alle { background: var(--creme); }
+.alle select { background-color: var(--flaeche); }
+.alle > * + * { margin-top: 1.1rem; }
+.tabellen-leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 2rem; }
+.tabellen-leiste label { margin-right: 0.6rem; }
+#tabelle { min-width: 62rem; }
+#tabelle th:first-child { position: sticky; left: 0; z-index: 1; background: var(--creme) padding-box; }
+#tabelle th small { display: block; font-size: 0.9375rem; font-weight: 400; color: var(--tinte-zart); }
+.nur-schmal { display: none; } /* unter 48 rem */
+#tabelle :is(td, th) { padding-right: 1.1rem; }
+#tabelle thead th { padding: 0; }
+#tabelle thead button { width: 100%; min-height: 3rem; padding: 0.35rem 1.1rem 0.35rem 0; text-align: left; font-weight: 500; background: none; border: 0; white-space: nowrap; }
+#tabelle thead .rechts button { text-align: right; }
+#tabelle thead button::after { content: "↓"; margin-left: 0.35rem; opacity: 0.35; }
+#tabelle [aria-sort] button { font-weight: 600; color: var(--tinte); }
+#tabelle [aria-sort] button::after { opacity: 1; }
+#tabelle [aria-sort="ascending"] button::after { content: "↑"; }
+#tabelle .rechts { text-align: right; }
+#tabelle td b { display: inline-block; min-width: 3.1rem; font-weight: 600; white-space: nowrap; }
+#tabelle .punkt { margin-right: 0.5rem; vertical-align: -0.08rem; }
+#tabelle .verweis { min-height: 0; padding: 0; }
+#tabelle .verweis::after { content: ""; position: absolute; inset: 0; } /* die ganze Zelle lässt sich antippen */
+
+/* --- Methode und Fuß ------------------------------------------------------------------------------------------ */
+
+.methode { background: var(--flaeche); }
+.methode > * + * { margin-top: 1rem; }
+.methode > h3 { margin-top: 2.5rem; }
+.methode > p, .quellen { max-width: 48em; }
+.methode-raster { display: grid; gap: var(--spalt); margin-top: 1.75rem; }
+.methode-raster > div { padding: 1.5rem 1.6rem 1.7rem; background: var(--creme); border-radius: 1.75rem; }
+.methode-raster h3 + * { margin-top: 0.4rem; }
+.methode ul { padding-left: 1.1rem; list-style: disc; }
+.methode li + li { margin-top: 0.4rem; }
+.fuss { display: grid; gap: 2.25rem clamp(1.5rem, 5vw, 5rem); padding: clamp(2.5rem, 5vw, 4rem) var(--rand) 8rem; color: var(--creme); --fokus: #fff; }
+.fuss h2 { font-size: 1.5rem; }
+.fuss p { max-width: 40em; margin-top: 0.6rem; }
+.fuss a { color: var(--creme); }
+.fuss .klein { color: #b9b4ac; }
+
+/* --- Breiten ----------------------------------------------------------------------------------------------------- */
+
+@media (min-width: 48rem) {
+  .regel-werte { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .methode-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fuss, .wandel-gesetz-text { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kiez .suche { max-width: 32rem; }
+}
+@media (min-width: 62rem) {
+  :root { --spalt: 8px; }
+  main { padding: var(--spalt) var(--spalt) 0; }
+  .kopf { padding: calc(var(--spalt) + 1.75rem) calc(var(--rand) + var(--spalt)); }
+  .marke { font-size: 1.25rem; }
+  .leiste { bottom: 1.25rem; }
+  .leiste a { display: flex; align-items: center; gap: 0.5rem; min-width: 0; min-height: 3rem; padding: 0.5rem 1.15rem 0.5rem 0.95rem; font-size: 0.9375rem; }
+  .leiste .icon { width: 1.3rem; height: 1.3rem; }
+
+  .start {
+    --hoehe: clamp(34rem, 66svh, 47rem);
+    grid-template-columns: minmax(0, 1fr) clamp(24rem, 30vw, 35rem); column-gap: clamp(2rem, 5vw, 6rem); align-items: center; align-content: center;
+    min-height: calc(100svh - 2 * var(--spalt)); padding-block: 5.5rem 6.5rem; border-radius: var(--rund);
+  }
+  .start-text { gap: 1.75rem; padding-bottom: 6vw; }
+  .meldung { position: relative; top: 0; }
+  .fach .meldung { position: sticky; top: 0.75rem; }
+
+  .regel { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .regel-fazit { grid-column: 1 / -1; }
+
+  .kiez { display: grid; grid-template-columns: minmax(0, 1fr) minmax(24rem, 28rem); grid-template-rows: auto 1fr; column-gap: var(--spalt); }
+  .kiez-raster { display: contents; }
+  .kiez-kopf, .kartenblatt { grid-column: 1; }
+  .kiez-kopf { padding-right: clamp(1.5rem, 4vw, 4rem); }
+  .kartenblatt { position: sticky; top: 1rem; align-self: start; padding: 0 clamp(1rem, 3vw, 3rem) 6rem calc(var(--rand) - 0.5rem); }
+  .karten-knoepfe { right: 1.25rem; top: 0.75rem; }
+  .karten-fuss { padding: 1.25rem 0.5rem 0; }
+  .konto { grid-column: 2; grid-row: 1 / span 2; }
+  .karte-kurz { display: none; }
+
+  .wandel { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+  .wandel > .wandel-vergleich { padding-inline: clamp(1.75rem, 3vw, 3rem); }
+  .wandel-gesetz { grid-column: 1 / -1; }
+  #bezirke-liste li { grid-template-columns: 15rem 8rem minmax(0, 1fr); }
+  .verteilung { grid-column: auto; }
+}
+@media (min-width: 80rem) {
+  .kiez-kopf { grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem); align-items: end; }
+}
+@media (min-width: 90rem) {
+  .methode-raster { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 61.99rem) {
+  .start-text { justify-items: center; text-align: center; }
+  .start-text .suche { text-align: left; }
+  .kiez .suche { max-width: none; }
+}
+@media (min-width: 62rem) {
+  .nur-untereinander { display: none; }
+}
+@media (max-width: 47.99rem) {
+  .bezirksnamen text { font-size: calc(10.5px * var(--punkt, 1)); }
+  .nur-schmal { display: block; }
+  .regel-werte li { display: grid; grid-template-columns: 8.25rem minmax(0, 1fr); align-items: baseline; padding: 1.1rem 1.35rem 1.35rem; }
+  .regel-werte li > span:first-child { grid-area: 1 / 1; }
+  .regel-werte b { grid-area: 2 / 1; font-size: 2.75rem; }
+  .regel-werte li > span:not(:first-child) { grid-area: 1 / 2; }
+  .regel-werte small { grid-area: 2 / 2; align-self: start; padding: 0.35rem 0 0; }
+  .regel-werte li::after { grid-column: 1 / -1; margin-top: 0.75rem; }
+  #tabelle th:first-child { min-width: 9.5rem; max-width: 9.5rem; }
+  .jahrzehnte { font-size: 0.8125rem; }
+  .jahrzehnte .prozent { display: none; }
+  .jahrzehnte li { padding: 0.2rem 0; }
+  .jahrzehnte .zeit { font-size: 0.75rem; }
+  .jahrzehnte li:nth-child(even) .zeit { opacity: 0; } /* zu eng, bleibt aber vorlesbar */
+  .jahrzehnte .gewaehlt { background: none; }
+  .jahrzehnte .gewaehlt .zeit { color: var(--tinte-zart); }
+  .jahrzehnte .gewaehlt .wert { background: var(--petrol-tief); border-radius: 0.6rem; }
+}
+@media (max-width: 24rem) {
+  .grenzen .grenze { max-width: 8.5rem; }
+  .zwei-stapel .stapel.klein .karte-text { inset-inline: 0.8rem; column-gap: 0.25rem; }
+  .leiste a { font-size: 0.6875rem; min-width: 0; padding-inline: 0.45rem; }
+}
+
+/* Sehr niedriges Fenster, etwa bei 400 % Vergrößerung: nichts klebt über dem Inhalt. */
+@media (max-height: 30rem) { .meldung { position: static; } }
+@media (max-height: 22rem) {
+  .leiste { position: absolute; top: 3.75rem; bottom: auto; }
+  .start { padding-top: 9.25rem; }
+}
+
+/* Bei 320 Pixeln (oder 400 % Vergrößerung) stehen die beiden Stapel untereinander, damit kein Name abgeschnitten wird. */
+@media (max-width: 22rem) { .zwei-stapel { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .leiste, .meldung { background: var(--creme); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (forced-colors: active) {
+  .scheibe, .feld, .punkt, .urteil, .balken, .verteilung, .karte-bild, #karte svg, .kurve-bild svg { forced-color-adjust: none; }
+  .riesenwort { display: none; }
+  .leiste, .fach, .meldung, .suche-feld { border: 1px solid; }
+  .leiste a[aria-current] { outline: 2px solid; }
+  .balken { background: Canvas; border: 1px solid CanvasText; }
+  .balken::before { background: repeating-linear-gradient(135deg, CanvasText 0 3px, Canvas 3px 8px); }
+  .balken::after { background: CanvasText; box-shadow: 2px 0 0 Canvas; }
+}
+/* Ohne JavaScript gibt es weder Stapel noch Suche, Karte und Kurve. */
+@media (scripting: none) {
+  .start-stapel, .suche, .kiez-raster, .kurve, .zwei-stapel, #bezirke-liste, .tabellen-leiste, .alle .rollbar { display: none; }
+  .kiez .hinweis { padding: 0 var(--rand) 2.5rem; }
+}
+@media print {
+  .leiste, .suche, .karten-knoepfe, .karten-wahl, .pille, .knoepfe, .riesenwort, .meldung, #karte-hilfe { display: none; }
+  * { box-shadow: none !important; animation: none !important; }
+  body, .start, .kiez, .kiez a, .kiez .klein, .anzahl, .wandel-gesetz, .wandel-gesetz a, .fuss, .fuss a, .fuss .klein { background: none; color: #000; }
+  .start { min-height: 0; padding-block: 3rem 1rem; }
+  .kopf { color: #000; }
+  .kartenblatt { position: static; }
+  .fach, .regel, .bezirke, .alle, .methode { break-inside: auto; }
+  .karte-bild, .scheibe, .feld, .punkt, .urteil, .verteilung, .balken, #karte, .kurve-bild, .mit-balken { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
